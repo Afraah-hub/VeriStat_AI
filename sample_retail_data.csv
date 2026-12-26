@@ -1,0 +1,1201 @@
+Customer_ID,Order_Date,Region,Product_Category,Customer_Segment,Marketing_Channel,Payment_Method,Discount,Discount_Applied,Quantity,Sales,Profit,Tenure_Months,Monthly_Spend,Support_Tickets,Recency_Days,Customer_Satisfaction,Churned
+CUST-10001,2025-03-06,South,Home & Kitchen,Corporate,Social,Credit Card,0.1,Yes,5,1448.05,196.93,23,660.65,2,26,3.1,0
+CUST-10002,2026-07-12,West,Electronics,Corporate,Email,UPI / Digital Wallet,0.25,Yes,6,6954.96,-268.49,11,2500.0,4,13,1.8,0
+CUST-10003,2026-04-17,West,Clothing,Consumer,Organic,Credit Card,0.1,Yes,1,202.19,-53.57,17,101.02,3,23,2.8,0
+CUST-10004,2025-11-12,East,Electronics,Corporate,Social,Debit Card,0.15,Yes,3,2900.85,236.46,17,815.13,3,2,2.3,0
+CUST-10005,2025-11-08,West,Home & Kitchen,Corporate,Organic,UPI / Digital Wallet,0.0,No,1,253.94,58.65,32,130.6,1,73,2.9,0
+CUST-10006,2026-09-11,West,Furniture,Corporate,Social,UPI / Digital Wallet,0.2,Yes,3,2139.05,-58.12,17,523.33,0,67,3.2,0
+CUST-10007,2025-03-03,West,Clothing,Consumer,Email,Credit Card,0.0,No,3,440.68,215.51,26,150.58,2,8,3.6,0
+CUST-10008,2026-05-18,North,Electronics,Consumer,Organic,Credit Card,0.1,Yes,2,1491.3,127.41,18,600.99,2,15,2.4,0
+CUST-10009,2025-05-26,East,Electronics,Consumer,Organic,Debit Card,0.3,Yes,4,2952.88,-355.96,33,755.96,5,15,3.4,0
+CUST-10010,2025-03-09,South,Furniture,Consumer,Social,Credit Card,0.05,Yes,2,817.52,139.51,14,240.88,3,4,2.3,1
+CUST-10011,2026-01-15,East,Clothing,Consumer,Paid Search,UPI / Digital Wallet,0.0,No,4,511.55,159.13,9,145.84,3,17,3.2,1
+CUST-10012,2026-12-04,East,Furniture,Consumer,Referral,Credit Card,0.15,Yes,4,3057.31,197.6,26,1154.89,2,34,3.2,0
+CUST-10013,2026-06-14,West,Clothing,Corporate,Social,Debit Card,0.0,No,5,918.63,332.31,26,312.83,2,2,4.1,0
+CUST-10014,2026-07-03,West,Electronics,Consumer,Email,Credit Card,0.1,Yes,2,1757.82,116.56,20,944.41,6,60,2.3,1
+CUST-10015,2026-06-01,South,Home & Kitchen,Home Office,Organic,Debit Card,0.0,No,5,913.62,290.51,18,283.02,0,81,4.3,0
+CUST-10016,2026-07-20,East,Clothing,Corporate,Social,Credit Card,0.1,Yes,4,907.64,110.34,27,242.1,4,81,2.3,0
+CUST-10017,2026-01-05,East,Electronics,Corporate,Referral,UPI / Digital Wallet,0.15,Yes,6,5620.33,385.05,9,1362.13,2,46,3.1,0
+CUST-10018,2025-04-03,South,Beauty,Consumer,Organic,Credit Card,0.0,No,4,436.69,210.16,24,129.97,4,13,3.3,0
+CUST-10019,2026-08-28,North,Electronics,Consumer,Paid Search,Net Banking,0.35,Yes,4,2669.09,-412.18,46,1337.94,1,6,4.5,0
+CUST-10020,2025-11-21,North,Clothing,Corporate,Organic,UPI / Digital Wallet,0.15,Yes,1,227.97,-110.31,13,56.11,1,19,4.3,0
+CUST-10021,2025-12-27,West,Clothing,Home Office,Paid Search,Credit Card,0.0,No,4,685.22,274.5,17,322.95,1,38,3.8,0
+CUST-10022,2025-09-24,South,Clothing,Consumer,Social,Credit Card,0.15,Yes,3,405.96,-68.25,39,226.29,1,1,4.1,0
+CUST-10023,2025-05-12,West,Furniture,Corporate,Paid Search,Credit Card,0.1,Yes,5,3469.42,504.41,20,930.78,4,129,2.1,1
+CUST-10024,2026-10-30,South,Electronics,Corporate,Email,Credit Card,0.1,Yes,4,4076.53,383.41,31,1047.2,1,75,3.6,0
+CUST-10025,2026-07-17,West,Beauty,Corporate,Paid Search,Credit Card,0.35,Yes,1,133.02,-276.21,25,20.0,4,57,3.8,0
+CUST-10026,2026-04-09,South,Home & Kitchen,Consumer,Organic,UPI / Digital Wallet,0.0,No,5,1180.74,415.77,26,303.5,1,69,3.3,0
+CUST-10027,2025-10-17,West,Beauty,Consumer,Organic,Debit Card,0.0,No,1,94.9,58.25,12,48.22,2,14,3.4,0
+CUST-10028,2026-08-16,North,Furniture,Consumer,Social,Credit Card,0.0,No,2,1086.77,285.71,12,499.4,0,22,3.8,0
+CUST-10029,2026-01-28,East,Beauty,Home Office,Email,Debit Card,0.25,Yes,2,254.8,-164.58,29,140.98,4,1,3.3,0
+CUST-10030,2025-11-16,West,Home & Kitchen,Consumer,Paid Search,Credit Card,0.0,No,5,1028.55,302.36,7,324.59,2,32,2.3,0
+CUST-10031,2025-11-21,West,Clothing,Consumer,Social,Net Banking,0.0,No,1,136.7,60.02,17,40.25,0,4,4.1,0
+CUST-10032,2025-06-13,West,Clothing,Home Office,Organic,Credit Card,0.2,Yes,5,1034.54,26.45,27,532.22,2,1,4.2,0
+CUST-10033,2025-03-08,North,Home & Kitchen,Consumer,Organic,UPI / Digital Wallet,0.0,No,2,380.7,183.19,17,144.74,1,5,3.6,0
+CUST-10034,2026-02-04,South,Clothing,Consumer,Organic,UPI / Digital Wallet,0.0,No,4,726.61,250.4,18,235.87,2,22,3.6,0
+CUST-10035,2026-10-02,North,Home & Kitchen,Consumer,Referral,Credit Card,0.0,No,1,283.11,93.73,46,93.94,5,29,3.8,0
+CUST-10036,2025-02-15,North,Electronics,Consumer,Social,Credit Card,0.1,Yes,3,2087.89,162.19,32,733.15,0,29,4.2,0
+CUST-10037,2026-09-10,East,Furniture,Consumer,Email,Credit Card,0.1,Yes,4,2138.62,291.83,42,877.58,3,49,1.8,0
+CUST-10038,2026-08-19,East,Electronics,Consumer,Organic,UPI / Digital Wallet,0.0,No,4,2101.02,445.7,67,596.63,2,11,2.8,0
+CUST-10039,2025-07-19,West,Beauty,Corporate,Organic,Debit Card,0.0,No,5,521.59,225.92,40,153.79,0,12,4.0,0
+CUST-10040,2026-03-31,West,Electronics,Corporate,Email,Debit Card,0.1,Yes,6,6328.69,740.56,15,2500.0,4,86,2.0,0
+CUST-10041,2025-04-29,East,Electronics,Consumer,Paid Search,UPI / Digital Wallet,0.25,Yes,3,1559.52,-148.51,11,837.6,5,49,2.5,1
+CUST-10042,2026-06-30,West,Furniture,Corporate,Referral,UPI / Digital Wallet,0.0,No,2,1499.74,501.34,15,359.43,1,58,3.3,0
+CUST-10043,2026-05-20,North,Furniture,Consumer,Social,Debit Card,0.05,Yes,2,1556.15,,27,415.31,1,180,3.2,1
+CUST-10044,2025-09-13,North,Home & Kitchen,Home Office,Paid Search,Debit Card,0.15,Yes,6,1782.25,228.87,16,804.55,2,105,2.2,1
+CUST-10045,2025-02-18,East,Beauty,Consumer,Social,UPI / Digital Wallet,0.0,No,4,287.91,170.51,13,67.09,1,116,2.9,0
+CUST-10046,2026-11-30,West,Electronics,Corporate,Referral,Credit Card,0.1,Yes,6,5403.68,504.01,45,1693.74,2,162,2.5,0
+CUST-10047,2025-11-17,North,Furniture,Consumer,Paid Search,UPI / Digital Wallet,0.15,Yes,4,2224.23,53.96,15,1070.93,2,31,3.6,0
+CUST-10048,2026-10-06,East,Clothing,Corporate,Email,Credit Card,0.1,Yes,4,934.36,121.0,26,405.82,3,23,3.3,0
+CUST-10049,2026-05-04,East,Home & Kitchen,Consumer,Referral,Credit Card,0.0,No,5,1356.01,396.54,25,341.7,3,1,2.1,0
+CUST-10050,2026-07-15,North,Clothing,Corporate,Organic,UPI / Digital Wallet,0.2,Yes,5,1383.59,36.63,5,455.1,6,60,2.1,0
+CUST-10051,2026-07-02,South,Electronics,Consumer,Referral,Credit Card,0.0,No,2,1479.22,385.99,43,632.66,0,108,3.3,0
+CUST-10052,2025-05-21,West,Home & Kitchen,Home Office,Organic,Credit Card,0.0,No,3,597.89,227.55,9,139.17,1,29,4.2,0
+CUST-10053,2025-09-20,East,Furniture,Consumer,Email,Credit Card,0.0,No,2,852.19,329.86,7,304.02,3,2,3.8,0
+CUST-10054,2025-12-03,North,Electronics,Corporate,Social,Debit Card,0.0,No,4,2750.86,771.23,14,837.61,4,7,3.2,0
+CUST-10055,2025-12-25,West,Beauty,Home Office,Email,UPI / Digital Wallet,0.0,No,1,95.01,73.53,11,42.63,1,3,4.1,0
+CUST-10056,2025-02-01,South,Clothing,Home Office,Paid Search,Credit Card,0.25,Yes,5,992.44,-38.01,39,504.01,1,24,4.5,0
+CUST-10057,2026-01-29,West,Electronics,Consumer,Email,Credit Card,0.0,No,5,3344.4,884.14,23,1519.24,1,50,4.2,0
+CUST-10058,2025-04-22,South,Home & Kitchen,Consumer,Organic,Debit Card,0.0,No,1,258.27,104.46,13,55.94,0,70,3.8,0
+CUST-10059,2026-06-20,East,Electronics,Consumer,Organic,Net Banking,0.0,No,4,2769.72,632.39,6,805.23,2,68,4.3,0
+CUST-10060,2026-05-07,South,Electronics,Consumer,Organic,Credit Card,0.2,Yes,2,1638.97,-114.19,25,433.15,0,2,3.9,0
+CUST-10061,2026-10-27,South,Home & Kitchen,Corporate,Email,Net Banking,0.15,Yes,3,1124.02,-2.1,16,617.49,1,12,3.2,0
+CUST-10062,2026-06-21,West,Electronics,Home Office,Paid Search,UPI / Digital Wallet,0.0,No,2,1078.59,275.54,27,297.9,1,5,3.9,0
+CUST-10063,2025-09-21,North,Electronics,Home Office,Organic,Credit Card,0.05,Yes,4,3321.86,544.66,23,1156.16,2,23,3.3,0
+CUST-10064,2026-11-28,North,Home & Kitchen,Corporate,Referral,UPI / Digital Wallet,0.0,No,5,1521.58,397.76,11,427.86,7,77,1.0,1
+CUST-10065,2025-10-23,South,Electronics,Corporate,Paid Search,UPI / Digital Wallet,0.2,Yes,4,3656.91,-55.37,29,1361.72,2,4,3.3,0
+CUST-10066,2025-08-23,East,Furniture,Home Office,Paid Search,Debit Card,0.0,No,2,1035.73,324.04,8,317.46,1,106,3.3,1
+CUST-10067,2026-10-14,West,Furniture,Home Office,Paid Search,Debit Card,0.0,No,1,453.95,137.11,16,245.64,1,38,3.6,1
+CUST-10068,2025-09-24,West,Electronics,Consumer,Organic,UPI / Digital Wallet,0.1,Yes,5,2694.38,184.49,17,1373.08,1,5,3.5,0
+CUST-10069,2025-02-24,South,Clothing,Corporate,Social,UPI / Digital Wallet,0.15,Yes,2,498.51,13.41,19,146.16,1,4,4.0,0
+CUST-10070,2025-12-05,South,Electronics,Home Office,Paid Search,UPI / Digital Wallet,0.0,No,3,1932.16,516.47,8,925.61,1,2,4.0,0
+CUST-10071,2026-07-27,North,Home & Kitchen,Consumer,Organic,Net Banking,0.05,Yes,2,544.02,55.9,38,254.31,1,1,4.4,0
+CUST-10072,2025-05-17,East,Electronics,Consumer,Referral,Debit Card,0.05,Yes,2,1327.37,231.25,11,330.35,2,131,2.3,1
+CUST-10073,2025-11-30,West,Beauty,Home Office,Social,UPI / Digital Wallet,0.0,No,3,320.43,135.66,5,115.3,3,43,3.5,0
+CUST-10074,2025-04-04,East,Electronics,Home Office,Social,UPI / Digital Wallet,0.05,Yes,6,5162.65,808.24,24,1605.41,2,51,2.7,0
+CUST-10075,2026-05-10,East,Home & Kitchen,Home Office,Referral,Credit Card,0.0,No,2,444.37,128.17,54,89.77,3,44,2.8,0
+CUST-10076,2025-12-09,South,Electronics,Corporate,Referral,Credit Card,0.05,Yes,4,4406.88,853.69,5,1235.81,3,105,3.5,1
+CUST-10077,2025-08-26,West,Electronics,Consumer,Paid Search,Credit Card,0.2,Yes,5,3733.77,-144.09,10,1988.14,1,180,2.0,1
+CUST-10078,2025-06-13,South,Clothing,Consumer,Email,UPI / Digital Wallet,0.0,No,2,256.2,146.6,33,86.73,2,2,3.3,0
+CUST-10079,2026-02-11,North,Home & Kitchen,Corporate,Email,Credit Card,0.35,Yes,3,1007.95,-291.48,20,281.92,1,36,3.0,1
+CUST-10080,2026-04-28,South,Beauty,Corporate,Organic,UPI / Digital Wallet,0.3,Yes,2,405.65,-220.99,8,159.36,2,68,2.7,1
+CUST-10081,2026-11-09,North,Electronics,Consumer,Organic,Credit Card,0.0,No,5,3367.13,811.32,17,929.2,4,43,2.9,0
+CUST-10082,2025-11-11,North,Electronics,Corporate,Organic,Credit Card,0.0,No,1,541.29,180.84,47,109.56,0,30,4.4,0
+CUST-10083,2025-04-26,North,Clothing,Consumer,Email,Debit Card,0.0,No,2,256.18,120.82,41,126.05,0,77,3.6,0
+CUST-10084,2026-08-23,South,Electronics,Corporate,Social,Credit Card,0.0,No,1,1202.48,333.76,72,577.27,4,1,2.9,0
+CUST-10085,2026-03-30,East,Furniture,Consumer,Social,Net Banking,0.05,Yes,5,3183.14,550.25,29,879.93,2,108,2.1,0
+CUST-10086,2026-05-20,South,Beauty,Consumer,Paid Search,Credit Card,0.1,Yes,3,338.74,96.36,14,84.31,4,63,2.2,1
+CUST-10087,2025-03-12,South,Furniture,Consumer,Organic,Net Banking,0.0,No,4,1486.34,472.32,32,360.56,2,1,2.8,0
+CUST-10088,2025-08-13,West,Electronics,Consumer,Paid Search,Credit Card,0.0,No,4,2615.07,733.21,12,1209.49,1,99,3.6,0
+CUST-10089,2026-07-07,West,Clothing,Home Office,Email,Net Banking,0.0,No,1,192.22,63.17,18,98.29,0,27,4.5,0
+CUST-10090,2026-08-23,East,Furniture,Consumer,Referral,Debit Card,0.2,Yes,3,2311.97,75.67,12,654.99,3,56,2.9,1
+CUST-10091,2025-11-10,South,Electronics,Consumer,Referral,Credit Card,0.15,Yes,2,1358.61,77.14,29,310.79,0,134,3.4,0
+CUST-10092,2026-08-03,West,Home & Kitchen,Corporate,Referral,Credit Card,0.3,Yes,2,968.09,-171.49,28,488.83,1,1,4.4,0
+CUST-10093,2026-08-30,North,Electronics,Corporate,Social,Credit Card,0.0,No,3,2143.33,549.29,13,562.46,4,3,3.2,1
+CUST-10094,2025-10-06,South,Electronics,Consumer,Referral,Debit Card,0.0,No,2,1044.38,242.44,37,387.29,1,6,4.7,0
+CUST-10095,2026-10-09,West,Furniture,Consumer,Paid Search,UPI / Digital Wallet,0.1,Yes,2,1281.41,55.88,43,712.64,0,2,3.7,0
+CUST-10096,2025-07-27,East,Clothing,Consumer,Organic,Credit Card,0.2,Yes,4,777.11,-45.46,14,243.85,3,48,2.8,1
+CUST-10097,2025-06-22,East,Beauty,Corporate,Organic,Debit Card,0.15,Yes,4,590.28,97.53,25,217.16,1,15,3.6,0
+CUST-10098,2026-05-07,East,Clothing,Consumer,Paid Search,Debit Card,0.05,Yes,6,1045.52,228.76,45,291.36,3,32,3.5,0
+CUST-10099,2026-04-04,East,Electronics,Consumer,Organic,Debit Card,0.0,No,4,2655.68,598.49,24,1054.37,0,63,3.0,0
+CUST-10100,2025-04-11,South,Electronics,Consumer,Organic,UPI / Digital Wallet,0.0,No,2,829.26,275.07,16,239.5,2,180,3.0,1
+CUST-10101,2026-08-23,North,Electronics,Corporate,Referral,Debit Card,0.1,Yes,4,2630.53,115.04,19,1142.14,1,4,4.2,0
+CUST-10102,2025-05-24,South,Clothing,Consumer,Organic,UPI / Digital Wallet,0.0,No,1,149.85,63.71,14,61.66,3,25,4.2,0
+CUST-10103,2026-08-03,North,Electronics,Home Office,Referral,Net Banking,0.0,No,2,1311.07,317.41,37,342.07,1,23,3.8,1
+CUST-10104,2025-01-06,West,Home & Kitchen,Consumer,Social,Credit Card,0.2,Yes,4,897.86,-52.86,35,334.87,1,19,3.5,0
+CUST-10105,2026-07-28,South,Furniture,Corporate,Email,Credit Card,0.3,Yes,2,1979.68,-253.39,60,690.66,1,34,4.1,0
+CUST-10106,2026-07-21,East,Clothing,Consumer,Email,Credit Card,0.0,No,5,920.83,297.44,12,250.41,2,24,4.1,0
+CUST-10107,2026-07-16,West,Electronics,Consumer,Paid Search,Debit Card,0.15,Yes,3,2569.89,41.02,13,1179.08,4,17,,0
+CUST-10108,2026-04-24,West,Clothing,Consumer,Email,Credit Card,0.0,No,4,812.46,278.66,7,197.9,2,39,2.3,0
+CUST-10109,2025-12-06,South,Furniture,Corporate,Organic,Net Banking,0.0,No,2,1271.11,375.49,27,424.55,0,12,3.1,0
+CUST-10110,2026-05-23,South,Clothing,Home Office,Referral,Debit Card,0.1,Yes,5,1140.44,163.03,9,291.94,0,19,4.2,0
+CUST-10111,2025-07-19,West,Electronics,Consumer,Paid Search,Debit Card,0.35,Yes,2,1437.9,-352.33,58,561.32,1,7,4.8,0
+CUST-10112,2026-07-17,East,Home & Kitchen,Consumer,Organic,UPI / Digital Wallet,0.0,No,5,988.55,313.73,11,404.76,2,9,2.9,0
+CUST-10113,2026-02-05,West,Clothing,Home Office,Social,Credit Card,0.1,Yes,3,699.13,69.46,4,262.0,3,9,3.2,0
+CUST-10114,2025-11-27,West,Clothing,Corporate,Email,UPI / Digital Wallet,0.0,No,4,431.54,155.11,9,217.79,2,28,3.3,0
+CUST-10115,2025-12-31,West,Electronics,Consumer,Paid Search,Credit Card,0.0,No,2,1005.17,234.33,23,437.99,0,9,5.0,0
+CUST-10116,2026-02-14,North,Beauty,Consumer,Email,Debit Card,0.0,No,5,483.16,189.05,18,121.83,1,10,5.0,0
+CUST-10117,2025-01-27,East,Electronics,Corporate,Organic,Net Banking,0.0,No,1,558.54,224.6,11,237.09,0,61,4.0,0
+CUST-10118,2025-04-11,North,Electronics,Corporate,Email,UPI / Digital Wallet,0.0,No,1,681.63,192.67,18,399.22,4,73,3.0,0
+CUST-10119,2025-06-26,East,Electronics,Corporate,Organic,UPI / Digital Wallet,0.0,No,3,2764.78,715.64,13,1114.22,2,10,4.1,0
+CUST-10120,2025-03-24,West,Home & Kitchen,Home Office,Organic,Credit Card,0.15,Yes,6,2029.96,234.38,27,724.02,1,32,3.0,0
+CUST-10121,2025-11-13,East,Clothing,Consumer,Organic,UPI / Digital Wallet,0.2,Yes,5,712.27,-54.94,9,257.47,2,35,3.8,0
+CUST-10122,2026-04-27,South,Electronics,Consumer,Paid Search,Debit Card,0.1,Yes,5,3766.75,386.22,21,1937.06,0,1,3.7,0
+CUST-10123,2026-04-17,North,Clothing,Consumer,Paid Search,Debit Card,0.25,Yes,4,650.77,-154.68,22,178.92,2,1,3.6,1
+CUST-10124,2025-12-06,West,Home & Kitchen,Consumer,Paid Search,Credit Card,0.15,Yes,6,1758.29,115.45,19,433.79,3,41,3.7,0
+CUST-10125,2026-09-08,North,Clothing,Consumer,Organic,Credit Card,0.25,Yes,3,540.13,-150.33,25,217.43,3,5,3.4,0
+CUST-10126,2026-02-11,North,Beauty,Consumer,Organic,Debit Card,0.1,Yes,3,251.02,39.13,18,46.47,2,42,4.0,1
+CUST-10127,2025-02-27,North,Clothing,Consumer,Email,Credit Card,0.1,Yes,2,307.31,-16.14,29,115.94,1,17,4.5,0
+CUST-10128,2026-07-05,North,Electronics,Corporate,Organic,UPI / Digital Wallet,0.15,Yes,5,5578.77,452.18,19,1971.31,3,5,2.4,0
+CUST-10129,2026-02-18,South,Beauty,Consumer,Email,UPI / Digital Wallet,0.0,No,2,220.43,139.59,38,86.52,1,76,2.2,0
+CUST-10130,2026-04-02,East,Furniture,Consumer,Referral,Net Banking,0.0,No,1,528.42,140.37,21,102.67,2,16,4.2,0
+CUST-10131,2026-02-12,South,Electronics,Corporate,Paid Search,Credit Card,0.0,No,2,1536.13,470.4,37,545.65,2,12,4.3,0
+CUST-10132,2026-02-03,North,Furniture,Corporate,Referral,Net Banking,0.0,No,4,3431.77,1068.67,13,1159.8,2,32,3.6,0
+CUST-10133,2025-03-07,North,Clothing,Corporate,Organic,Credit Card,0.0,No,2,341.16,139.34,10,147.57,4,45,3.0,1
+CUST-10134,2026-02-07,South,Electronics,Corporate,Organic,Debit Card,0.0,No,2,1802.7,413.12,29,541.83,2,9,4.1,0
+CUST-10135,2026-07-27,North,Furniture,Corporate,Social,UPI / Digital Wallet,0.2,Yes,3,2373.25,-128.53,19,655.88,1,50,4.1,0
+CUST-10136,2025-08-07,East,Furniture,Consumer,Social,Credit Card,0.0,No,3,1389.2,349.01,3,681.63,1,2,3.8,0
+CUST-10137,2026-03-11,North,Clothing,Consumer,Social,Credit Card,0.1,Yes,5,741.46,50.49,12,212.13,2,31,4.0,0
+CUST-10138,2025-01-23,South,Home & Kitchen,Corporate,Organic,Credit Card,0.0,No,4,909.1,415.1,23,295.63,1,27,3.6,0
+CUST-10139,2025-09-08,South,Electronics,Consumer,Social,Debit Card,0.0,No,1,415.56,68.45,18,196.2,1,37,3.8,0
+CUST-10140,2025-11-11,South,Electronics,Consumer,Paid Search,UPI / Digital Wallet,0.2,Yes,2,1205.27,-127.95,11,306.78,1,68,3.5,0
+CUST-10141,2026-12-09,North,Beauty,Consumer,Paid Search,Credit Card,0.0,No,4,485.95,206.71,19,118.82,2,77,2.6,0
+CUST-10142,2025-06-04,North,Home & Kitchen,Consumer,Organic,Credit Card,0.1,Yes,3,708.13,145.95,21,290.2,0,180,2.4,0
+CUST-10143,2025-07-19,West,Home & Kitchen,Consumer,Referral,Debit Card,0.2,Yes,1,286.75,-73.57,5,124.54,1,54,4.8,0
+CUST-10144,2025-10-22,North,Home & Kitchen,Consumer,Organic,Credit Card,0.15,Yes,2,601.94,-11.05,36,180.89,3,16,2.8,0
+CUST-10145,2026-12-16,South,Clothing,Home Office,Social,UPI / Digital Wallet,0.15,Yes,4,873.29,93.93,41,211.2,2,62,3.4,0
+CUST-10146,2026-09-07,South,Electronics,Home Office,Email,Net Banking,0.1,Yes,4,3877.78,432.96,12,1550.27,2,68,3.5,0
+CUST-10147,2025-01-25,South,Beauty,Consumer,Social,UPI / Digital Wallet,0.0,No,1,80.97,26.98,53,24.25,1,68,3.4,0
+CUST-10148,2025-06-18,South,Home & Kitchen,Home Office,Social,UPI / Digital Wallet,0.0,No,4,961.33,295.49,18,276.37,1,3,4.3,0
+CUST-10149,2026-08-15,West,Home & Kitchen,Consumer,Social,Debit Card,0.1,Yes,1,327.72,-37.2,13,70.55,3,99,2.8,0
+CUST-10150,2025-02-11,West,Clothing,Home Office,Organic,UPI / Digital Wallet,0.0,No,4,702.09,315.27,12,320.13,1,25,3.3,0
+CUST-10151,2026-09-09,South,Electronics,Home Office,Organic,Credit Card,0.2,Yes,3,2345.62,-104.98,51,772.41,1,44,3.9,0
+CUST-10152,2025-07-22,South,Electronics,Consumer,Email,Credit Card,0.15,Yes,1,568.18,-125.37,9,140.23,3,96,2.3,1
+CUST-10153,2026-10-23,North,Clothing,Corporate,Paid Search,Debit Card,0.0,No,2,328.76,94.49,21,145.45,0,41,4.9,0
+CUST-10154,2025-07-31,South,Electronics,Home Office,Organic,Credit Card,0.0,No,5,3422.56,955.98,23,1205.81,1,19,4.1,0
+CUST-10155,2025-11-09,East,Home & Kitchen,Home Office,Organic,Net Banking,0.25,Yes,3,1015.2,-95.79,29,327.16,1,39,3.3,0
+CUST-10156,2026-04-22,North,Furniture,Home Office,Paid Search,UPI / Digital Wallet,0.2,Yes,5,3474.14,50.08,20,1171.21,3,80,3.0,0
+CUST-10157,2025-04-01,South,Electronics,Corporate,Organic,Net Banking,0.0,No,4,1987.62,577.4,49,531.88,0,16,3.6,0
+CUST-10158,2026-02-06,West,Clothing,Consumer,Organic,Credit Card,0.0,No,1,132.71,20.72,54,82.41,2,4,3.8,0
+CUST-10159,2025-12-30,North,Home & Kitchen,Home Office,Referral,Debit Card,0.05,Yes,6,1878.78,360.91,43,529.18,2,9,3.5,0
+CUST-10160,2026-07-19,South,Electronics,Corporate,Paid Search,UPI / Digital Wallet,0.3,Yes,3,3217.21,-314.51,24,1307.86,4,103,1.9,0
+CUST-10161,2026-12-19,East,Beauty,Corporate,Referral,Credit Card,0.05,Yes,4,674.83,136.66,33,158.48,4,14,2.6,0
+CUST-10162,2026-04-24,North,Clothing,Consumer,Referral,Debit Card,0.0,No,3,435.55,177.21,16,133.88,1,13,5.0,0
+CUST-10163,2025-10-22,North,Electronics,Corporate,Organic,Debit Card,0.0,No,3,2325.71,903.6,37,1224.07,5,35,2.6,1
+CUST-10164,2025-10-20,North,Electronics,Consumer,Social,Net Banking,0.0,No,2,1072.0,280.9,13,262.42,5,11,2.5,1
+CUST-10165,2025-10-28,West,Beauty,Corporate,Email,UPI / Digital Wallet,0.05,Yes,6,834.88,275.54,10,216.09,2,47,3.0,0
+CUST-10166,2026-08-10,North,Electronics,Consumer,Email,Credit Card,0.0,No,1,634.96,200.89,10,266.83,3,49,3.3,0
+CUST-10167,2025-08-20,North,Home & Kitchen,Corporate,Organic,Debit Card,0.0,No,5,1417.13,578.72,27,570.86,0,62,3.4,0
+CUST-10168,2025-05-01,North,Electronics,Home Office,Organic,Debit Card,0.25,Yes,2,1700.64,-252.64,45,491.34,6,8,1.9,0
+CUST-10169,2025-08-29,North,Electronics,Consumer,Organic,Credit Card,0.0,No,5,2222.9,686.28,47,528.65,3,12,3.3,0
+CUST-10170,2025-01-17,East,Furniture,Consumer,Email,Debit Card,0.05,Yes,2,1001.93,155.08,3,410.96,2,41,3.3,1
+CUST-10171,2025-03-18,North,Electronics,Consumer,Referral,Credit Card,0.2,Yes,2,1522.54,-60.1,34,380.39,3,25,3.0,0
+CUST-10172,2025-03-06,East,Electronics,Home Office,Email,Credit Card,0.0,No,1,708.08,235.61,10,279.77,1,20,3.3,0
+CUST-10173,2026-07-10,East,Clothing,Corporate,Social,Debit Card,0.15,Yes,3,799.37,-70.84,66,258.94,1,1,3.7,0
+CUST-10174,2026-06-05,West,Furniture,Consumer,Referral,Credit Card,0.0,No,2,904.54,217.28,8,310.73,2,5,3.4,0
+CUST-10175,2026-05-17,North,Clothing,Consumer,Email,Debit Card,0.0,No,3,416.52,168.77,5,199.36,2,22,3.2,0
+CUST-10176,2025-11-29,West,Electronics,Consumer,Organic,Credit Card,0.3,Yes,6,3800.84,-638.31,34,970.11,0,75,3.8,0
+CUST-10177,2026-06-01,East,Beauty,Consumer,Referral,UPI / Digital Wallet,0.25,Yes,2,267.19,-128.71,15,82.47,4,86,3.7,1
+CUST-10178,2025-04-27,North,Home & Kitchen,Home Office,Paid Search,Credit Card,0.0,No,3,704.17,236.42,15,172.06,3,21,4.0,0
+CUST-10179,2026-10-11,West,Furniture,Corporate,Organic,Net Banking,0.3,Yes,4,2825.43,-302.73,12,1404.23,1,32,4.8,0
+CUST-10180,2025-12-27,West,Furniture,Consumer,Paid Search,Credit Card,0.0,No,3,1115.55,370.17,13,481.35,2,36,3.1,0
+CUST-10181,2026-11-07,North,Home & Kitchen,Home Office,Referral,Debit Card,0.1,Yes,6,1374.67,145.04,35,355.99,3,11,4.2,0
+CUST-10182,2025-04-20,West,Clothing,Consumer,Organic,Credit Card,0.3,Yes,5,556.94,-145.98,10,178.46,2,3,3.8,0
+CUST-10183,2025-12-25,South,Electronics,Home Office,Paid Search,Credit Card,0.0,No,1,604.97,203.18,18,247.49,1,14,4.4,0
+CUST-10184,2026-05-17,East,Home & Kitchen,Consumer,Organic,Debit Card,0.35,Yes,4,1789.14,-280.71,9,582.92,2,10,3.9,0
+CUST-10185,2025-12-23,West,Home & Kitchen,Corporate,Organic,UPI / Digital Wallet,0.0,No,2,711.8,304.66,21,294.77,0,31,3.8,0
+CUST-10186,2025-11-18,South,Beauty,Home Office,Organic,Net Banking,0.0,No,1,78.37,27.16,14,20.0,1,36,4.1,0
+CUST-10187,2025-04-30,West,Home & Kitchen,Consumer,Social,Credit Card,0.3,Yes,6,1691.26,-235.45,26,888.81,1,18,4.1,0
+CUST-10188,2025-10-02,South,Electronics,Corporate,Referral,Credit Card,0.0,No,2,1050.12,303.76,28,332.04,3,30,2.2,0
+CUST-10189,2025-06-21,West,Clothing,Home Office,Organic,UPI / Digital Wallet,0.0,No,1,117.93,51.46,46,64.54,3,19,3.2,1
+CUST-10190,2025-08-06,East,Home & Kitchen,Consumer,Paid Search,Debit Card,0.0,No,2,326.61,,64,102.79,3,17,3.8,0
+CUST-10191,2026-05-08,North,Clothing,Consumer,Organic,Credit Card,0.15,Yes,6,1143.54,16.39,12,318.2,0,14,4.3,0
+CUST-10192,2026-03-30,South,Furniture,Corporate,Organic,UPI / Digital Wallet,0.3,Yes,4,3461.96,-276.58,30,921.02,3,113,2.8,1
+CUST-10193,2026-03-14,South,Clothing,Consumer,Email,Debit Card,0.0,No,5,798.87,269.06,14,284.37,1,9,3.5,0
+CUST-10194,2025-09-18,North,Electronics,Consumer,Email,Debit Card,0.0,No,3,1674.13,501.79,27,720.34,2,19,3.7,0
+CUST-10195,2026-11-22,North,Home & Kitchen,Consumer,Email,Credit Card,0.0,No,1,230.0,37.19,26,93.39,1,40,3.6,0
+CUST-10196,2025-03-05,South,Home & Kitchen,Corporate,Paid Search,Debit Card,0.0,No,2,551.26,234.29,26,159.73,2,1,3.6,0
+CUST-10197,2025-09-04,North,Beauty,Consumer,Email,Credit Card,0.0,No,1,66.29,-8.28,31,34.53,3,13,2.9,0
+CUST-10198,2025-03-26,North,Clothing,Consumer,Organic,UPI / Digital Wallet,0.15,Yes,4,514.44,76.18,21,163.47,4,2,3.6,0
+CUST-10199,2025-09-02,East,Home & Kitchen,Home Office,Organic,Credit Card,0.0,No,2,339.66,113.27,15,91.06,1,1,4.2,0
+CUST-10200,2026-11-24,East,Clothing,Corporate,Referral,UPI / Digital Wallet,0.3,Yes,6,1689.97,-95.67,21,358.33,2,7,3.8,0
+CUST-10201,2025-09-21,East,Home & Kitchen,Home Office,Social,UPI / Digital Wallet,0.15,Yes,3,778.63,27.04,61,227.7,3,20,4.4,0
+CUST-10202,2026-10-17,South,Electronics,Consumer,Referral,UPI / Digital Wallet,0.0,No,2,882.53,263.78,13,318.04,1,52,3.8,0
+CUST-10203,2025-12-23,West,Beauty,Home Office,Referral,Credit Card,0.0,No,5,477.6,186.48,16,96.35,2,18,4.2,0
+CUST-10204,2026-05-19,East,Beauty,Corporate,Email,Credit Card,0.05,Yes,3,403.6,78.47,12,112.44,3,14,3.4,0
+CUST-10205,2025-11-26,North,Home & Kitchen,Consumer,Referral,Debit Card,0.0,No,1,252.66,116.67,5,66.1,2,35,3.2,1
+CUST-10206,2025-07-11,North,Home & Kitchen,Home Office,Paid Search,Debit Card,0.0,No,3,628.93,275.56,19,164.68,2,92,2.4,1
+CUST-10207,2026-07-05,East,Electronics,Consumer,Organic,Net Banking,0.0,No,2,1400.97,371.27,28,420.65,3,7,3.5,0
+CUST-10208,2026-11-29,North,Home & Kitchen,Consumer,Organic,Credit Card,0.0,No,4,1127.23,339.24,10,431.79,3,24,1.8,1
+CUST-10209,2025-07-09,South,Clothing,Consumer,Organic,UPI / Digital Wallet,0.25,Yes,4,557.77,-136.79,42,299.56,2,1,3.8,0
+CUST-10210,2026-07-15,West,Home & Kitchen,Corporate,Organic,Credit Card,0.0,No,4,1308.04,434.25,25,379.03,1,72,3.6,0
+CUST-10211,2025-07-08,North,Electronics,Consumer,Paid Search,Credit Card,0.35,Yes,6,4509.24,-664.6,35,1321.46,5,23,2.5,0
+CUST-10212,2026-06-01,North,Home & Kitchen,Consumer,Social,Credit Card,0.2,Yes,5,1611.43,51.28,24,762.03,2,6,3.6,0
+CUST-10213,2026-07-23,West,Electronics,Consumer,Social,UPI / Digital Wallet,0.2,Yes,2,1692.06,-131.99,18,740.73,1,15,3.2,0
+CUST-10214,2025-11-20,East,Home & Kitchen,Consumer,Email,Credit Card,0.1,Yes,3,598.71,64.61,15,186.34,3,22,4.0,0
+CUST-10215,2026-06-15,North,Home & Kitchen,Consumer,Organic,Credit Card,0.0,No,3,815.12,257.68,23,395.29,0,12,4.0,0
+CUST-10216,2025-07-16,West,Electronics,Corporate,Social,UPI / Digital Wallet,0.1,Yes,4,3208.38,315.22,24,924.65,2,36,2.9,0
+CUST-10217,2025-02-27,West,Clothing,Consumer,Paid Search,Debit Card,0.0,No,2,258.52,97.98,14,64.63,1,47,3.9,0
+CUST-10218,2025-03-11,East,Furniture,Consumer,Organic,Credit Card,0.2,Yes,6,3775.13,33.24,17,1408.24,1,1,4.0,0
+CUST-10219,2025-11-18,East,Home & Kitchen,Corporate,Paid Search,Credit Card,0.1,Yes,6,2172.45,357.68,54,881.7,4,17,2.8,0
+CUST-10220,2026-10-12,South,Electronics,Consumer,Paid Search,Debit Card,0.0,No,2,1291.06,372.85,21,460.66,1,46,3.3,0
+CUST-10221,2025-04-02,North,Clothing,Corporate,Organic,Credit Card,0.0,No,4,768.2,337.39,22,295.91,2,43,3.3,0
+CUST-10222,2025-11-25,East,Clothing,Consumer,Social,Credit Card,0.0,No,5,693.62,296.2,47,208.41,1,32,4.5,0
+CUST-10223,2026-05-22,South,Home & Kitchen,Consumer,Social,Debit Card,0.0,No,1,311.35,61.0,25,95.47,1,57,3.8,0
+CUST-10224,2025-05-26,East,Home & Kitchen,Consumer,Email,Credit Card,0.1,Yes,3,788.42,34.35,19,213.58,2,14,3.6,0
+CUST-10225,2026-06-04,West,Electronics,Consumer,Organic,Debit Card,0.0,No,4,2667.55,694.82,35,1403.79,2,75,3.6,1
+CUST-10226,2025-08-09,North,Home & Kitchen,Consumer,Social,Credit Card,0.0,No,3,680.67,233.19,30,170.28,1,2,4.0,0
+CUST-10227,2026-08-06,East,Home & Kitchen,Corporate,Email,Credit Card,0.1,Yes,4,1440.93,182.71,23,559.6,2,8,3.8,0
+CUST-10228,2026-02-22,North,Furniture,Consumer,Organic,Credit Card,0.0,No,3,1201.39,317.19,24,299.6,1,1,4.0,0
+CUST-10229,2026-01-29,West,Electronics,Corporate,Email,Credit Card,0.0,No,1,827.46,248.19,16,399.94,3,26,3.5,0
+CUST-10230,2025-05-08,North,Clothing,Corporate,Paid Search,Credit Card,0.0,No,3,511.32,189.15,9,197.65,0,45,3.6,0
+CUST-10231,2025-11-30,East,Clothing,Consumer,Paid Search,Credit Card,0.0,No,3,308.9,95.48,28,68.44,2,17,2.9,0
+CUST-10232,2026-09-09,East,Electronics,Consumer,Organic,Net Banking,0.0,No,5,3285.61,673.18,6,1312.17,1,10,4.4,0
+CUST-10233,2025-01-15,South,Clothing,Consumer,Paid Search,UPI / Digital Wallet,0.15,Yes,1,174.31,-81.59,9,48.0,1,9,4.7,0
+CUST-10234,2026-07-01,East,Electronics,Consumer,Organic,Credit Card,0.0,No,1,480.16,161.28,17,253.2,5,35,2.0,1
+CUST-10235,2025-12-21,East,Electronics,Consumer,Organic,Debit Card,0.05,Yes,1,773.11,114.49,16,380.78,0,20,4.2,0
+CUST-10236,2026-06-03,East,Home & Kitchen,Corporate,Organic,Debit Card,0.25,Yes,4,1099.7,-136.18,30,340.98,0,119,3.1,0
+CUST-10237,2026-04-23,West,Electronics,Home Office,Referral,UPI / Digital Wallet,0.15,Yes,6,5183.34,231.0,34,1741.48,2,32,3.9,0
+CUST-10238,2025-11-08,West,Home & Kitchen,Consumer,Paid Search,Credit Card,0.0,No,4,1032.49,437.72,59,402.42,2,40,3.5,0
+CUST-10239,2025-08-11,South,Electronics,Corporate,Paid Search,Credit Card,0.0,No,5,3240.89,1065.16,6,1277.73,2,2,5.0,0
+CUST-10240,2026-03-28,East,Home & Kitchen,Corporate,Paid Search,Credit Card,0.0,No,5,1656.48,537.74,26,743.89,1,135,2.7,1
+CUST-10241,2025-04-11,North,Clothing,Consumer,Referral,Credit Card,0.0,No,4,591.58,193.34,25,118.44,2,15,4.4,0
+CUST-10242,2026-02-25,West,Furniture,Corporate,Email,Credit Card,0.0,No,4,1963.26,632.1,23,606.72,0,152,3.9,0
+CUST-10243,2025-03-10,East,Furniture,Corporate,Referral,UPI / Digital Wallet,0.0,No,2,1168.33,337.23,28,526.78,0,15,4.4,0
+CUST-10244,2026-04-13,South,Electronics,Home Office,Paid Search,Net Banking,0.15,Yes,5,4639.63,258.23,31,1687.23,3,61,2.9,0
+CUST-10245,2026-03-29,North,Home & Kitchen,Home Office,Organic,Credit Card,0.0,No,4,1419.35,413.29,43,396.65,3,1,3.5,0
+CUST-10246,2025-03-02,West,Electronics,Consumer,Email,Debit Card,0.1,Yes,5,2704.94,234.94,24,730.27,1,18,3.8,0
+CUST-10247,2026-06-30,South,Clothing,Consumer,Paid Search,Credit Card,0.2,Yes,5,928.28,-83.45,50,532.1,3,11,3.9,0
+CUST-10248,2025-10-27,East,Electronics,Corporate,Social,Debit Card,0.35,Yes,3,2267.1,-550.29,24,710.87,1,9,3.4,0
+CUST-10249,2026-07-21,North,Clothing,Consumer,Referral,Debit Card,0.15,Yes,2,321.04,-22.0,15,195.3,2,13,3.5,0
+CUST-10250,2025-01-30,West,Electronics,Consumer,Paid Search,Credit Card,0.0,No,5,2805.86,997.54,23,1223.2,1,13,3.7,0
+CUST-10251,2025-05-10,North,Beauty,Home Office,Referral,UPI / Digital Wallet,0.0,No,3,293.14,79.25,11,80.23,4,30,1.9,0
+CUST-10252,2025-12-22,North,Clothing,Consumer,Email,Net Banking,0.2,Yes,5,764.13,-62.53,11,199.42,3,8,3.8,0
+CUST-10253,2025-05-16,West,Home & Kitchen,Consumer,Organic,Debit Card,0.0,No,4,790.77,284.94,18,395.69,2,17,4.1,0
+CUST-10254,2025-08-26,West,Clothing,Home Office,Paid Search,UPI / Digital Wallet,0.2,Yes,3,480.69,-61.62,16,126.33,2,7,3.3,0
+CUST-10255,2026-04-21,North,Clothing,Consumer,Organic,Debit Card,0.3,Yes,3,566.95,-183.46,42,174.82,1,11,4.4,0
+CUST-10256,2025-04-15,South,Electronics,Consumer,Social,Credit Card,0.15,Yes,5,2800.6,217.26,18,755.52,1,55,2.7,0
+CUST-10257,2026-05-03,East,Beauty,Home Office,Organic,Credit Card,0.15,Yes,2,276.99,3.12,10,47.3,4,1,3.1,0
+CUST-10258,2025-03-16,West,Furniture,Consumer,Paid Search,Debit Card,0.1,Yes,2,1020.99,140.7,20,345.64,2,91,2.9,1
+CUST-10259,2025-05-07,South,Electronics,Consumer,Email,Credit Card,0.2,Yes,3,1867.42,-95.64,24,444.68,0,15,4.2,1
+CUST-10260,2026-02-28,East,Furniture,Consumer,Organic,UPI / Digital Wallet,0.25,Yes,5,3272.51,-242.08,21,1422.98,0,17,4.2,0
+CUST-10261,2026-07-26,East,Clothing,Home Office,Organic,Debit Card,0.2,Yes,2,446.21,-55.05,10,145.29,3,97,2.6,1
+CUST-10262,2025-05-03,East,Electronics,Consumer,Email,Credit Card,0.0,No,1,509.69,120.47,45,191.3,2,24,3.3,0
+CUST-10263,2025-08-04,West,Home & Kitchen,Consumer,Organic,Credit Card,0.15,Yes,2,486.06,6.42,5,151.0,0,101,3.4,0
+CUST-10264,2026-10-29,East,Electronics,Consumer,Paid Search,Net Banking,0.2,Yes,4,4102.05,211.73,21,2049.25,2,20,4.3,0
+CUST-10265,2026-12-14,North,Electronics,Consumer,Paid Search,Credit Card,0.0,No,1,862.96,282.18,9,326.98,0,1,3.9,0
+CUST-10266,2026-02-23,West,Home & Kitchen,Home Office,Organic,Credit Card,0.05,Yes,4,1089.84,238.63,36,302.19,2,16,4.8,0
+CUST-10267,2025-11-18,West,Electronics,Consumer,Organic,Credit Card,0.0,No,1,452.84,164.53,26,175.84,3,23,2.9,1
+CUST-10268,2025-09-07,West,Beauty,Home Office,Social,Debit Card,0.1,Yes,3,276.21,11.29,24,119.36,4,86,2.6,0
+CUST-10269,2026-03-17,North,Home & Kitchen,Consumer,Referral,Net Banking,0.0,No,1,286.91,82.67,17,92.23,2,62,3.5,1
+CUST-10270,2026-03-02,North,Furniture,Consumer,Organic,Credit Card,0.0,No,1,490.85,131.03,42,146.5,3,1,3.2,0
+CUST-10271,2025-08-01,East,Home & Kitchen,Home Office,Referral,Net Banking,0.0,No,3,692.89,200.34,17,295.45,0,24,4.8,0
+CUST-10272,2025-01-17,North,Furniture,Consumer,Email,Credit Card,0.0,No,4,2027.29,762.34,53,752.63,3,74,3.1,0
+CUST-10273,2025-04-20,West,Clothing,Consumer,Email,Debit Card,0.1,Yes,1,163.3,-3.9,11,25.47,0,57,3.7,0
+CUST-10274,2026-11-22,South,Clothing,Home Office,Social,Credit Card,0.15,Yes,4,931.0,20.73,20,199.05,1,4,4.7,0
+CUST-10275,2025-10-29,East,Clothing,Consumer,Social,Debit Card,0.35,Yes,6,1030.75,-200.36,31,267.36,4,43,2.2,0
+CUST-10276,2025-12-14,West,Beauty,Corporate,Social,Debit Card,0.0,No,4,414.5,158.23,27,212.35,4,96,2.1,1
+CUST-10277,2025-12-03,South,Electronics,Home Office,Paid Search,Debit Card,0.05,Yes,4,3480.11,562.09,19,892.34,1,46,3.9,0
+CUST-10278,2026-07-18,South,Clothing,Consumer,Email,Credit Card,0.1,Yes,2,327.46,22.48,6,70.06,3,80,3.2,1
+CUST-10279,2025-02-16,East,Furniture,Consumer,Paid Search,UPI / Digital Wallet,0.0,No,5,2501.17,867.69,22,667.93,1,61,,0
+CUST-10280,2025-03-01,East,Clothing,Consumer,Organic,Net Banking,0.35,Yes,2,307.2,-233.99,16,87.35,3,27,3.1,0
+CUST-10281,2025-07-18,South,Furniture,Consumer,Email,Debit Card,0.1,Yes,5,2471.84,278.38,13,1241.27,3,17,3.1,0
+CUST-10282,2025-12-17,East,Clothing,Consumer,Organic,Debit Card,0.0,No,3,331.39,140.41,32,113.19,2,10,4.2,0
+CUST-10283,2026-04-29,West,Electronics,Corporate,Organic,UPI / Digital Wallet,0.05,Yes,1,909.53,125.95,5,319.04,2,6,3.8,0
+CUST-10284,2025-12-20,South,Clothing,Consumer,Organic,Credit Card,0.0,No,5,617.84,258.08,20,221.92,0,8,3.7,0
+CUST-10285,2025-11-14,North,Clothing,Corporate,Organic,UPI / Digital Wallet,0.0,No,4,431.54,223.0,2,251.67,6,63,1.6,1
+CUST-10286,2026-11-07,South,Electronics,Consumer,Email,Credit Card,0.0,No,2,1213.03,218.71,27,528.21,3,14,,0
+CUST-10287,2025-04-26,South,Electronics,Consumer,Email,UPI / Digital Wallet,0.3,Yes,1,660.77,-219.32,32,179.49,7,55,1.5,1
+CUST-10288,2026-02-16,North,Electronics,Consumer,Paid Search,Credit Card,0.05,Yes,4,3354.27,366.09,22,1619.11,5,55,2.6,0
+CUST-10289,2026-01-26,North,Furniture,Corporate,Organic,Credit Card,0.0,No,3,1997.14,738.06,15,598.91,2,27,4.2,0
+CUST-10290,2025-12-07,East,Beauty,Consumer,Paid Search,Debit Card,0.0,No,1,76.96,-14.64,42,23.69,0,71,4.0,0
+CUST-10291,2026-08-05,South,Clothing,Consumer,Paid Search,Debit Card,0.0,No,5,691.8,242.33,44,235.64,3,20,2.8,0
+CUST-10292,2025-07-12,West,Electronics,Home Office,Social,UPI / Digital Wallet,0.05,Yes,5,3495.46,525.73,25,1753.18,4,50,2.2,0
+CUST-10293,2026-11-18,North,Home & Kitchen,Corporate,Email,Net Banking,0.1,Yes,4,1927.62,214.63,47,915.47,1,96,4.2,0
+CUST-10294,2025-08-27,North,Furniture,Consumer,Paid Search,Credit Card,0.35,Yes,2,960.0,-318.93,11,392.63,0,31,3.4,0
+CUST-10295,2026-01-28,West,Furniture,Home Office,Paid Search,Credit Card,0.05,Yes,3,1729.08,319.44,19,447.44,2,23,3.2,1
+CUST-10296,2026-01-10,West,Clothing,Consumer,Referral,Credit Card,0.25,Yes,3,445.14,-86.9,3,123.08,1,121,3.2,1
+CUST-10297,2026-09-04,South,Electronics,Consumer,Social,Debit Card,0.0,No,1,475.35,129.68,9,118.24,0,99,3.3,1
+CUST-10298,2025-11-13,North,Beauty,Consumer,Paid Search,Debit Card,0.15,Yes,2,214.09,-65.75,8,56.96,3,180,2.3,1
+CUST-10299,2025-07-24,North,Furniture,Consumer,Paid Search,UPI / Digital Wallet,0.0,No,2,890.54,250.79,27,391.48,1,23,3.0,0
+CUST-10300,2025-01-16,East,Electronics,Consumer,Organic,UPI / Digital Wallet,0.0,No,1,572.36,222.92,9,177.15,0,35,3.9,0
+CUST-10301,2025-09-19,South,Furniture,Corporate,Referral,Credit Card,0.1,Yes,2,1551.31,272.13,5,508.83,2,86,3.4,0
+CUST-10302,2026-08-18,North,Electronics,Consumer,Paid Search,Debit Card,0.0,No,2,1686.3,373.03,13,572.99,2,4,4.0,0
+CUST-10303,2025-01-08,North,Electronics,Corporate,Organic,Debit Card,0.0,No,2,1253.16,274.93,14,470.61,4,31,2.6,0
+CUST-10304,2026-10-08,South,Home & Kitchen,Home Office,Referral,Debit Card,0.2,Yes,3,964.0,-65.23,8,364.79,1,43,3.1,0
+CUST-10305,2026-01-26,West,Home & Kitchen,Corporate,Social,Credit Card,0.2,Yes,4,1207.44,41.2,21,386.9,3,33,3.3,0
+CUST-10306,2025-04-11,East,Clothing,Corporate,Organic,Credit Card,0.0,No,3,580.44,193.75,23,148.46,2,26,2.8,0
+CUST-10307,2025-08-06,South,Beauty,Corporate,Organic,Credit Card,0.0,No,1,108.42,76.36,6,36.69,1,69,4.1,0
+CUST-10308,2026-02-03,North,Furniture,Home Office,Organic,Credit Card,0.0,No,5,3078.2,822.1,30,1451.15,0,6,4.3,0
+CUST-10309,2025-08-16,North,Electronics,Consumer,Email,UPI / Digital Wallet,0.0,No,4,1712.92,579.95,11,540.4,1,12,3.5,0
+CUST-10310,2025-03-20,South,Home & Kitchen,Consumer,Organic,Credit Card,0.15,Yes,3,818.48,41.1,14,249.94,2,66,2.6,0
+CUST-10311,2026-04-25,West,Furniture,Consumer,Referral,Debit Card,0.0,No,1,550.75,93.87,26,178.75,3,14,2.9,1
+CUST-10312,2026-04-30,West,Home & Kitchen,Corporate,Referral,Debit Card,0.0,No,5,1707.66,523.01,14,941.77,4,70,1.7,0
+CUST-10313,2025-03-27,West,Beauty,Consumer,Email,UPI / Digital Wallet,0.0,No,4,302.26,113.2,9,148.57,0,1,4.5,0
+CUST-10314,2025-07-22,West,Home & Kitchen,Corporate,Email,Credit Card,0.0,No,3,956.53,352.36,20,267.35,0,21,3.6,0
+CUST-10315,2025-06-25,West,Electronics,Consumer,Paid Search,Credit Card,0.0,No,1,715.49,213.65,36,216.13,1,9,4.1,0
+CUST-10316,2026-04-20,West,Electronics,Home Office,Organic,Credit Card,0.0,No,1,613.84,86.16,34,350.66,2,12,3.9,0
+CUST-10317,2026-06-10,North,Furniture,Consumer,Social,Debit Card,0.15,Yes,2,1462.48,24.59,13,441.83,5,98,2.6,1
+CUST-10318,2026-06-08,North,Beauty,Consumer,Organic,Credit Card,0.0,No,2,132.21,71.22,10,44.86,1,15,4.0,0
+CUST-10319,2026-11-07,South,Electronics,Consumer,Organic,UPI / Digital Wallet,0.1,Yes,3,2556.8,268.93,12,738.15,2,3,4.3,0
+CUST-10320,2026-07-08,East,Electronics,Consumer,Paid Search,Credit Card,0.0,No,3,1371.73,259.71,34,636.63,1,64,4.2,0
+CUST-10321,2025-08-19,North,Furniture,Consumer,Organic,Credit Card,0.0,No,1,386.6,143.23,12,146.95,3,79,2.9,0
+CUST-10322,2025-03-19,West,Electronics,Consumer,Paid Search,Credit Card,0.0,No,2,865.44,281.52,46,205.01,2,20,3.7,0
+CUST-10323,2026-03-19,East,Electronics,Consumer,Social,UPI / Digital Wallet,0.2,Yes,5,3925.85,38.5,26,1496.08,3,11,3.0,0
+CUST-10324,2026-10-22,East,Furniture,Consumer,Social,UPI / Digital Wallet,0.0,No,5,2805.65,824.72,19,1046.95,2,1,3.1,0
+CUST-10325,2026-12-04,North,Furniture,Consumer,Email,UPI / Digital Wallet,0.3,Yes,2,991.08,-199.18,13,508.92,3,62,3.6,0
+CUST-10326,2025-06-15,North,Beauty,Consumer,Social,Debit Card,0.1,Yes,4,398.76,18.67,20,221.03,1,45,3.9,0
+CUST-10327,2025-06-20,North,Home & Kitchen,Consumer,Paid Search,UPI / Digital Wallet,0.1,Yes,5,1199.5,106.9,9,290.39,1,32,4.1,0
+CUST-10328,2025-01-27,West,Clothing,Consumer,Social,UPI / Digital Wallet,0.0,No,3,426.82,94.06,6,109.21,2,30,3.1,0
+CUST-10329,2025-04-12,East,Beauty,Consumer,Paid Search,Credit Card,0.15,Yes,2,230.0,-5.97,26,124.58,1,65,4.3,0
+CUST-10330,2026-02-04,East,Clothing,Consumer,Organic,Debit Card,0.0,No,3,364.76,145.75,19,89.22,3,7,3.2,0
+CUST-10331,2026-01-29,South,Electronics,Consumer,Referral,UPI / Digital Wallet,0.2,Yes,3,2054.96,-65.35,30,920.61,4,24,2.5,0
+CUST-10332,2025-09-25,South,Furniture,Corporate,Organic,Credit Card,0.0,No,2,1342.82,421.53,23,430.25,0,50,3.5,0
+CUST-10333,2025-08-12,South,Home & Kitchen,Home Office,Organic,Debit Card,0.0,No,5,1234.19,432.72,13,372.91,2,17,4.4,0
+CUST-10334,2026-08-21,West,Beauty,Home Office,Organic,Debit Card,0.0,No,4,374.32,174.92,34,172.92,0,68,3.1,0
+CUST-10335,2025-11-28,West,Electronics,Consumer,Paid Search,Debit Card,0.0,No,3,1511.42,461.07,14,488.34,0,23,3.7,0
+CUST-10336,2026-08-05,North,Beauty,Corporate,Paid Search,Credit Card,0.0,No,1,123.4,74.4,39,29.45,0,28,5.0,0
+CUST-10337,2026-11-25,West,Home & Kitchen,Consumer,Email,UPI / Digital Wallet,0.0,No,5,1113.45,324.53,13,481.05,2,36,3.9,0
+CUST-10338,2025-08-17,North,Home & Kitchen,Corporate,Referral,UPI / Digital Wallet,0.0,No,1,195.35,108.57,7,76.06,1,73,3.0,0
+CUST-10339,2025-05-26,West,Beauty,Corporate,Paid Search,Credit Card,0.2,Yes,4,520.51,-17.31,43,241.17,2,2,3.1,0
+CUST-10340,2026-11-18,North,Clothing,Home Office,Email,Credit Card,0.1,Yes,2,502.31,78.65,13,237.29,2,70,,1
+CUST-10341,2026-04-03,South,Home & Kitchen,Home Office,Paid Search,Credit Card,0.0,No,2,535.27,80.69,14,92.77,0,1,4.3,0
+CUST-10342,2025-07-29,West,Home & Kitchen,Consumer,Social,Credit Card,0.0,No,1,201.81,29.25,8,54.71,3,52,3.4,1
+CUST-10343,2026-03-24,North,Furniture,Corporate,Organic,Net Banking,0.0,No,2,1407.28,374.14,18,515.1,1,2,4.8,0
+CUST-10344,2026-01-06,South,Furniture,Corporate,Organic,Debit Card,0.0,No,4,3337.12,1040.0,8,1355.0,3,87,1.7,0
+CUST-10345,2026-10-14,South,Home & Kitchen,Consumer,Paid Search,Credit Card,0.15,Yes,4,1181.71,106.03,42,644.94,3,59,2.2,1
+CUST-10346,2025-07-04,North,Electronics,Home Office,Email,Credit Card,0.0,No,1,693.4,164.93,15,281.26,0,16,4.1,0
+CUST-10347,2026-12-15,East,Electronics,Consumer,Social,Net Banking,0.0,No,2,1191.95,281.41,10,462.35,4,65,4.1,1
+CUST-10348,2026-11-05,West,Beauty,Home Office,Email,Credit Card,0.0,No,1,105.71,-26.62,20,50.11,2,17,,0
+CUST-10349,2025-05-11,West,Beauty,Corporate,Social,UPI / Digital Wallet,0.0,No,3,344.75,178.11,63,120.5,1,84,3.5,0
+CUST-10350,2025-04-29,South,Beauty,Consumer,Paid Search,Credit Card,0.0,No,5,382.5,159.27,20,120.74,3,96,2.0,1
+CUST-10351,2026-01-19,East,Electronics,Corporate,Organic,Credit Card,0.0,No,5,3734.57,1087.96,16,903.66,1,16,2.7,0
+CUST-10352,2025-02-02,North,Clothing,Consumer,Organic,UPI / Digital Wallet,0.0,No,5,695.9,274.52,19,270.01,1,13,3.9,0
+CUST-10353,2025-08-04,North,Furniture,Corporate,Organic,Credit Card,0.15,Yes,1,608.24,62.31,31,151.0,1,30,3.7,0
+CUST-10354,2025-11-10,North,Furniture,Corporate,Paid Search,UPI / Digital Wallet,0.0,No,3,1688.67,558.28,29,447.73,1,3,3.8,0
+CUST-10355,2026-11-29,West,Electronics,Corporate,Paid Search,Credit Card,0.0,No,1,917.83,187.57,22,193.65,4,104,2.1,1
+CUST-10356,2026-12-16,West,Home & Kitchen,Home Office,Paid Search,UPI / Digital Wallet,0.35,Yes,4,1292.61,-284.13,34,364.62,0,53,3.4,0
+CUST-10357,2025-04-20,West,Electronics,Consumer,Email,UPI / Digital Wallet,0.25,Yes,3,2471.35,-97.18,20,1093.91,0,57,3.3,1
+CUST-10358,2026-10-05,East,Clothing,Consumer,Paid Search,UPI / Digital Wallet,0.0,No,4,594.31,205.9,17,271.52,2,49,4.1,0
+CUST-10359,2025-03-07,South,Electronics,Consumer,Email,Credit Card,0.1,Yes,3,1942.9,158.16,20,511.79,4,1,2.6,0
+CUST-10360,2026-06-23,East,Electronics,Consumer,Email,UPI / Digital Wallet,0.0,No,1,454.82,112.2,13,165.99,3,58,2.8,0
+CUST-10361,2026-09-01,East,Electronics,Consumer,Paid Search,Net Banking,0.1,Yes,4,2844.29,212.28,31,721.21,5,39,2.5,0
+CUST-10362,2026-10-04,South,Beauty,Consumer,Paid Search,Credit Card,0.15,Yes,4,505.1,11.43,13,156.62,3,102,3.0,1
+CUST-10363,2025-06-10,North,Furniture,Consumer,Email,Credit Card,0.0,No,4,2243.99,618.97,4,967.38,3,39,2.6,0
+CUST-10364,2026-10-06,North,Beauty,Consumer,Email,UPI / Digital Wallet,0.1,Yes,1,128.19,-35.41,6,50.0,1,11,4.4,0
+CUST-10365,2025-03-25,West,Clothing,Home Office,Paid Search,Credit Card,0.1,Yes,5,1041.49,180.05,24,268.51,4,58,2.3,1
+CUST-10366,2026-01-09,South,Clothing,Consumer,Paid Search,UPI / Digital Wallet,0.0,No,3,343.43,70.14,12,185.03,1,30,3.6,0
+CUST-10367,2025-12-05,West,Clothing,Home Office,Email,UPI / Digital Wallet,0.0,No,4,580.2,,30,172.3,2,29,4.4,0
+CUST-10368,2025-08-16,North,Home & Kitchen,Consumer,Email,Credit Card,0.35,Yes,5,1536.44,-298.92,19,389.54,2,10,3.1,0
+CUST-10369,2025-01-16,East,Clothing,Consumer,Organic,Debit Card,0.0,No,2,199.37,42.44,31,111.5,1,96,3.6,0
+CUST-10370,2026-07-10,North,Furniture,Consumer,Paid Search,Debit Card,0.0,No,4,2364.48,596.68,4,988.67,6,18,3.0,0
+CUST-10371,2025-08-30,North,Furniture,Consumer,Referral,Credit Card,0.0,No,1,465.8,134.93,13,196.21,2,2,3.8,0
+CUST-10372,2026-04-22,North,Furniture,Consumer,Organic,UPI / Digital Wallet,0.2,Yes,6,4215.24,115.34,10,1116.07,2,8,3.6,0
+CUST-10373,2025-10-23,North,Electronics,Consumer,Social,Credit Card,0.15,Yes,3,1814.25,52.23,70,592.39,1,6,5.0,0
+CUST-10374,2025-09-27,West,Home & Kitchen,Consumer,Organic,Credit Card,0.0,No,4,666.71,278.45,14,353.37,5,1,2.8,0
+CUST-10375,2026-10-01,South,Electronics,Consumer,Paid Search,UPI / Digital Wallet,0.0,No,4,3107.21,796.6,6,1485.32,4,4,3.2,0
+CUST-10376,2025-03-10,East,Electronics,Corporate,Paid Search,Credit Card,0.3,Yes,5,5027.61,-565.16,24,1872.79,1,13,3.7,0
+CUST-10377,2026-06-15,South,Home & Kitchen,Consumer,Organic,UPI / Digital Wallet,0.0,No,2,527.35,158.75,9,234.77,4,6,3.2,0
+CUST-10378,2026-06-22,South,Clothing,Home Office,Referral,Credit Card,0.15,Yes,4,817.79,2.06,33,317.72,2,19,4.1,1
+CUST-10379,2025-10-01,East,Home & Kitchen,Consumer,Paid Search,Debit Card,0.0,No,3,592.76,210.8,36,185.6,3,106,2.4,1
+CUST-10380,2025-07-08,North,Electronics,Home Office,Referral,Credit Card,0.0,No,4,2441.51,660.57,10,1346.47,3,55,1.8,1
+CUST-10381,2025-01-04,West,Beauty,Corporate,Paid Search,UPI / Digital Wallet,0.0,No,4,419.75,223.01,12,122.1,2,50,3.6,1
+CUST-10382,2026-11-06,West,Beauty,Home Office,Referral,UPI / Digital Wallet,0.0,No,3,366.31,185.68,22,103.15,0,3,3.6,0
+CUST-10383,2026-11-14,East,Clothing,Home Office,Referral,UPI / Digital Wallet,0.15,Yes,1,185.75,-36.22,34,51.25,3,22,3.6,0
+CUST-10384,2025-06-23,South,Furniture,Consumer,Email,Net Banking,0.0,No,2,693.59,278.46,24,210.25,2,38,3.4,0
+CUST-10385,2025-01-23,North,Electronics,Corporate,Organic,UPI / Digital Wallet,0.1,Yes,5,3953.63,604.84,14,1846.34,1,28,4.3,0
+CUST-10386,2025-03-30,West,Furniture,Consumer,Email,UPI / Digital Wallet,0.0,No,3,969.21,252.75,7,319.0,3,34,2.6,0
+CUST-10387,2025-02-18,South,Furniture,Corporate,Email,Debit Card,0.0,No,4,2092.46,637.08,48,789.28,1,30,3.4,0
+CUST-10388,2026-08-22,North,Furniture,Corporate,Referral,Net Banking,0.1,Yes,2,1514.19,58.11,24,656.95,3,44,2.9,0
+CUST-10389,2026-10-05,South,Furniture,Consumer,Paid Search,Debit Card,0.2,Yes,5,3379.26,74.05,54,1073.99,1,109,2.3,1
+CUST-10390,2025-04-21,West,Clothing,Home Office,Organic,UPI / Digital Wallet,0.25,Yes,4,985.26,-68.63,26,562.23,3,12,3.9,0
+CUST-10391,2026-06-22,East,Furniture,Consumer,Organic,Credit Card,0.2,Yes,3,1419.12,-96.72,50,555.6,3,12,2.4,0
+CUST-10392,2025-05-10,West,Home & Kitchen,Corporate,Email,Debit Card,0.25,Yes,2,969.34,-131.5,11,303.9,1,8,4.5,0
+CUST-10393,2025-09-22,West,Electronics,Corporate,Referral,UPI / Digital Wallet,0.0,No,2,1293.09,446.01,12,484.28,2,10,3.8,0
+CUST-10394,2026-03-08,North,Electronics,Consumer,Organic,Credit Card,0.0,No,3,2028.15,393.02,17,943.0,2,16,3.5,0
+CUST-10395,2026-06-03,West,Furniture,Corporate,Social,Credit Card,0.0,No,2,1099.84,276.69,10,639.94,0,40,4.1,0
+CUST-10396,2026-09-22,South,Home & Kitchen,Corporate,Referral,Net Banking,0.0,No,2,714.92,207.01,6,273.57,3,24,3.4,0
+CUST-10397,2025-02-02,East,Clothing,Consumer,Organic,Debit Card,0.0,No,2,247.17,148.77,12,78.68,2,80,2.8,1
+CUST-10398,2025-05-22,North,Beauty,Consumer,Organic,Credit Card,0.1,Yes,3,318.31,32.08,26,90.43,2,12,3.8,0
+CUST-10399,2025-07-21,West,Home & Kitchen,Consumer,Email,Credit Card,0.0,No,4,581.64,179.46,8,302.65,2,50,3.7,0
+CUST-10400,2025-08-12,South,Electronics,Corporate,Email,Credit Card,0.0,No,3,2067.9,566.34,9,664.64,1,32,3.2,1
+CUST-10401,2026-12-20,North,Clothing,Consumer,Organic,Debit Card,0.0,No,3,530.28,218.02,13,124.35,0,6,4.4,0
+CUST-10402,2026-07-14,South,Home & Kitchen,Home Office,Social,Net Banking,0.0,No,1,264.61,58.61,10,106.02,4,45,1.3,1
+CUST-10403,2025-08-19,North,Furniture,Home Office,Email,Net Banking,0.0,No,3,1658.33,505.63,14,573.83,3,29,2.1,0
+CUST-10404,2026-12-01,North,Home & Kitchen,Consumer,Referral,Debit Card,0.0,No,5,1476.11,388.59,18,447.42,4,51,3.0,1
+CUST-10405,2025-12-26,East,Clothing,Consumer,Referral,UPI / Digital Wallet,0.0,No,4,477.3,161.73,8,124.63,0,65,3.5,0
+CUST-10406,2025-12-27,South,Home & Kitchen,Corporate,Social,Credit Card,0.1,Yes,4,1712.65,175.95,13,435.43,2,10,3.1,0
+CUST-10407,2025-11-09,West,Home & Kitchen,Corporate,Paid Search,UPI / Digital Wallet,0.0,No,2,537.64,191.93,19,266.34,0,47,3.8,0
+CUST-10408,2025-04-14,South,Furniture,Consumer,Organic,Credit Card,0.1,Yes,2,1117.59,80.34,11,489.81,2,21,3.3,0
+CUST-10409,2026-11-04,East,Electronics,Consumer,Paid Search,Credit Card,0.2,Yes,2,1610.99,-37.41,7,818.18,1,1,3.4,0
+CUST-10410,2025-01-11,South,Home & Kitchen,Consumer,Organic,Net Banking,0.0,No,1,186.92,61.82,11,41.16,1,1,3.1,0
+CUST-10411,2025-05-06,East,Clothing,Home Office,Email,UPI / Digital Wallet,0.15,Yes,4,484.17,78.24,15,270.65,0,57,2.7,0
+CUST-10412,2025-06-15,East,Electronics,Consumer,Organic,Credit Card,0.0,No,5,2659.87,676.35,5,681.09,1,55,3.9,1
+CUST-10413,2025-07-21,South,Home & Kitchen,Home Office,Paid Search,UPI / Digital Wallet,0.2,Yes,6,1383.63,21.52,26,744.9,1,3,3.7,0
+CUST-10414,2025-04-05,West,Home & Kitchen,Consumer,Organic,Debit Card,0.0,No,4,1062.28,388.81,15,331.68,0,28,4.6,0
+CUST-10415,2025-01-13,South,Clothing,Home Office,Paid Search,Credit Card,0.1,Yes,5,982.5,181.78,11,434.22,0,26,3.8,0
+CUST-10416,2026-05-03,North,Furniture,Consumer,Organic,Credit Card,0.0,No,3,1813.81,491.77,6,630.26,2,92,3.1,1
+CUST-10417,2026-11-29,East,Clothing,Consumer,Email,Credit Card,0.25,Yes,2,370.92,-108.45,24,143.86,4,43,2.7,0
+CUST-10418,2025-03-29,West,Electronics,Home Office,Social,Debit Card,0.15,Yes,2,1278.47,5.81,37,387.41,4,83,2.5,0
+CUST-10419,2025-08-02,North,Clothing,Home Office,Organic,Debit Card,0.1,Yes,3,461.85,104.04,13,148.58,3,61,3.0,0
+CUST-10420,2025-12-31,South,Clothing,Consumer,Social,Debit Card,0.0,No,4,681.96,198.5,52,221.67,1,16,3.6,0
+CUST-10421,2026-10-30,West,Home & Kitchen,Consumer,Referral,Credit Card,0.0,No,1,211.88,32.42,18,95.01,4,11,2.4,1
+CUST-10422,2026-05-15,East,Furniture,Consumer,Paid Search,Net Banking,0.0,No,5,1742.31,563.74,19,435.93,1,4,4.4,0
+CUST-10423,2026-07-06,West,Furniture,Consumer,Email,Debit Card,0.1,Yes,5,3673.51,451.41,31,1009.26,4,29,3.8,0
+CUST-10424,2026-02-23,East,Electronics,Consumer,Paid Search,Net Banking,0.0,No,2,1510.08,433.28,25,407.97,3,2,4.3,0
+CUST-10425,2025-10-28,East,Clothing,Home Office,Organic,Credit Card,0.1,Yes,5,1052.66,262.41,8,362.14,0,109,3.1,0
+CUST-10426,2025-05-24,South,Electronics,Consumer,Email,Debit Card,0.0,No,1,642.75,105.52,13,140.35,0,54,3.4,1
+CUST-10427,2026-09-15,West,Home & Kitchen,Corporate,Organic,UPI / Digital Wallet,0.0,No,3,1101.02,387.84,34,372.34,4,31,2.6,0
+CUST-10428,2026-08-02,South,Electronics,Consumer,Referral,Credit Card,0.05,Yes,2,1520.77,289.11,25,364.15,2,9,3.5,0
+CUST-10429,2025-01-19,East,Home & Kitchen,Consumer,Referral,Credit Card,0.0,No,1,127.38,22.84,52,20.0,1,79,3.3,0
+CUST-10430,2026-05-31,South,Furniture,Corporate,Social,Credit Card,0.0,No,1,710.6,257.5,23,322.82,0,65,3.2,0
+CUST-10431,2025-03-02,East,Home & Kitchen,Consumer,Email,Credit Card,0.1,Yes,4,1119.25,203.15,26,539.27,1,1,3.1,0
+CUST-10432,2026-06-17,East,Clothing,Corporate,Email,Debit Card,0.1,Yes,4,994.13,75.27,11,254.64,5,51,2.5,1
+CUST-10433,2026-08-18,South,Electronics,Consumer,Referral,Credit Card,0.3,Yes,5,3895.42,-427.23,36,1146.06,3,13,1.4,0
+CUST-10434,2025-04-05,West,Home & Kitchen,Home Office,Organic,Credit Card,0.15,Yes,6,1531.36,96.42,3,478.87,1,85,3.2,0
+CUST-10435,2025-11-09,South,Clothing,Corporate,Organic,Debit Card,0.3,Yes,5,910.6,-144.88,21,198.31,4,2,2.6,0
+CUST-10436,2025-03-31,East,Electronics,Home Office,Email,Credit Card,0.0,No,5,3849.56,1044.64,26,1249.17,1,10,4.3,0
+CUST-10437,2026-02-13,South,Furniture,Consumer,Paid Search,Credit Card,0.3,Yes,1,828.43,-248.27,22,296.84,2,129,3.2,1
+CUST-10438,2026-10-30,South,Clothing,Consumer,Paid Search,UPI / Digital Wallet,0.0,No,4,587.65,276.79,18,200.65,1,16,4.4,0
+CUST-10439,2025-02-28,South,Clothing,Consumer,Organic,Credit Card,0.0,No,4,512.03,247.05,17,271.77,5,13,2.6,0
+CUST-10440,2025-10-14,North,Electronics,Corporate,Email,Credit Card,0.0,No,1,573.88,167.38,19,173.38,1,1,3.3,0
+CUST-10441,2026-12-02,North,Clothing,Consumer,Organic,Credit Card,0.0,No,1,171.98,48.23,9,41.54,1,38,3.2,0
+CUST-10442,2025-08-05,East,Clothing,Consumer,Organic,Credit Card,0.3,Yes,6,1211.75,-138.88,22,720.52,4,3,3.3,0
+CUST-10443,2025-04-06,East,Clothing,Consumer,Organic,Debit Card,0.35,Yes,5,667.18,-235.92,11,159.08,2,37,2.5,0
+CUST-10444,2025-12-18,East,Home & Kitchen,Consumer,Paid Search,Credit Card,0.1,Yes,2,559.9,18.62,13,154.85,2,16,4.3,0
+CUST-10445,2026-01-02,North,Clothing,Consumer,Referral,Credit Card,0.0,No,1,151.15,50.94,8,89.19,2,21,3.3,0
+CUST-10446,2026-04-23,South,Furniture,Consumer,Paid Search,Net Banking,0.0,No,2,1153.17,263.26,72,281.65,3,17,3.5,0
+CUST-10447,2025-08-14,North,Beauty,Consumer,Email,Net Banking,0.05,Yes,1,122.36,-69.58,21,20.0,3,21,2.3,0
+CUST-10448,2026-11-20,West,Electronics,Corporate,Social,Credit Card,0.05,Yes,5,6587.13,1080.81,7,2199.53,3,49,2.5,0
+CUST-10449,2026-01-11,West,Electronics,Consumer,Paid Search,Credit Card,0.0,No,2,1126.48,224.14,20,486.81,6,27,1.3,1
+CUST-10450,2025-07-26,North,Furniture,Consumer,Social,Debit Card,0.05,Yes,1,578.73,75.08,36,225.45,0,102,4.0,1
+CUST-10451,2026-11-23,East,Beauty,Corporate,Email,UPI / Digital Wallet,0.0,No,5,656.34,198.65,22,196.13,4,86,2.4,0
+CUST-10452,2026-10-28,North,Furniture,Corporate,Email,UPI / Digital Wallet,0.05,Yes,6,4346.62,695.69,18,1836.03,2,88,3.3,0
+CUST-10453,2025-12-26,South,Electronics,Consumer,Organic,Credit Card,0.2,Yes,5,3620.72,-142.96,11,1386.79,3,127,2.4,1
+CUST-10454,2025-01-18,North,Electronics,Corporate,Organic,Credit Card,0.25,Yes,6,5344.93,11.87,22,1323.19,1,2,4.2,0
+CUST-10455,2026-03-06,South,Electronics,Home Office,Referral,Credit Card,0.2,Yes,1,938.35,-105.99,29,234.02,1,68,3.2,0
+CUST-10456,2026-02-04,East,Furniture,Corporate,Social,UPI / Digital Wallet,0.1,Yes,5,3534.76,275.69,29,997.49,2,5,3.5,0
+CUST-10457,2025-04-17,West,Home & Kitchen,Home Office,Referral,UPI / Digital Wallet,0.0,No,4,889.93,291.11,21,221.95,3,12,3.3,0
+CUST-10458,2026-04-02,North,Clothing,Corporate,Referral,Credit Card,0.1,Yes,5,1193.86,181.25,21,674.08,3,6,3.6,0
+CUST-10459,2026-08-29,East,Home & Kitchen,Consumer,Organic,Debit Card,0.0,No,2,417.63,135.56,40,152.07,4,13,3.3,0
+CUST-10460,2025-03-18,East,Clothing,Consumer,Social,Credit Card,0.15,Yes,2,337.35,-0.63,37,96.0,2,6,5.0,0
+CUST-10461,2026-06-05,West,Home & Kitchen,Corporate,Paid Search,UPI / Digital Wallet,0.1,Yes,5,2168.44,383.71,16,734.79,0,56,4.7,0
+CUST-10462,2025-04-12,East,Electronics,Home Office,Social,Net Banking,0.05,Yes,2,1731.12,296.43,49,831.07,0,75,2.7,0
+CUST-10463,2026-06-24,North,Home & Kitchen,Consumer,Organic,Debit Card,0.25,Yes,4,1116.82,-167.89,7,333.54,2,81,3.0,1
+CUST-10464,2025-10-29,East,Home & Kitchen,Consumer,Paid Search,Credit Card,0.3,Yes,5,1158.62,-228.7,21,599.25,4,32,2.7,1
+CUST-10465,2025-01-05,South,Home & Kitchen,Corporate,Social,Debit Card,0.2,Yes,4,1521.19,51.64,23,462.56,2,44,4.0,0
+CUST-10466,2026-11-27,West,Clothing,Consumer,Social,Credit Card,0.0,No,3,440.6,131.96,10,126.28,2,42,3.2,0
+CUST-10467,2025-04-30,South,Furniture,Corporate,Email,UPI / Digital Wallet,0.0,No,4,2387.06,717.47,6,685.41,0,37,4.2,0
+CUST-10468,2026-03-06,East,Home & Kitchen,Consumer,Paid Search,Credit Card,0.0,No,5,1205.69,364.02,10,445.52,0,7,2.9,0
+CUST-10469,2025-05-11,North,Electronics,Corporate,Paid Search,UPI / Digital Wallet,0.2,Yes,5,5422.97,206.98,32,2500.0,3,47,2.2,0
+CUST-10470,2026-11-03,South,Electronics,Home Office,Referral,Credit Card,0.0,No,1,827.66,208.0,33,181.48,2,1,4.8,0
+CUST-10471,2026-06-16,West,Home & Kitchen,Corporate,Paid Search,Credit Card,0.0,No,2,772.86,226.42,28,198.02,0,89,3.6,0
+CUST-10472,2026-08-03,East,Clothing,Corporate,Paid Search,Credit Card,0.05,Yes,2,479.06,32.43,12,162.54,1,1,3.4,0
+CUST-10473,2025-11-08,South,Electronics,Corporate,Email,Credit Card,0.35,Yes,3,2356.87,-443.13,33,1263.67,3,74,3.0,0
+CUST-10474,2025-12-03,West,Electronics,Home Office,Paid Search,Credit Card,0.0,No,2,1590.78,502.77,12,502.59,3,75,2.2,0
+CUST-10475,2026-04-02,West,Electronics,Home Office,Email,UPI / Digital Wallet,0.0,No,2,1662.23,421.54,22,631.0,4,81,2.3,0
+CUST-10476,2026-07-20,South,Clothing,Consumer,Paid Search,Credit Card,0.1,Yes,4,699.17,145.58,19,329.23,2,77,2.3,0
+CUST-10477,2026-09-02,East,Home & Kitchen,Corporate,Social,Credit Card,0.15,Yes,1,470.92,-52.69,15,199.56,2,29,3.0,0
+CUST-10478,2025-01-13,South,Electronics,Consumer,Referral,Credit Card,0.0,No,4,1765.74,578.49,27,784.01,4,1,2.9,0
+CUST-10479,2026-04-23,East,Home & Kitchen,Home Office,Referral,Credit Card,0.3,Yes,4,1776.46,-112.05,30,674.72,2,122,3.3,0
+CUST-10480,2025-03-20,South,Electronics,Corporate,Email,UPI / Digital Wallet,0.0,No,5,4345.01,1359.67,11,1770.42,2,2,3.9,0
+CUST-10481,2025-07-27,North,Clothing,Consumer,Paid Search,Net Banking,0.0,No,1,109.81,-30.99,19,39.73,3,32,3.5,0
+CUST-10482,2026-08-21,West,Electronics,Consumer,Social,Credit Card,0.0,No,2,1348.55,314.71,29,398.77,3,58,2.9,0
+CUST-10483,2025-06-30,West,Furniture,Consumer,Social,UPI / Digital Wallet,0.0,No,5,2483.82,664.89,2,883.89,1,22,4.2,0
+CUST-10484,2026-07-28,West,Beauty,Corporate,Email,UPI / Digital Wallet,0.15,Yes,3,683.17,74.43,24,282.86,2,14,3.1,0
+CUST-10485,2025-11-30,West,Clothing,Consumer,Email,Net Banking,0.0,No,3,335.22,159.6,30,79.08,6,10,2.1,0
+CUST-10486,2025-06-17,East,Electronics,Consumer,Social,Credit Card,0.0,No,1,664.78,135.45,25,342.0,0,21,4.3,0
+CUST-10487,2025-08-29,West,Electronics,Home Office,Email,Credit Card,0.0,No,4,2319.85,639.98,25,969.79,3,7,3.2,0
+CUST-10488,2026-01-18,West,Electronics,Corporate,Social,Debit Card,0.3,Yes,2,1619.26,-280.39,18,501.96,4,121,2.2,0
+CUST-10489,2026-07-05,South,Furniture,Consumer,Organic,UPI / Digital Wallet,0.1,Yes,6,3749.48,434.84,29,1090.12,0,1,4.2,0
+CUST-10490,2026-03-13,South,Electronics,Consumer,Paid Search,UPI / Digital Wallet,0.1,Yes,3,2376.46,195.38,8,622.89,1,6,4.6,0
+CUST-10491,2026-11-03,North,Beauty,Home Office,Email,Debit Card,0.2,Yes,1,116.84,-58.97,11,25.76,0,30,4.7,0
+CUST-10492,2026-09-17,East,Home & Kitchen,Corporate,Organic,Credit Card,0.0,No,3,976.57,289.87,25,370.29,5,31,2.3,0
+CUST-10493,2026-06-27,South,Clothing,Corporate,Social,UPI / Digital Wallet,0.0,No,3,706.24,240.41,29,252.47,0,62,2.8,0
+CUST-10494,2026-03-11,North,Furniture,Consumer,Email,UPI / Digital Wallet,0.0,No,3,1622.12,498.02,36,503.23,2,81,2.7,1
+CUST-10495,2025-07-28,East,Electronics,Consumer,Organic,Credit Card,0.0,No,5,2443.07,801.29,45,953.52,3,13,2.8,0
+CUST-10496,2025-10-25,South,Home & Kitchen,Consumer,Social,UPI / Digital Wallet,0.1,Yes,2,473.48,49.52,12,152.87,1,47,4.1,1
+CUST-10497,2025-03-27,North,Electronics,Corporate,Social,Credit Card,0.2,Yes,3,2692.87,-0.35,9,1456.29,4,29,3.4,0
+CUST-10498,2025-09-27,West,Furniture,Consumer,Social,Debit Card,0.1,Yes,4,2099.18,246.76,32,503.17,0,32,3.4,0
+CUST-10499,2026-10-30,West,Home & Kitchen,Consumer,Paid Search,Debit Card,0.05,Yes,2,670.97,128.06,14,385.0,1,14,3.4,0
+CUST-10500,2025-11-03,North,Electronics,Corporate,Social,UPI / Digital Wallet,0.1,Yes,6,5331.67,770.63,18,2165.35,0,38,3.1,0
+CUST-10501,2025-03-23,North,Furniture,Home Office,Paid Search,Net Banking,0.2,Yes,2,977.89,-13.82,30,234.18,2,12,3.7,0
+CUST-10502,2026-04-15,South,Electronics,Corporate,Email,Debit Card,0.1,Yes,2,1959.08,157.92,21,528.94,0,6,4.2,0
+CUST-10503,2026-11-25,West,Electronics,Consumer,Organic,Credit Card,0.0,No,1,644.16,184.09,28,202.27,0,12,4.6,0
+CUST-10504,2026-09-17,West,Furniture,Consumer,Email,Credit Card,0.15,Yes,2,1448.44,22.13,11,433.18,1,11,4.2,0
+CUST-10505,2025-07-17,North,Clothing,Consumer,Social,Credit Card,0.2,Yes,3,576.71,-93.78,23,265.97,0,91,3.9,0
+CUST-10506,2025-11-23,West,Beauty,Consumer,Email,Credit Card,0.05,Yes,5,631.55,176.58,23,188.6,2,9,2.8,0
+CUST-10507,2026-01-18,North,Home & Kitchen,Corporate,Paid Search,Credit Card,0.0,No,5,1513.83,499.33,36,636.12,1,1,3.6,0
+CUST-10508,2025-06-28,South,Home & Kitchen,Consumer,Social,Debit Card,0.0,No,4,940.19,341.47,41,246.64,1,6,4.4,0
+CUST-10509,2025-07-13,West,Clothing,Corporate,Email,Credit Card,0.1,Yes,2,324.12,3.24,14,131.05,4,16,2.7,0
+CUST-10510,2025-06-20,North,Electronics,Home Office,Organic,Credit Card,0.35,Yes,6,5107.27,-743.62,10,1552.11,1,56,2.6,1
+CUST-10511,2026-12-18,North,Beauty,Home Office,Referral,UPI / Digital Wallet,0.0,No,1,96.1,87.22,29,26.65,1,12,4.3,0
+CUST-10512,2026-06-22,South,Electronics,Consumer,Social,Credit Card,0.0,No,2,1289.55,341.68,6,630.78,2,12,3.3,0
+CUST-10513,2026-08-29,East,Home & Kitchen,Consumer,Referral,Debit Card,0.0,No,2,695.3,270.39,30,262.64,1,1,4.5,0
+CUST-10514,2026-08-11,West,Electronics,Consumer,Referral,Net Banking,0.0,No,3,1945.19,498.53,32,529.46,2,24,3.5,0
+CUST-10515,2026-11-22,West,Electronics,Consumer,Referral,Debit Card,0.0,No,2,1094.15,290.5,13,464.45,0,24,3.9,0
+CUST-10516,2025-03-17,North,Home & Kitchen,Consumer,Social,Credit Card,0.0,No,5,1101.93,407.39,2,257.73,3,13,4.1,1
+CUST-10517,2026-09-27,North,Furniture,Consumer,Email,Credit Card,0.3,Yes,2,1183.1,-248.03,34,476.27,2,12,2.9,0
+CUST-10518,2025-02-17,West,Furniture,Corporate,Organic,Debit Card,0.0,No,2,941.15,338.89,42,301.23,2,67,3.9,0
+CUST-10519,2025-12-09,South,Furniture,Consumer,Email,Debit Card,0.1,Yes,5,3629.22,395.81,41,1091.0,2,26,3.1,0
+CUST-10520,2026-03-04,West,Clothing,Home Office,Social,Credit Card,0.0,No,3,600.01,153.85,41,207.32,3,15,3.4,0
+CUST-10521,2025-09-15,East,Clothing,Consumer,Email,Debit Card,0.05,Yes,4,622.35,164.85,7,188.2,0,1,4.3,0
+CUST-10522,2025-04-16,North,Electronics,Consumer,Referral,Debit Card,0.15,Yes,6,3903.58,82.07,20,1096.16,3,5,3.1,0
+CUST-10523,2025-05-19,West,Furniture,Consumer,Organic,Credit Card,0.0,No,3,1292.37,448.48,22,359.19,2,52,2.9,0
+CUST-10524,2026-08-17,North,Clothing,Consumer,Paid Search,Debit Card,0.0,No,1,182.96,73.01,20,39.7,1,29,3.5,0
+CUST-10525,2025-08-18,South,Clothing,Consumer,Paid Search,Credit Card,0.25,Yes,5,826.62,-29.99,28,226.57,1,54,3.0,0
+CUST-10526,2025-08-12,East,Electronics,Home Office,Paid Search,Credit Card,0.0,No,4,1503.99,407.52,9,544.66,2,35,4.5,0
+CUST-10527,2026-10-27,South,Furniture,Consumer,Organic,UPI / Digital Wallet,0.2,Yes,3,2573.98,16.29,5,1288.51,3,8,3.1,0
+CUST-10528,2025-04-14,East,Furniture,Consumer,Organic,Credit Card,0.15,Yes,5,2885.2,231.35,4,1311.58,0,176,3.5,0
+CUST-10529,2026-10-21,East,Furniture,Corporate,Social,Debit Card,0.0,No,2,1383.6,303.63,34,401.04,6,9,3.1,0
+CUST-10530,2026-10-26,West,Electronics,Consumer,Paid Search,Credit Card,0.15,Yes,2,1780.55,-57.59,7,434.28,2,49,3.5,0
+CUST-10531,2026-03-07,West,Beauty,Corporate,Organic,Credit Card,0.1,Yes,1,174.72,-30.54,20,71.36,6,11,2.4,0
+CUST-10532,2025-04-30,East,Clothing,Consumer,Organic,Net Banking,0.0,No,4,590.31,251.18,13,205.23,1,49,3.7,0
+CUST-10533,2025-04-23,North,Clothing,Home Office,Paid Search,Credit Card,0.05,Yes,3,507.95,120.18,13,220.79,0,48,4.2,0
+CUST-10534,2025-07-24,East,Clothing,Consumer,Organic,Credit Card,0.15,Yes,3,389.02,-75.19,17,126.57,3,42,3.1,0
+CUST-10535,2026-02-20,West,Electronics,Consumer,Social,Net Banking,0.1,Yes,4,3165.95,494.17,14,873.59,2,180,1.4,1
+CUST-10536,2025-04-21,South,Clothing,Corporate,Social,UPI / Digital Wallet,0.0,No,5,1063.98,447.78,5,257.69,2,13,2.6,0
+CUST-10537,2025-11-25,South,Electronics,Home Office,Organic,UPI / Digital Wallet,0.25,Yes,3,2033.58,-183.53,17,565.34,2,1,4.5,0
+CUST-10538,2025-03-25,South,Electronics,Consumer,Email,Credit Card,0.05,Yes,5,2919.52,721.42,11,780.41,0,13,2.7,0
+CUST-10539,2026-01-25,North,Home & Kitchen,Corporate,Organic,Credit Card,0.0,No,2,702.67,248.83,11,360.86,3,18,3.4,0
+CUST-10540,2025-01-16,East,Furniture,Consumer,Paid Search,Debit Card,0.2,Yes,6,2752.37,-92.02,49,922.87,1,16,3.7,0
+CUST-10541,2026-05-26,South,Home & Kitchen,Consumer,Referral,Credit Card,0.05,Yes,3,870.88,163.46,6,365.14,3,87,2.8,0
+CUST-10542,2025-02-09,West,Home & Kitchen,Consumer,Email,Credit Card,0.0,No,1,186.52,64.81,16,71.76,2,102,2.2,1
+CUST-10543,2025-05-21,West,Electronics,Corporate,Referral,UPI / Digital Wallet,0.0,No,4,2907.74,719.9,21,779.01,6,30,2.5,0
+CUST-10544,2025-05-06,West,Furniture,Consumer,Organic,Credit Card,0.1,Yes,5,2127.12,262.46,49,1021.34,3,80,2.9,0
+CUST-10545,2026-08-22,South,Electronics,Corporate,Paid Search,Credit Card,0.0,No,5,3761.92,908.01,8,1598.88,1,30,5.0,0
+CUST-10546,2025-02-08,South,Electronics,Consumer,Paid Search,Credit Card,0.0,No,5,2651.77,868.52,39,920.09,2,66,3.2,0
+CUST-10547,2025-11-06,East,Electronics,Home Office,Paid Search,Debit Card,0.2,Yes,2,1534.33,-28.93,17,368.29,4,4,3.8,0
+CUST-10548,2026-03-02,West,Home & Kitchen,Home Office,Referral,Debit Card,0.0,No,4,1302.14,349.56,17,668.05,2,67,2.3,0
+CUST-10549,2026-01-07,South,Electronics,Consumer,Organic,UPI / Digital Wallet,0.0,No,4,2978.89,806.09,27,953.31,4,28,3.5,0
+CUST-10550,2026-05-06,West,Home & Kitchen,Consumer,Social,Credit Card,0.0,No,4,1247.98,370.01,43,472.68,3,180,2.1,1
+CUST-10551,2026-08-02,North,Clothing,Consumer,Referral,Credit Card,0.0,No,1,168.96,47.52,14,36.7,3,8,3.5,0
+CUST-10552,2025-10-11,West,Clothing,Home Office,Email,Debit Card,0.0,No,1,133.73,86.28,22,66.37,2,63,3.3,0
+CUST-10553,2026-08-20,North,Clothing,Consumer,Paid Search,Credit Card,0.0,No,4,538.77,203.84,21,230.76,2,43,4.3,0
+CUST-10554,2025-08-17,North,Electronics,Corporate,Paid Search,Debit Card,0.0,No,5,3417.91,848.82,20,927.77,2,31,3.6,0
+CUST-10555,2026-12-10,East,Clothing,Consumer,Paid Search,Net Banking,0.0,No,1,170.64,52.26,30,98.04,3,10,2.9,0
+CUST-10556,2025-12-30,North,Home & Kitchen,Corporate,Social,Debit Card,0.0,No,1,314.91,154.71,12,101.28,5,58,2.0,1
+CUST-10557,2026-06-14,North,Home & Kitchen,Consumer,Paid Search,Credit Card,0.0,No,3,822.92,240.09,15,367.44,2,7,4.1,0
+CUST-10558,2026-09-23,North,Electronics,Consumer,Referral,Net Banking,0.0,No,2,1200.24,284.41,6,391.01,2,3,3.9,0
+CUST-10559,2026-07-25,South,Home & Kitchen,Home Office,Email,Credit Card,0.3,Yes,6,2376.33,-228.84,26,911.36,2,11,2.8,0
+CUST-10560,2026-09-05,West,Clothing,Consumer,Paid Search,Net Banking,0.05,Yes,5,1059.15,258.73,19,335.64,1,8,4.2,0
+CUST-10561,2026-01-22,North,Electronics,Home Office,Social,Debit Card,0.0,No,3,2220.09,487.98,42,894.57,3,10,2.7,0
+CUST-10562,2025-02-01,East,Electronics,Consumer,Paid Search,Debit Card,0.3,Yes,5,3293.94,-445.23,8,1076.78,1,47,3.8,0
+CUST-10563,2025-12-22,West,Clothing,Consumer,Referral,Net Banking,0.0,No,2,231.01,67.84,53,102.28,1,7,3.5,0
+CUST-10564,2025-05-11,North,Clothing,Home Office,Organic,Debit Card,0.0,No,5,650.16,270.48,29,247.1,2,95,2.8,1
+CUST-10565,2026-10-03,North,Home & Kitchen,Corporate,Referral,Debit Card,0.0,No,3,840.59,235.56,2,195.45,2,54,3.0,0
+CUST-10566,2025-06-20,West,Electronics,Corporate,Social,Credit Card,0.35,Yes,3,2936.35,-608.14,28,1006.67,1,11,4.7,0
+CUST-10567,2025-06-14,West,Furniture,Consumer,Referral,Debit Card,0.0,No,1,479.27,163.69,13,148.43,3,18,3.5,0
+CUST-10568,2025-06-29,East,Clothing,Consumer,Paid Search,Debit Card,0.2,Yes,1,130.43,-186.31,16,42.34,2,40,4.1,0
+CUST-10569,2026-04-08,West,Home & Kitchen,Consumer,Social,Credit Card,0.0,No,1,234.29,,14,89.27,1,7,5.0,0
+CUST-10570,2026-02-16,North,Furniture,Corporate,Paid Search,UPI / Digital Wallet,0.05,Yes,4,3333.69,541.86,38,839.85,2,157,2.5,1
+CUST-10571,2026-11-15,South,Electronics,Consumer,Social,Debit Card,0.0,No,1,543.69,132.25,5,195.83,2,10,4.4,0
+CUST-10572,2025-10-27,East,Electronics,Consumer,Organic,Credit Card,0.0,No,1,542.94,184.29,17,161.53,0,3,3.8,0
+CUST-10573,2025-07-23,North,Home & Kitchen,Consumer,Paid Search,Credit Card,0.0,No,4,782.11,281.23,18,174.06,1,130,3.6,0
+CUST-10574,2025-02-05,West,Beauty,Consumer,Paid Search,Debit Card,0.0,No,5,357.04,224.61,14,109.95,3,35,2.7,0
+CUST-10575,2025-01-06,South,Beauty,Consumer,Paid Search,Credit Card,0.2,Yes,2,190.94,-110.19,10,88.52,3,2,3.4,0
+CUST-10576,2025-09-27,West,Electronics,Consumer,Paid Search,Credit Card,0.15,Yes,3,2011.88,41.62,3,589.15,1,54,3.8,0
+CUST-10577,2026-10-29,South,Home & Kitchen,Home Office,Social,Debit Card,0.2,Yes,6,1751.04,-3.7,17,487.71,5,2,3.2,0
+CUST-10578,2026-01-13,South,Electronics,Corporate,Organic,Credit Card,0.0,No,3,2227.26,525.81,26,1012.07,1,6,3.2,0
+CUST-10579,2026-10-06,North,Electronics,Consumer,Social,Credit Card,0.0,No,1,656.47,178.7,19,260.12,4,8,2.6,0
+CUST-10580,2025-03-15,North,Home & Kitchen,Corporate,Organic,Debit Card,0.15,Yes,1,302.99,-78.67,10,130.47,1,18,4.2,0
+CUST-10581,2025-03-09,West,Clothing,Home Office,Social,Credit Card,0.15,Yes,5,677.82,29.55,18,174.1,1,2,3.8,0
+CUST-10582,2026-08-24,North,Home & Kitchen,Consumer,Social,Net Banking,0.15,Yes,3,688.56,16.9,43,188.95,0,24,3.3,0
+CUST-10583,2025-03-18,North,Furniture,Consumer,Paid Search,Net Banking,0.0,No,1,410.36,122.73,12,208.87,3,37,3.1,0
+CUST-10584,2025-02-07,North,Clothing,Consumer,Social,Debit Card,0.1,Yes,6,728.58,198.65,21,201.88,0,17,4.0,0
+CUST-10585,2025-10-18,North,Home & Kitchen,Consumer,Referral,Net Banking,0.05,Yes,6,1359.18,275.12,23,350.12,2,1,3.8,0
+CUST-10586,2026-10-28,West,Clothing,Corporate,Social,UPI / Digital Wallet,0.1,Yes,5,1493.99,313.0,7,339.5,1,58,3.8,0
+CUST-10587,2026-05-12,South,Electronics,Home Office,Paid Search,Credit Card,0.35,Yes,1,764.82,-269.45,15,371.24,1,17,4.1,0
+CUST-10588,2025-03-13,West,Clothing,Consumer,Paid Search,UPI / Digital Wallet,0.15,Yes,2,308.54,-64.18,15,109.65,2,85,2.6,1
+CUST-10589,2026-08-26,North,Beauty,Corporate,Social,Credit Card,0.15,Yes,3,631.99,15.79,19,233.22,1,17,3.6,0
+CUST-10590,2026-08-31,East,Clothing,Consumer,Paid Search,UPI / Digital Wallet,0.0,No,1,157.68,87.5,37,20.0,4,1,3.6,0
+CUST-10591,2026-07-31,South,Electronics,Corporate,Social,Debit Card,0.0,No,3,2377.84,624.54,8,1112.47,1,23,3.5,0
+CUST-10592,2026-10-12,South,Home & Kitchen,Corporate,Paid Search,Credit Card,0.15,Yes,3,1140.84,85.55,39,521.18,2,90,2.8,0
+CUST-10593,2025-06-22,West,Beauty,Consumer,Social,Credit Card,0.0,No,4,364.03,102.69,27,104.17,3,78,2.0,1
+CUST-10594,2026-12-07,West,Beauty,Consumer,Organic,Net Banking,0.0,No,1,128.32,75.09,53,39.22,1,61,3.5,0
+CUST-10595,2025-08-19,West,Home & Kitchen,Corporate,Organic,Credit Card,0.0,No,4,967.34,421.66,4,411.44,5,23,2.9,0
+CUST-10596,2026-08-01,North,Clothing,Home Office,Referral,Credit Card,0.0,No,5,737.49,246.34,2,263.36,0,8,3.1,0
+CUST-10597,2026-02-22,North,Home & Kitchen,Consumer,Referral,Credit Card,0.15,Yes,2,470.23,-28.3,70,224.45,0,9,3.6,0
+CUST-10598,2026-07-16,East,Furniture,Consumer,Referral,Debit Card,0.0,No,4,2097.38,515.78,7,765.56,2,1,2.9,0
+CUST-10599,2026-03-29,South,Furniture,Consumer,Referral,UPI / Digital Wallet,0.0,No,3,1235.93,315.72,10,460.82,3,15,3.7,0
+CUST-10600,2026-04-08,East,Furniture,Corporate,Paid Search,UPI / Digital Wallet,0.0,No,1,656.21,180.73,10,334.85,1,1,2.9,0
+CUST-10601,2026-03-20,East,Clothing,Corporate,Paid Search,Debit Card,0.15,Yes,2,438.01,-37.83,26,214.79,3,42,3.0,0
+CUST-10602,2026-07-15,East,Electronics,Corporate,Organic,Credit Card,0.05,Yes,4,4739.53,814.09,16,1224.86,1,28,4.1,0
+CUST-10603,2026-06-17,West,Home & Kitchen,Corporate,Paid Search,Credit Card,0.15,Yes,6,2290.22,253.39,12,580.51,1,12,4.0,0
+CUST-10604,2025-04-07,East,Electronics,Home Office,Organic,Debit Card,0.0,No,2,1314.66,318.76,48,750.81,0,60,3.5,0
+CUST-10605,2026-08-18,North,Electronics,Corporate,Referral,UPI / Digital Wallet,0.0,No,1,621.64,232.8,3,226.86,1,3,4.1,0
+CUST-10606,2026-01-21,North,Clothing,Consumer,Organic,UPI / Digital Wallet,0.25,Yes,2,364.29,-150.09,33,158.04,3,47,3.6,0
+CUST-10607,2025-08-21,East,Home & Kitchen,Corporate,Organic,Credit Card,0.0,No,5,1076.69,396.63,18,302.94,1,47,3.5,0
+CUST-10608,2026-01-06,South,Furniture,Consumer,Organic,Debit Card,0.2,Yes,4,2242.61,-0.12,11,599.52,1,21,2.6,0
+CUST-10609,2026-11-28,South,Furniture,Consumer,Organic,Debit Card,0.25,Yes,4,3474.51,-239.2,12,1039.93,1,82,3.9,1
+CUST-10610,2026-09-10,South,Furniture,Home Office,Organic,Debit Card,0.0,No,1,633.99,171.53,15,182.29,1,44,3.8,0
+CUST-10611,2026-08-24,West,Furniture,Corporate,Email,Debit Card,0.0,No,4,2609.24,674.7,11,957.69,2,47,3.3,0
+CUST-10612,2025-11-30,West,Home & Kitchen,Home Office,Paid Search,UPI / Digital Wallet,0.0,No,3,1005.78,368.61,30,416.64,1,126,1.9,0
+CUST-10613,2026-07-19,East,Electronics,Consumer,Email,Debit Card,0.0,No,3,1644.83,511.87,14,541.47,2,76,2.9,1
+CUST-10614,2025-10-05,South,Home & Kitchen,Corporate,Referral,Net Banking,0.0,No,5,1523.34,543.24,28,714.28,5,28,2.1,0
+CUST-10615,2026-05-10,South,Electronics,Consumer,Email,Debit Card,0.0,No,3,1524.35,344.88,13,463.35,1,1,3.3,0
+CUST-10616,2026-04-06,East,Electronics,Consumer,Email,Credit Card,0.25,Yes,5,4046.14,-210.03,21,1343.86,1,1,3.9,0
+CUST-10617,2025-06-29,South,Electronics,Consumer,Paid Search,Credit Card,0.0,No,3,1309.72,428.46,21,568.83,3,74,2.5,0
+CUST-10618,2025-07-11,East,Furniture,Corporate,Organic,Debit Card,0.0,No,2,1184.82,386.69,19,382.28,0,40,3.7,0
+CUST-10619,2025-02-14,East,Furniture,Consumer,Paid Search,Debit Card,0.1,Yes,6,3105.8,531.21,39,848.47,4,129,2.5,0
+CUST-10620,2025-04-11,North,Beauty,Home Office,Referral,Debit Card,0.05,Yes,4,449.9,171.05,42,118.85,2,34,3.6,0
+CUST-10621,2025-11-09,North,Beauty,Consumer,Email,UPI / Digital Wallet,0.1,Yes,4,470.47,87.24,29,164.38,1,50,3.3,0
+CUST-10622,2025-12-11,North,Beauty,Consumer,Organic,Credit Card,0.25,Yes,2,201.24,-152.4,35,79.02,1,134,2.6,1
+CUST-10623,2025-04-29,West,Electronics,Corporate,Paid Search,UPI / Digital Wallet,0.0,No,4,3068.09,735.66,28,1679.42,2,45,3.1,0
+CUST-10624,2025-10-28,East,Furniture,Consumer,Social,UPI / Digital Wallet,0.35,Yes,3,1820.78,-411.78,14,534.92,3,29,3.0,0
+CUST-10625,2026-03-12,North,Furniture,Home Office,Email,Credit Card,0.0,No,1,454.62,112.77,17,180.84,1,23,4.1,0
+CUST-10626,2025-06-17,West,Furniture,Corporate,Email,Credit Card,0.15,Yes,2,1300.25,6.59,4,608.63,2,77,2.5,0
+CUST-10627,2025-09-01,South,Electronics,Consumer,Referral,Credit Card,0.25,Yes,5,3267.69,-302.24,9,769.49,1,18,4.6,0
+CUST-10628,2025-09-22,South,Electronics,Corporate,Email,Credit Card,0.1,Yes,4,3614.88,392.37,7,1306.19,0,43,4.2,0
+CUST-10629,2025-12-30,West,Beauty,Corporate,Email,UPI / Digital Wallet,0.35,Yes,5,899.52,-231.1,11,367.16,1,23,2.3,0
+CUST-10630,2025-09-21,North,Electronics,Corporate,Organic,Net Banking,0.0,No,1,648.27,169.01,22,296.22,1,130,3.0,0
+CUST-10631,2026-06-15,North,Clothing,Home Office,Organic,Debit Card,0.05,Yes,3,607.11,135.44,13,109.79,2,19,4.1,0
+CUST-10632,2025-08-24,East,Clothing,Corporate,Referral,Credit Card,0.05,Yes,5,863.42,285.89,31,232.87,2,52,3.5,0
+CUST-10633,2025-11-09,North,Electronics,Corporate,Email,UPI / Digital Wallet,0.25,Yes,4,3714.77,-262.97,10,1868.07,1,99,3.0,0
+CUST-10634,2025-10-01,East,Electronics,Consumer,Paid Search,UPI / Digital Wallet,0.2,Yes,6,3690.33,65.5,27,1143.22,1,44,3.6,1
+CUST-10635,2025-05-12,North,Beauty,Corporate,Email,Credit Card,0.0,No,5,549.93,185.08,9,220.78,4,7,3.2,0
+CUST-10636,2026-05-09,North,Furniture,Home Office,Organic,UPI / Digital Wallet,0.0,No,2,1183.94,233.05,38,360.36,2,9,4.0,0
+CUST-10637,2025-06-19,North,Beauty,Corporate,Social,Credit Card,0.15,Yes,5,762.44,36.82,10,240.73,3,5,2.6,0
+CUST-10638,2025-08-02,South,Electronics,Corporate,Organic,Credit Card,0.0,No,4,2496.42,750.74,25,1215.63,0,38,3.6,0
+CUST-10639,2026-07-25,North,Electronics,Consumer,Social,Credit Card,0.0,No,1,561.91,82.66,12,190.71,0,30,4.9,0
+CUST-10640,2026-11-15,North,Clothing,Corporate,Email,Credit Card,0.0,No,1,211.64,48.87,45,56.34,2,30,3.5,0
+CUST-10641,2026-04-29,West,Clothing,Home Office,Organic,UPI / Digital Wallet,0.0,No,1,114.7,43.93,44,49.73,2,47,4.2,0
+CUST-10642,2026-10-22,South,Electronics,Consumer,Organic,Debit Card,0.1,Yes,5,3437.76,287.06,24,1796.32,1,5,5.0,0
+CUST-10643,2026-09-08,South,Home & Kitchen,Consumer,Social,Credit Card,0.0,No,1,194.89,37.28,24,50.66,2,55,3.0,0
+CUST-10644,2025-12-13,North,Beauty,Corporate,Organic,Debit Card,0.0,No,2,268.33,192.6,30,110.17,2,1,3.0,0
+CUST-10645,2026-07-09,South,Clothing,Consumer,Organic,Credit Card,0.25,Yes,4,726.48,-98.64,27,230.1,3,1,3.3,0
+CUST-10646,2025-08-25,South,Electronics,Corporate,Social,Credit Card,0.0,No,1,624.41,207.42,32,198.85,1,10,4.5,0
+CUST-10647,2025-11-28,East,Clothing,Consumer,Paid Search,Credit Card,0.0,No,2,249.65,100.23,9,102.86,2,4,4.3,0
+CUST-10648,2026-01-21,North,Electronics,Consumer,Paid Search,Debit Card,0.2,Yes,5,3356.34,26.96,19,1516.51,3,13,4.6,0
+CUST-10649,2026-11-23,West,Electronics,Corporate,Organic,Credit Card,0.0,No,5,3897.63,1035.69,12,1903.55,1,82,3.3,0
+CUST-10650,2026-09-03,West,Clothing,Corporate,Social,UPI / Digital Wallet,0.0,No,3,588.35,269.64,44,305.85,2,125,3.0,0
+CUST-10651,2025-12-19,North,Clothing,Corporate,Paid Search,Credit Card,0.0,No,4,652.94,215.91,8,200.02,3,7,3.0,0
+CUST-10652,2026-04-15,North,Home & Kitchen,Corporate,Organic,UPI / Digital Wallet,0.0,No,3,939.04,298.78,48,202.14,0,29,2.6,0
+CUST-10653,2025-05-26,North,Furniture,Corporate,Paid Search,UPI / Digital Wallet,0.0,No,3,1518.22,546.96,19,706.13,3,50,3.0,0
+CUST-10654,2026-08-03,East,Electronics,Corporate,Organic,Credit Card,0.0,No,3,2030.81,504.6,32,556.43,2,5,3.0,0
+CUST-10655,2026-02-03,North,Electronics,Corporate,Paid Search,Credit Card,0.0,No,5,4104.71,1007.62,13,1456.46,3,14,3.7,0
+CUST-10656,2026-01-19,West,Electronics,Corporate,Organic,Net Banking,0.05,Yes,2,1960.66,300.05,7,1045.24,2,31,2.4,0
+CUST-10657,2026-07-06,West,Electronics,Corporate,Organic,Debit Card,0.3,Yes,3,2553.57,-288.05,43,829.07,5,1,2.4,0
+CUST-10658,2026-04-01,West,Home & Kitchen,Consumer,Paid Search,Debit Card,0.0,No,1,282.34,114.58,25,154.57,3,24,3.4,0
+CUST-10659,2025-02-22,East,Furniture,Consumer,Referral,Credit Card,0.0,No,5,2321.28,864.39,8,723.33,4,6,3.3,0
+CUST-10660,2025-07-27,West,Beauty,Corporate,Organic,Credit Card,0.15,Yes,4,627.58,55.55,17,276.05,1,20,3.8,0
+CUST-10661,2025-05-08,North,Home & Kitchen,Home Office,Organic,Debit Card,0.0,No,1,250.86,75.18,17,88.1,4,1,4.1,1
+CUST-10662,2026-06-14,South,Clothing,Corporate,Referral,UPI / Digital Wallet,0.0,No,4,902.05,232.55,25,246.98,1,17,4.7,0
+CUST-10663,2025-01-26,South,Electronics,Consumer,Referral,Credit Card,0.0,No,3,1911.97,622.38,9,793.85,7,3,1.9,1
+CUST-10664,2025-05-26,West,Clothing,Corporate,Email,UPI / Digital Wallet,0.25,Yes,2,428.98,-140.31,8,84.28,3,51,3.9,0
+CUST-10665,2026-03-07,East,Clothing,Consumer,Organic,UPI / Digital Wallet,0.0,No,5,648.97,199.27,20,274.37,4,13,4.0,0
+CUST-10666,2026-05-16,West,Furniture,Corporate,Paid Search,Credit Card,0.15,Yes,3,2039.56,172.95,10,1035.25,1,7,3.8,0
+CUST-10667,2025-12-29,North,Clothing,Home Office,Organic,Credit Card,0.1,Yes,2,460.43,-2.06,43,190.94,3,25,3.2,0
+CUST-10668,2026-09-12,West,Electronics,Corporate,Organic,Credit Card,0.0,No,4,4083.56,850.69,30,1067.24,0,59,3.8,0
+CUST-10669,2026-10-24,South,Electronics,Corporate,Paid Search,Debit Card,0.0,No,2,1394.88,334.53,30,415.47,2,1,3.3,0
+CUST-10670,2025-04-06,South,Electronics,Consumer,Email,Debit Card,0.1,Yes,5,3040.9,359.74,4,716.19,0,15,3.8,0
+CUST-10671,2026-11-17,West,Beauty,Consumer,Paid Search,Debit Card,0.0,No,1,93.43,19.46,14,20.0,1,33,4.4,0
+CUST-10672,2026-03-19,South,Electronics,Home Office,Email,Credit Card,0.0,No,5,4258.93,986.56,15,1503.88,4,14,3.3,0
+CUST-10673,2026-04-04,South,Electronics,Corporate,Paid Search,UPI / Digital Wallet,0.1,Yes,3,2589.61,220.73,9,652.27,1,78,3.0,0
+CUST-10674,2025-03-10,East,Electronics,Consumer,Paid Search,Debit Card,0.05,Yes,4,1848.48,371.5,27,431.08,4,41,2.3,1
+CUST-10675,2026-03-24,North,Furniture,Consumer,Social,Debit Card,0.0,No,5,3458.95,919.04,25,930.3,3,159,1.7,1
+CUST-10676,2026-06-07,South,Clothing,Consumer,Referral,Debit Card,0.0,No,3,489.74,163.31,29,168.18,4,19,2.9,0
+CUST-10677,2026-02-23,North,Home & Kitchen,Consumer,Paid Search,Credit Card,0.25,Yes,1,324.09,-203.24,34,97.19,1,90,3.8,0
+CUST-10678,2025-03-02,North,Clothing,Consumer,Email,UPI / Digital Wallet,0.0,No,3,375.38,142.71,33,155.14,2,10,3.1,0
+CUST-10679,2026-01-12,West,Electronics,Consumer,Organic,Credit Card,0.0,No,4,2497.84,573.02,72,604.56,1,65,3.9,0
+CUST-10680,2026-11-05,East,Furniture,Home Office,Organic,Credit Card,0.0,No,2,884.08,251.32,18,199.04,2,8,3.7,0
+CUST-10681,2026-06-05,South,Electronics,Consumer,Social,Credit Card,0.0,No,1,568.78,120.78,16,180.58,0,81,3.7,0
+CUST-10682,2025-04-09,South,Electronics,Consumer,Organic,Debit Card,0.05,Yes,1,684.45,133.49,26,319.29,1,21,4.4,0
+CUST-10683,2026-11-23,South,Clothing,Consumer,Paid Search,Debit Card,0.25,Yes,6,760.93,-116.79,38,361.53,0,20,4.6,0
+CUST-10684,2026-11-22,East,Electronics,Consumer,Paid Search,Credit Card,0.15,Yes,1,748.71,-56.77,5,206.53,2,17,2.8,0
+CUST-10685,2025-05-02,West,Electronics,Corporate,Organic,UPI / Digital Wallet,0.0,No,3,2081.97,523.64,11,569.62,3,41,2.5,1
+CUST-10686,2026-07-31,West,Furniture,Consumer,Organic,UPI / Digital Wallet,0.0,No,5,2464.58,760.03,13,675.54,0,25,3.9,0
+CUST-10687,2025-10-20,South,Clothing,Corporate,Paid Search,Credit Card,0.0,No,2,295.77,149.54,20,102.26,0,125,3.4,0
+CUST-10688,2026-03-04,South,Electronics,Corporate,Referral,UPI / Digital Wallet,0.05,Yes,2,1755.2,297.05,14,578.27,3,28,3.9,0
+CUST-10689,2025-11-17,South,Electronics,Consumer,Email,Credit Card,0.0,No,4,1525.57,436.92,35,408.52,6,139,1.5,1
+CUST-10690,2026-07-18,East,Home & Kitchen,Corporate,Paid Search,Net Banking,0.2,Yes,5,2085.84,-48.93,21,966.28,5,21,3.6,0
+CUST-10691,2026-12-19,South,Electronics,Home Office,Organic,Credit Card,0.1,Yes,2,1726.05,150.3,17,731.45,2,8,3.2,0
+CUST-10692,2026-07-27,East,Electronics,Consumer,Email,Credit Card,0.3,Yes,3,1954.05,-304.56,25,625.66,0,42,3.6,0
+CUST-10693,2026-11-02,East,Home & Kitchen,Consumer,Organic,Debit Card,0.0,No,1,244.51,58.91,4,69.69,2,19,3.4,0
+CUST-10694,2026-11-13,South,Home & Kitchen,Home Office,Email,Credit Card,0.25,Yes,3,993.64,-154.72,24,314.47,2,28,3.0,1
+CUST-10695,2025-03-06,South,Beauty,Home Office,Social,UPI / Digital Wallet,0.0,No,2,175.56,73.57,10,64.83,1,25,4.4,0
+CUST-10696,2025-07-02,South,Electronics,Corporate,Paid Search,Debit Card,0.0,No,5,2374.49,751.36,31,1272.84,2,85,1.5,0
+CUST-10697,2026-06-04,North,Electronics,Corporate,Paid Search,Credit Card,0.0,No,5,4735.76,1200.54,5,1336.41,1,33,3.4,0
+CUST-10698,2026-03-01,North,Home & Kitchen,Consumer,Organic,Debit Card,0.3,Yes,5,1303.16,-163.38,26,664.86,0,10,4.8,0
+CUST-10699,2025-02-06,East,Home & Kitchen,Corporate,Organic,UPI / Digital Wallet,0.0,No,4,1053.12,334.78,10,304.37,1,27,3.6,0
+CUST-10700,2025-03-10,South,Electronics,Consumer,Paid Search,UPI / Digital Wallet,0.0,No,1,473.52,165.34,38,211.44,3,32,3.7,0
+CUST-10701,2026-01-10,North,Home & Kitchen,Consumer,Referral,Debit Card,0.05,Yes,2,515.39,140.78,6,144.11,3,30,4.4,0
+CUST-10702,2026-03-20,East,Electronics,Corporate,Organic,Credit Card,0.0,No,4,3978.94,1026.79,19,1230.59,0,55,3.9,0
+CUST-10703,2025-05-01,West,Furniture,Home Office,Email,Credit Card,0.0,No,3,1639.3,485.01,28,612.22,6,1,3.2,0
+CUST-10704,2025-05-04,North,Furniture,Home Office,Email,UPI / Digital Wallet,0.15,Yes,4,2954.27,104.44,23,1227.23,0,1,5.0,0
+CUST-10705,2025-04-04,West,Clothing,Consumer,Organic,UPI / Digital Wallet,0.0,No,4,557.15,199.8,23,296.74,0,42,4.1,0
+CUST-10706,2026-02-11,West,Beauty,Consumer,Organic,Debit Card,0.1,Yes,2,251.47,-0.89,7,103.51,3,1,3.4,0
+CUST-10707,2025-01-06,East,Beauty,Home Office,Paid Search,UPI / Digital Wallet,0.15,Yes,5,384.08,-27.8,7,167.34,2,134,3.1,1
+CUST-10708,2026-02-17,East,Electronics,Home Office,Email,Credit Card,0.0,No,4,2629.61,545.65,22,1204.91,1,64,4.1,0
+CUST-10709,2025-12-09,North,Clothing,Corporate,Paid Search,UPI / Digital Wallet,0.3,Yes,2,434.87,-183.86,20,139.68,3,72,2.8,0
+CUST-10710,2025-12-02,West,Home & Kitchen,Corporate,Social,Credit Card,0.25,Yes,5,2119.05,-77.54,9,891.63,1,2,3.7,0
+CUST-10711,2026-05-05,South,Electronics,Consumer,Referral,Credit Card,0.1,Yes,2,1502.82,109.65,9,655.83,1,49,4.5,1
+CUST-10712,2026-01-12,West,Clothing,Consumer,Social,Debit Card,0.15,Yes,3,544.31,41.56,18,223.09,1,20,3.7,0
+CUST-10713,2026-06-08,East,Clothing,Consumer,Referral,Credit Card,0.15,Yes,4,804.73,86.06,15,253.7,2,28,4.1,0
+CUST-10714,2026-07-05,North,Beauty,Consumer,Social,Net Banking,0.0,No,5,582.72,206.78,52,179.98,2,65,3.3,0
+CUST-10715,2026-10-25,North,Clothing,Consumer,Social,Credit Card,0.1,Yes,1,177.49,5.62,40,94.71,2,38,4.4,0
+CUST-10716,2026-07-30,East,Furniture,Home Office,Social,UPI / Digital Wallet,0.15,Yes,4,3245.13,212.11,30,1008.58,2,2,3.2,0
+CUST-10717,2026-01-08,East,Clothing,Consumer,Social,UPI / Digital Wallet,0.0,No,3,312.24,109.32,43,81.22,2,123,2.2,1
+CUST-10718,2025-12-21,North,Electronics,Consumer,Social,UPI / Digital Wallet,0.0,No,4,1670.53,464.75,12,624.49,1,111,3.6,1
+CUST-10719,2025-06-19,East,Furniture,Corporate,Referral,Net Banking,0.15,Yes,4,1926.05,126.85,13,774.6,2,1,3.1,0
+CUST-10720,2026-03-08,West,Electronics,Consumer,Paid Search,Credit Card,0.05,Yes,2,1747.51,176.97,36,460.33,1,45,3.7,0
+CUST-10721,2025-04-11,South,Electronics,Consumer,Email,Credit Card,0.15,Yes,4,3044.28,232.8,19,1198.64,3,44,3.9,0
+CUST-10722,2026-11-02,South,Electronics,Corporate,Paid Search,Credit Card,0.1,Yes,3,3479.98,263.78,20,888.15,3,5,2.4,0
+CUST-10723,2026-09-01,North,Home & Kitchen,Consumer,Social,Credit Card,0.35,Yes,2,552.29,-285.97,8,178.65,3,44,3.3,0
+CUST-10724,2025-03-28,West,Clothing,Corporate,Paid Search,UPI / Digital Wallet,0.0,No,3,468.02,193.97,35,124.65,4,10,3.7,0
+CUST-10725,2026-07-20,South,Electronics,Home Office,Social,Debit Card,0.0,No,1,698.86,238.24,26,245.47,7,27,2.1,1
+CUST-10726,2025-03-26,West,Clothing,Consumer,Social,Credit Card,0.25,Yes,5,1003.05,-19.72,16,252.66,4,1,2.6,1
+CUST-10727,2026-06-04,South,Electronics,Home Office,Referral,Credit Card,0.0,No,3,2742.61,694.94,13,923.6,2,40,3.2,0
+CUST-10728,2025-03-05,East,Electronics,Home Office,Organic,Debit Card,0.2,Yes,4,3411.55,-22.69,39,1215.39,1,69,3.0,0
+CUST-10729,2025-12-18,South,Clothing,Home Office,Social,UPI / Digital Wallet,0.2,Yes,2,392.0,-81.27,12,93.62,1,22,3.8,0
+CUST-10730,2026-04-19,North,Electronics,Corporate,Social,Credit Card,0.1,Yes,4,5136.22,544.54,6,1607.85,0,8,4.0,0
+CUST-10731,2026-06-09,West,Electronics,Corporate,Referral,UPI / Digital Wallet,0.2,Yes,2,2086.69,-45.3,40,732.96,2,3,3.4,0
+CUST-10732,2025-10-29,South,Home & Kitchen,Corporate,Referral,Debit Card,0.0,No,2,488.26,224.72,41,216.12,0,3,4.5,0
+CUST-10733,2026-10-26,East,Home & Kitchen,Corporate,Email,UPI / Digital Wallet,0.1,Yes,2,754.35,-8.52,12,301.67,1,25,4.6,0
+CUST-10734,2026-07-12,West,Electronics,Consumer,Email,Credit Card,0.0,No,4,2168.88,522.83,58,566.69,3,105,2.8,0
+CUST-10735,2025-05-30,West,Clothing,Home Office,Organic,Debit Card,0.2,Yes,4,734.02,-24.67,18,296.57,0,78,4.4,0
+CUST-10736,2026-04-29,West,Electronics,Corporate,Referral,Credit Card,0.0,No,5,3612.7,865.23,12,1984.61,2,66,4.0,0
+CUST-10737,2026-06-10,North,Beauty,Corporate,Organic,Credit Card,0.0,No,5,774.42,292.92,26,446.11,1,55,3.2,0
+CUST-10738,2025-08-29,East,Electronics,Consumer,Social,UPI / Digital Wallet,0.0,No,4,2234.4,795.35,7,535.58,1,11,4.0,0
+CUST-10739,2026-06-16,West,Electronics,Consumer,Social,Debit Card,0.05,Yes,2,1923.09,338.55,10,587.25,2,6,,1
+CUST-10740,2026-10-09,South,Clothing,Consumer,Paid Search,Credit Card,0.0,No,4,444.21,134.3,23,132.83,1,1,3.1,0
+CUST-10741,2026-08-12,North,Electronics,Consumer,Organic,UPI / Digital Wallet,0.0,No,2,1594.13,303.28,20,417.54,3,43,3.3,0
+CUST-10742,2026-07-04,West,Electronics,Consumer,Organic,Credit Card,0.05,Yes,5,2953.66,456.8,32,1113.75,4,80,1.9,0
+CUST-10743,2026-04-02,South,Electronics,Consumer,Social,Debit Card,0.0,No,5,2696.99,537.94,8,722.93,3,101,2.9,1
+CUST-10744,2025-07-14,East,Home & Kitchen,Consumer,Paid Search,Net Banking,0.35,Yes,1,242.55,-244.8,53,89.87,3,94,1.8,0
+CUST-10745,2026-07-27,West,Home & Kitchen,Corporate,Organic,Debit Card,0.1,Yes,2,953.25,164.71,14,305.39,4,43,2.9,0
+CUST-10746,2025-09-20,East,Home & Kitchen,Consumer,Social,UPI / Digital Wallet,0.0,No,4,808.95,242.4,20,176.37,2,26,2.6,0
+CUST-10747,2026-01-19,South,Home & Kitchen,Home Office,Organic,Debit Card,0.2,Yes,2,613.08,-73.58,14,131.83,3,5,3.7,0
+CUST-10748,2025-08-15,South,Electronics,Consumer,Referral,UPI / Digital Wallet,0.15,Yes,5,2839.37,174.73,7,1249.38,0,66,3.5,0
+CUST-10749,2025-08-14,South,Beauty,Consumer,Paid Search,Debit Card,0.2,Yes,4,323.51,-50.92,18,170.64,2,63,2.9,0
+CUST-10750,2025-04-24,North,Home & Kitchen,Consumer,Organic,UPI / Digital Wallet,0.2,Yes,3,946.22,-78.81,28,219.68,3,106,3.2,0
+CUST-10751,2026-11-24,West,Furniture,Corporate,Organic,Credit Card,0.15,Yes,6,5651.59,261.73,17,2061.63,1,74,3.2,0
+CUST-10752,2025-04-17,West,Furniture,Consumer,Paid Search,UPI / Digital Wallet,0.2,Yes,3,2050.96,-68.29,11,663.47,2,51,3.3,0
+CUST-10753,2025-03-04,South,Electronics,Corporate,Paid Search,Credit Card,0.0,No,3,2260.86,616.37,33,976.48,4,11,2.9,0
+CUST-10754,2026-11-06,South,Electronics,Home Office,Social,Net Banking,0.0,No,5,2287.78,490.24,34,607.24,0,10,4.4,0
+CUST-10755,2026-02-04,West,Clothing,Consumer,Paid Search,Credit Card,0.0,No,1,120.09,25.69,16,20.0,1,25,4.3,0
+CUST-10756,2025-11-12,North,Electronics,Corporate,Paid Search,Credit Card,0.05,Yes,1,901.49,226.77,23,226.57,1,110,3.5,0
+CUST-10757,2026-06-15,East,Clothing,Consumer,Organic,UPI / Digital Wallet,0.0,No,1,147.29,25.69,33,68.24,1,1,3.7,0
+CUST-10758,2025-10-03,South,Electronics,Consumer,Organic,Credit Card,0.2,Yes,2,1179.57,-30.07,28,307.47,2,16,4.2,0
+CUST-10759,2025-04-03,East,Electronics,Consumer,Referral,Credit Card,0.1,Yes,1,569.69,49.98,23,202.69,1,58,3.0,0
+CUST-10760,2026-06-10,North,Beauty,Consumer,Organic,UPI / Digital Wallet,0.0,No,1,116.16,79.79,27,45.55,0,74,3.2,0
+CUST-10761,2025-05-07,East,Home & Kitchen,Corporate,Referral,Credit Card,0.1,Yes,5,1862.73,166.97,24,510.24,3,17,3.2,0
+CUST-10762,2026-02-03,South,Clothing,Corporate,Paid Search,Credit Card,0.0,No,3,628.69,193.28,19,210.99,2,58,3.8,0
+CUST-10763,2026-11-15,East,Clothing,Corporate,Organic,Debit Card,0.0,No,2,359.75,143.38,8,95.05,0,13,3.5,0
+CUST-10764,2026-11-06,North,Home & Kitchen,Consumer,Organic,Credit Card,0.0,No,3,745.93,319.99,10,344.97,0,14,4.6,0
+CUST-10765,2025-09-17,South,Furniture,Corporate,Organic,Credit Card,0.1,Yes,6,3217.45,455.75,25,1227.79,2,37,3.4,0
+CUST-10766,2026-07-16,East,Home & Kitchen,Consumer,Social,Credit Card,0.1,Yes,4,1183.95,92.33,14,320.74,1,48,3.3,0
+CUST-10767,2026-03-18,North,Home & Kitchen,Consumer,Paid Search,Credit Card,0.3,Yes,3,623.57,-179.73,25,328.39,4,91,3.0,1
+CUST-10768,2025-12-12,North,Clothing,Consumer,Paid Search,Credit Card,0.0,No,5,504.83,217.54,8,149.99,2,136,2.2,1
+CUST-10769,2025-04-11,North,Clothing,Corporate,Email,Credit Card,0.0,No,1,166.71,90.97,11,83.93,2,11,4.9,0
+CUST-10770,2025-09-28,South,Home & Kitchen,Home Office,Email,Debit Card,0.0,No,3,891.45,289.47,17,329.99,4,15,2.9,0
+CUST-10771,2026-04-15,North,Beauty,Consumer,Referral,Debit Card,0.2,Yes,5,473.54,-69.7,3,92.5,1,12,4.0,0
+CUST-10772,2026-12-12,West,Clothing,Corporate,Referral,Credit Card,0.0,No,3,505.3,161.9,10,218.95,1,10,4.7,0
+CUST-10773,2025-01-04,South,Electronics,Corporate,Email,Credit Card,0.0,No,5,3271.01,1214.63,12,745.62,3,108,2.6,1
+CUST-10774,2026-06-01,West,Clothing,Home Office,Social,UPI / Digital Wallet,0.0,No,5,1105.04,349.05,21,267.69,3,9,4.0,0
+CUST-10775,2026-09-02,West,Clothing,Corporate,Social,Debit Card,0.0,No,2,398.33,145.41,16,149.23,1,17,2.8,0
+CUST-10776,2026-11-16,North,Beauty,Corporate,Paid Search,Credit Card,0.15,Yes,5,894.0,41.83,22,348.24,1,8,3.7,0
+CUST-10777,2025-11-02,East,Home & Kitchen,Corporate,Social,Debit Card,0.05,Yes,2,616.71,190.24,19,297.5,2,45,3.5,0
+CUST-10778,2025-03-27,West,Clothing,Home Office,Organic,Credit Card,0.0,No,2,267.03,113.18,16,76.03,1,60,4.1,0
+CUST-10779,2025-07-15,East,Clothing,Consumer,Social,UPI / Digital Wallet,0.2,Yes,6,977.37,31.81,12,459.21,3,50,3.4,1
+CUST-10780,2026-09-05,South,Clothing,Home Office,Referral,Net Banking,0.05,Yes,2,359.63,53.04,20,65.52,0,2,4.6,1
+CUST-10781,2026-09-25,South,Electronics,Consumer,Organic,Net Banking,0.15,Yes,2,1691.2,,38,423.15,1,45,4.2,0
+CUST-10782,2026-04-04,North,Clothing,Home Office,Social,Credit Card,0.1,Yes,4,660.28,6.08,12,320.84,3,42,3.3,0
+CUST-10783,2025-03-30,East,Furniture,Consumer,Referral,Credit Card,0.0,No,3,1488.79,315.03,51,420.78,5,15,1.6,1
+CUST-10784,2025-03-29,West,Home & Kitchen,Consumer,Organic,Credit Card,0.05,Yes,5,1270.62,318.1,20,438.21,4,89,3.2,1
+CUST-10785,2025-12-11,West,Electronics,Consumer,Email,Credit Card,0.25,Yes,2,1362.36,-210.06,31,436.86,1,110,2.6,1
+CUST-10786,2026-02-28,North,Home & Kitchen,Consumer,Referral,Credit Card,0.0,No,3,537.0,169.13,24,256.3,2,99,3.1,1
+CUST-10787,2025-01-24,East,Home & Kitchen,Consumer,Referral,Debit Card,0.0,No,1,157.81,22.01,26,37.41,3,22,3.3,0
+CUST-10788,2026-05-09,South,Electronics,Consumer,Organic,Credit Card,0.15,Yes,2,1942.79,-3.01,10,887.68,2,97,2.9,0
+CUST-10789,2026-01-28,West,Home & Kitchen,Consumer,Paid Search,Net Banking,0.15,Yes,2,543.88,5.06,14,126.16,1,49,3.0,0
+CUST-10790,2025-01-09,North,Home & Kitchen,Consumer,Email,Credit Card,0.2,Yes,5,1216.91,57.11,5,402.39,3,31,2.1,1
+CUST-10791,2025-03-10,West,Furniture,Corporate,Organic,Credit Card,0.15,Yes,2,1252.04,0.59,16,380.13,2,1,3.1,0
+CUST-10792,2025-11-24,West,Electronics,Home Office,Paid Search,UPI / Digital Wallet,0.05,Yes,4,2847.71,468.62,27,691.81,2,15,4.0,0
+CUST-10793,2026-06-05,North,Electronics,Corporate,Organic,UPI / Digital Wallet,0.25,Yes,2,1743.09,-172.66,17,504.13,2,58,2.4,0
+CUST-10794,2026-08-18,North,Clothing,Consumer,Organic,Credit Card,0.0,No,3,452.42,179.55,32,157.88,2,23,3.0,0
+CUST-10795,2025-11-07,West,Electronics,Consumer,Email,Debit Card,0.0,No,5,2770.05,730.96,15,986.01,4,18,3.2,0
+CUST-10796,2025-08-01,North,Clothing,Home Office,Email,Credit Card,0.0,No,5,726.27,300.05,12,253.93,2,9,3.1,0
+CUST-10797,2026-11-29,East,Furniture,Consumer,Email,Credit Card,0.2,Yes,2,1114.96,-14.59,13,410.16,2,47,3.0,1
+CUST-10798,2025-11-27,West,Electronics,Consumer,Social,Debit Card,0.2,Yes,5,3143.86,84.21,29,740.2,0,33,4.0,0
+CUST-10799,2025-08-16,East,Clothing,Home Office,Paid Search,Credit Card,0.0,No,5,748.78,325.84,45,299.16,0,51,4.0,0
+CUST-10800,2025-11-15,South,Beauty,Home Office,Organic,Debit Card,0.0,No,4,355.73,221.59,54,126.84,3,61,2.3,0
+CUST-10801,2025-01-09,South,Clothing,Consumer,Organic,Credit Card,0.0,No,1,110.04,62.96,27,40.43,4,21,3.0,1
+CUST-10802,2025-08-06,North,Clothing,Corporate,Organic,UPI / Digital Wallet,0.05,Yes,5,1277.11,365.06,31,480.52,4,29,3.1,0
+CUST-10803,2026-01-07,West,Home & Kitchen,Consumer,Paid Search,UPI / Digital Wallet,0.1,Yes,5,1188.47,180.84,6,320.73,0,5,,0
+CUST-10804,2026-10-24,South,Electronics,Corporate,Organic,Credit Card,0.0,No,4,3763.88,782.86,8,1559.6,4,42,2.9,0
+CUST-10805,2026-06-16,North,Electronics,Consumer,Organic,Credit Card,0.0,No,3,1614.44,389.84,11,853.4,3,10,2.9,0
+CUST-10806,2026-07-17,South,Home & Kitchen,Consumer,Organic,Debit Card,0.1,Yes,4,1326.06,-13.08,39,433.63,0,9,4.2,0
+CUST-10807,2026-01-28,West,Clothing,Corporate,Email,UPI / Digital Wallet,0.0,No,4,816.79,331.23,39,231.86,2,28,3.9,0
+CUST-10808,2025-03-21,North,Clothing,Consumer,Email,Debit Card,0.0,No,3,357.65,153.07,61,79.5,4,58,2.6,0
+CUST-10809,2025-10-09,West,Electronics,Corporate,Referral,UPI / Digital Wallet,0.0,No,4,2200.0,631.64,10,759.95,1,18,4.3,0
+CUST-10810,2026-12-19,East,Furniture,Consumer,Social,Credit Card,0.05,Yes,5,2279.21,406.34,18,1068.45,1,44,4.1,0
+CUST-10811,2025-02-01,West,Electronics,Home Office,Email,Credit Card,0.0,No,2,1042.36,335.57,5,393.55,0,15,4.6,0
+CUST-10812,2026-09-26,West,Furniture,Corporate,Organic,Debit Card,0.0,No,4,2829.16,739.63,7,1043.19,2,48,3.5,0
+CUST-10813,2026-05-08,West,Clothing,Consumer,Email,Credit Card,0.2,Yes,5,836.8,-61.98,16,266.65,2,29,4.1,0
+CUST-10814,2025-07-24,West,Home & Kitchen,Corporate,Organic,UPI / Digital Wallet,0.0,No,3,823.53,348.23,11,308.82,3,1,3.6,0
+CUST-10815,2026-07-15,North,Electronics,Consumer,Paid Search,Credit Card,0.0,No,4,1979.1,566.34,11,622.41,4,18,2.1,0
+CUST-10816,2026-08-26,West,Electronics,Consumer,Paid Search,Credit Card,0.0,No,1,598.4,171.85,13,150.38,3,100,2.2,1
+CUST-10817,2025-02-01,East,Home & Kitchen,Consumer,Paid Search,Debit Card,0.15,Yes,3,612.4,30.4,42,232.19,2,65,3.1,0
+CUST-10818,2025-03-18,East,Home & Kitchen,Home Office,Organic,Debit Card,0.0,No,4,919.53,366.3,35,322.02,2,29,3.4,0
+CUST-10819,2026-04-25,West,Electronics,Home Office,Email,Debit Card,0.05,Yes,6,4971.55,730.6,9,2130.19,1,10,4.1,0
+CUST-10820,2026-12-21,West,Clothing,Home Office,Social,Debit Card,0.2,Yes,4,728.98,-50.44,34,175.54,2,58,2.8,0
+CUST-10821,2025-01-18,East,Clothing,Home Office,Social,Net Banking,0.3,Yes,5,749.4,-132.21,11,304.35,2,42,4.5,0
+CUST-10822,2026-04-25,South,Electronics,Home Office,Email,UPI / Digital Wallet,0.15,Yes,3,2370.87,51.88,6,746.48,1,48,3.5,0
+CUST-10823,2025-04-09,South,Clothing,Consumer,Email,UPI / Digital Wallet,0.1,Yes,5,656.59,148.93,12,250.1,4,5,3.1,0
+CUST-10824,2026-04-14,South,Electronics,Home Office,Organic,Debit Card,0.0,No,2,1712.26,489.42,22,882.22,2,33,3.1,0
+CUST-10825,2026-03-25,South,Clothing,Corporate,Social,Debit Card,0.0,No,1,192.22,45.14,10,29.45,0,86,3.0,0
+CUST-10826,2025-03-07,South,Electronics,Consumer,Email,Debit Card,0.05,Yes,3,1316.87,279.13,27,581.41,1,23,3.7,0
+CUST-10827,2026-05-06,North,Clothing,Corporate,Organic,Debit Card,0.0,No,4,756.62,156.16,13,182.39,1,11,3.9,0
+CUST-10828,2026-10-08,North,Clothing,Consumer,Paid Search,Credit Card,0.3,Yes,5,1079.1,-131.93,23,440.28,1,63,3.4,0
+CUST-10829,2026-09-14,West,Clothing,Consumer,Referral,Debit Card,0.0,No,3,389.15,111.66,9,123.34,0,13,5.0,0
+CUST-10830,2025-01-21,South,Clothing,Consumer,Email,Credit Card,0.0,No,5,704.18,373.1,19,210.94,2,14,3.5,0
+CUST-10831,2025-06-27,West,Beauty,Consumer,Paid Search,Credit Card,0.0,No,4,298.05,146.04,10,133.34,3,52,2.9,0
+CUST-10832,2025-06-23,East,Clothing,Consumer,Email,UPI / Digital Wallet,0.0,No,3,423.0,131.4,16,170.3,3,28,3.6,0
+CUST-10833,2025-11-23,North,Furniture,Home Office,Paid Search,Credit Card,0.0,No,5,2759.3,775.33,52,1235.11,6,9,2.4,0
+CUST-10834,2025-04-13,North,Electronics,Corporate,Paid Search,Debit Card,0.2,Yes,4,3942.84,-146.69,14,1005.08,0,16,4.4,0
+CUST-10835,2026-09-08,North,Clothing,Corporate,Paid Search,Debit Card,0.05,Yes,4,746.65,140.02,8,384.61,0,51,3.1,0
+CUST-10836,2026-07-14,West,Electronics,Consumer,Paid Search,Credit Card,0.15,Yes,4,2723.74,-47.58,20,694.8,1,58,2.8,0
+CUST-10837,2026-08-06,North,Clothing,Consumer,Email,Net Banking,0.1,Yes,5,1076.25,139.61,20,552.87,2,12,3.7,0
+CUST-10838,2025-05-23,East,Home & Kitchen,Consumer,Organic,Credit Card,0.1,Yes,3,696.83,42.68,20,270.41,1,5,3.8,0
+CUST-10839,2025-01-11,West,Furniture,Home Office,Social,UPI / Digital Wallet,0.15,Yes,3,1874.53,100.26,26,870.06,2,7,3.2,0
+CUST-10840,2026-10-18,West,Home & Kitchen,Consumer,Paid Search,UPI / Digital Wallet,0.0,No,5,1105.85,276.45,14,297.23,4,18,3.1,0
+CUST-10841,2025-07-28,North,Home & Kitchen,Corporate,Email,Credit Card,0.0,No,1,276.31,44.11,27,94.5,1,16,4.0,0
+CUST-10842,2026-04-18,North,Electronics,Corporate,Email,Credit Card,0.0,No,1,687.55,157.07,18,157.64,0,36,3.6,0
+CUST-10843,2026-10-17,North,Electronics,Corporate,Email,Credit Card,0.0,No,3,2207.58,487.57,7,837.5,3,22,2.9,0
+CUST-10844,2025-01-27,North,Furniture,Home Office,Email,Credit Card,0.1,Yes,1,467.64,55.55,29,256.76,4,11,3.2,0
+CUST-10845,2025-01-04,North,Electronics,Consumer,Referral,Credit Card,0.1,Yes,3,1834.73,237.97,21,538.23,2,98,2.3,1
+CUST-10846,2025-01-04,East,Electronics,Home Office,Paid Search,Net Banking,0.0,No,3,1635.35,697.41,26,508.29,3,10,3.0,0
+CUST-10847,2025-04-23,West,Beauty,Corporate,Social,Credit Card,0.0,No,3,366.52,201.41,8,80.75,3,16,3.6,0
+CUST-10848,2025-02-07,East,Beauty,Corporate,Social,UPI / Digital Wallet,0.1,Yes,3,362.15,140.11,30,98.9,4,12,3.0,0
+CUST-10849,2026-08-14,East,Home & Kitchen,Corporate,Organic,Credit Card,0.15,Yes,3,1016.33,139.64,60,328.42,2,8,3.4,0
+CUST-10850,2026-03-13,North,Clothing,Home Office,Paid Search,Net Banking,0.0,No,4,708.55,147.65,8,333.77,4,9,2.6,1
+CUST-10851,2026-12-07,West,Furniture,Home Office,Paid Search,Credit Card,0.1,Yes,6,3725.19,210.83,33,873.34,1,1,3.4,0
+CUST-10852,2026-08-01,East,Electronics,Consumer,Organic,Debit Card,0.3,Yes,4,3721.39,-275.69,21,1712.62,1,3,3.9,0
+CUST-10853,2026-11-25,West,Clothing,Corporate,Paid Search,Debit Card,0.35,Yes,3,764.67,-222.16,18,228.8,2,12,4.7,0
+CUST-10854,2025-06-21,West,Clothing,Corporate,Paid Search,Credit Card,0.0,No,1,164.59,60.64,31,44.23,1,6,4.2,0
+CUST-10855,2025-07-27,South,Beauty,Consumer,Email,UPI / Digital Wallet,0.0,No,2,177.72,109.33,29,33.25,1,14,3.1,0
+CUST-10856,2026-09-04,North,Beauty,Home Office,Organic,Credit Card,0.0,No,3,317.22,119.01,38,79.39,4,80,2.9,0
+CUST-10857,2025-06-26,North,Home & Kitchen,Consumer,Social,Debit Card,0.0,No,2,316.9,84.6,8,59.77,0,3,3.8,0
+CUST-10858,2025-02-11,South,Electronics,Corporate,Paid Search,Debit Card,0.0,No,4,2275.79,760.44,39,771.69,2,8,3.6,0
+CUST-10859,2026-04-27,West,Clothing,Consumer,Social,Debit Card,0.15,Yes,3,683.38,9.56,23,255.79,2,162,2.1,1
+CUST-10860,2026-07-31,South,Electronics,Consumer,Organic,Credit Card,0.0,No,5,3217.58,,5,819.02,3,51,4.1,1
+CUST-10861,2026-11-29,West,Beauty,Home Office,Paid Search,Credit Card,0.0,No,2,164.49,47.99,14,57.41,1,75,2.7,0
+CUST-10862,2026-10-31,East,Electronics,Consumer,Organic,Credit Card,0.0,No,3,1937.52,511.55,21,612.09,2,2,3.8,0
+CUST-10863,2025-03-28,North,Electronics,Consumer,Email,Credit Card,0.35,Yes,5,3220.48,-483.46,14,1368.83,2,2,3.3,0
+CUST-10864,2026-07-10,South,Home & Kitchen,Consumer,Paid Search,Credit Card,0.0,No,2,425.62,122.49,17,146.75,2,74,3.5,1
+CUST-10865,2026-09-02,East,Clothing,Consumer,Referral,Net Banking,0.0,No,4,485.17,205.23,13,167.22,1,1,4.1,0
+CUST-10866,2026-05-18,East,Furniture,Corporate,Paid Search,Debit Card,0.2,Yes,3,3083.04,-15.68,72,924.26,3,64,3.6,0
+CUST-10867,2026-08-14,South,Electronics,Home Office,Email,Debit Card,0.15,Yes,5,3056.04,-19.13,27,1321.81,1,1,4.4,0
+CUST-10868,2026-08-27,North,Furniture,Consumer,Organic,Credit Card,0.2,Yes,4,2225.52,20.63,19,807.19,4,48,2.4,0
+CUST-10869,2025-11-18,East,Electronics,Corporate,Email,Credit Card,0.0,No,5,3526.3,1025.0,9,919.55,1,35,5.0,0
+CUST-10870,2025-01-29,North,Electronics,Consumer,Paid Search,Debit Card,0.0,No,4,2374.57,758.19,38,785.68,2,74,3.4,1
+CUST-10871,2025-11-25,West,Clothing,Corporate,Paid Search,Credit Card,0.05,Yes,2,437.36,138.37,25,99.05,3,7,3.1,0
+CUST-10872,2025-05-26,North,Electronics,Consumer,Organic,Credit Card,0.0,No,3,1456.66,503.11,10,607.78,3,2,3.5,0
+CUST-10873,2025-03-23,North,Home & Kitchen,Consumer,Organic,Debit Card,0.35,Yes,5,1665.7,-397.68,10,558.44,0,11,4.5,0
+CUST-10874,2025-03-31,South,Electronics,Consumer,Organic,Debit Card,0.1,Yes,2,1058.19,172.52,17,361.36,1,21,4.1,0
+CUST-10875,2026-05-18,East,Electronics,Corporate,Referral,Net Banking,0.05,Yes,4,4406.54,395.83,20,1587.31,1,1,4.2,0
+CUST-10876,2025-12-30,South,Home & Kitchen,Consumer,Paid Search,Credit Card,0.0,No,4,911.68,353.18,27,247.57,1,41,4.2,0
+CUST-10877,2026-01-24,South,Electronics,Consumer,Organic,Debit Card,0.0,No,2,1013.07,220.93,18,454.35,1,48,4.1,0
+CUST-10878,2026-06-21,West,Home & Kitchen,Corporate,Referral,Credit Card,0.2,Yes,4,1847.71,1.23,28,617.23,1,23,3.3,0
+CUST-10879,2026-01-30,South,Home & Kitchen,Corporate,Organic,Credit Card,0.2,Yes,4,1384.36,-69.64,14,626.94,2,21,4.7,0
+CUST-10880,2026-03-30,South,Electronics,Consumer,Paid Search,UPI / Digital Wallet,0.0,No,1,709.53,180.38,18,194.07,0,15,5.0,0
+CUST-10881,2025-03-03,South,Home & Kitchen,Corporate,Social,Credit Card,0.0,No,1,198.49,39.19,39,70.26,0,25,4.5,0
+CUST-10882,2026-09-05,North,Electronics,Home Office,Referral,Debit Card,0.0,No,3,2156.93,426.99,29,1163.85,1,1,4.0,0
+CUST-10883,2025-11-20,East,Clothing,Consumer,Social,Credit Card,0.0,No,1,117.97,116.26,19,59.84,3,57,3.0,0
+CUST-10884,2025-04-22,North,Electronics,Corporate,Paid Search,Credit Card,0.0,No,5,4286.35,917.28,23,1429.99,1,13,3.7,0
+CUST-10885,2026-08-09,East,Furniture,Consumer,Referral,Net Banking,0.1,Yes,4,2467.56,322.62,18,699.28,0,97,3.4,0
+CUST-10886,2026-06-13,North,Home & Kitchen,Corporate,Organic,Credit Card,0.0,No,4,1572.74,465.51,7,797.71,1,1,2.8,0
+CUST-10887,2025-02-08,West,Clothing,Consumer,Referral,UPI / Digital Wallet,0.25,Yes,3,506.47,-55.85,2,210.29,0,40,4.8,0
+CUST-10888,2025-05-19,South,Beauty,Corporate,Social,Credit Card,0.1,Yes,3,415.97,-8.18,46,138.99,0,44,4.5,0
+CUST-10889,2025-01-12,West,Clothing,Consumer,Referral,Net Banking,0.05,Yes,3,469.26,129.25,10,175.56,1,6,3.0,0
+CUST-10890,2025-07-14,South,Furniture,Consumer,Organic,Credit Card,0.25,Yes,4,2470.78,-135.88,15,673.82,2,137,3.1,1
+CUST-10891,2025-03-13,North,Home & Kitchen,Home Office,Organic,Credit Card,0.0,No,2,498.14,234.81,70,166.58,2,76,3.1,0
+CUST-10892,2026-05-27,West,Beauty,Consumer,Email,UPI / Digital Wallet,0.0,No,2,135.29,60.2,9,48.97,2,38,3.3,0
+CUST-10893,2026-01-12,East,Beauty,Home Office,Paid Search,Credit Card,0.0,No,1,87.09,-37.13,17,71.4,0,101,3.7,0
+CUST-10894,2026-12-07,West,Beauty,Home Office,Email,Credit Card,0.05,Yes,4,673.25,107.38,40,356.75,4,34,1.9,0
+CUST-10895,2026-06-24,South,Electronics,Home Office,Referral,Net Banking,0.0,No,4,2366.6,560.77,52,771.55,3,55,3.0,0
+CUST-10896,2026-03-17,East,Furniture,Consumer,Email,Debit Card,0.0,No,3,1773.48,510.41,25,619.84,1,9,3.9,0
+CUST-10897,2026-01-02,West,Furniture,Corporate,Paid Search,UPI / Digital Wallet,0.05,Yes,3,2526.57,458.49,38,773.11,1,3,4.0,0
+CUST-10898,2025-02-09,East,Home & Kitchen,Consumer,Paid Search,Debit Card,0.0,No,2,352.14,120.65,16,152.84,2,85,2.3,1
+CUST-10899,2025-02-20,South,Electronics,Consumer,Organic,UPI / Digital Wallet,0.0,No,2,718.43,212.09,2,310.55,0,17,4.4,0
+CUST-10900,2026-03-20,East,Beauty,Home Office,Organic,UPI / Digital Wallet,0.05,Yes,2,250.22,61.64,36,71.51,0,45,4.5,0
+CUST-10901,2025-01-04,East,Electronics,Corporate,Organic,Debit Card,0.0,No,2,1662.19,495.23,18,649.05,3,5,3.6,0
+CUST-10902,2025-01-31,West,Clothing,Corporate,Social,Credit Card,0.0,No,5,660.72,340.27,15,172.63,1,15,3.7,0
+CUST-10903,2025-06-07,South,Clothing,Consumer,Social,Credit Card,0.1,Yes,3,426.96,49.17,14,113.89,3,46,4.5,0
+CUST-10904,2026-09-29,South,Electronics,Corporate,Email,Debit Card,0.1,Yes,2,1691.1,103.52,28,813.57,3,30,2.7,0
+CUST-10905,2025-11-27,West,Furniture,Corporate,Paid Search,UPI / Digital Wallet,0.0,No,4,2661.79,820.7,28,761.91,4,5,3.5,0
+CUST-10906,2026-05-26,South,Electronics,Consumer,Email,Debit Card,0.0,No,5,3178.84,761.67,19,812.02,1,26,3.9,0
+CUST-10907,2025-10-24,East,Home & Kitchen,Home Office,Social,Credit Card,0.0,No,3,598.16,231.27,24,174.33,0,45,5.0,0
+CUST-10908,2025-05-05,South,Furniture,Consumer,Referral,Credit Card,0.0,No,4,2190.63,675.29,9,1228.02,1,28,4.0,0
+CUST-10909,2025-09-25,North,Clothing,Consumer,Email,Debit Card,0.0,No,1,132.17,82.21,17,69.19,1,19,4.1,0
+CUST-10910,2025-03-08,East,Home & Kitchen,Corporate,Social,UPI / Digital Wallet,0.0,No,3,709.01,293.32,9,205.98,4,86,2.7,1
+CUST-10911,2026-07-09,North,Electronics,Home Office,Paid Search,Credit Card,0.0,No,1,581.14,129.34,9,164.39,2,1,3.1,0
+CUST-10912,2025-05-13,North,Furniture,Consumer,Paid Search,Debit Card,0.0,No,1,530.35,178.83,23,183.77,4,51,2.2,0
+CUST-10913,2025-09-28,East,Beauty,Consumer,Referral,UPI / Digital Wallet,0.25,Yes,4,406.21,-109.47,19,197.81,1,11,3.7,0
+CUST-10914,2026-12-07,East,Electronics,Consumer,Paid Search,Net Banking,0.0,No,2,1005.18,228.33,14,319.52,1,21,4.3,0
+CUST-10915,2026-03-03,West,Home & Kitchen,Home Office,Paid Search,Credit Card,0.0,No,1,203.17,64.3,16,86.77,3,148,2.4,1
+CUST-10916,2025-11-27,South,Clothing,Consumer,Paid Search,Net Banking,0.0,No,1,104.69,-1.91,24,35.94,1,4,3.8,0
+CUST-10917,2026-01-26,North,Home & Kitchen,Consumer,Paid Search,Debit Card,0.0,No,4,732.54,278.91,28,144.41,0,180,3.6,0
+CUST-10918,2026-07-19,West,Home & Kitchen,Home Office,Email,UPI / Digital Wallet,0.0,No,3,570.41,128.21,26,225.5,4,17,1.9,1
+CUST-10919,2025-07-03,North,Clothing,Consumer,Email,Credit Card,0.15,Yes,2,265.56,-37.28,5,92.84,4,4,2.4,0
+CUST-10920,2026-04-04,North,Home & Kitchen,Corporate,Paid Search,Debit Card,0.05,Yes,5,1754.32,311.93,3,883.47,2,8,2.3,1
+CUST-10921,2026-09-21,South,Electronics,Consumer,Organic,Debit Card,0.25,Yes,2,1453.1,-169.28,11,745.57,2,21,4.2,0
+CUST-10922,2026-02-17,East,Clothing,Corporate,Referral,Credit Card,0.15,Yes,5,1524.94,91.92,3,791.68,2,1,3.6,0
+CUST-10923,2025-11-18,West,Furniture,Consumer,Paid Search,Debit Card,0.2,Yes,3,1550.86,-76.6,43,373.55,4,48,3.3,0
+CUST-10924,2025-04-15,West,Electronics,Consumer,Referral,Debit Card,0.2,Yes,2,1363.86,-80.05,16,609.13,3,33,3.1,0
+CUST-10925,2025-06-28,East,Home & Kitchen,Consumer,Organic,Debit Card,0.15,Yes,1,283.28,-53.42,7,106.46,1,13,4.4,0
+CUST-10926,2026-11-13,North,Electronics,Corporate,Email,Credit Card,0.3,Yes,3,3099.49,-336.42,16,1075.76,2,1,3.6,0
+CUST-10927,2026-01-25,South,Furniture,Corporate,Email,Debit Card,0.0,No,1,663.57,219.64,4,286.76,2,29,3.7,0
+CUST-10928,2025-08-05,South,Clothing,Consumer,Social,Credit Card,0.0,No,1,128.95,67.72,7,20.0,4,7,3.2,0
+CUST-10929,2025-10-29,North,Clothing,Consumer,Organic,Net Banking,0.05,Yes,3,453.89,138.32,15,262.56,2,61,3.4,0
+CUST-10930,2026-02-21,South,Electronics,Home Office,Referral,Net Banking,0.1,Yes,6,7222.34,867.32,13,2500.0,4,61,3.6,0
+CUST-10931,2026-01-23,South,Clothing,Consumer,Email,Credit Card,0.1,Yes,2,391.79,59.44,15,128.66,2,87,2.1,1
+CUST-10932,2026-05-19,North,Beauty,Consumer,Email,Credit Card,0.15,Yes,3,323.33,-15.67,25,68.23,1,1,3.9,0
+CUST-10933,2025-07-05,East,Clothing,Corporate,Paid Search,Credit Card,0.1,Yes,6,1312.77,226.05,33,335.75,0,27,4.1,0
+CUST-10934,2026-04-13,East,Clothing,Consumer,Organic,Debit Card,0.15,Yes,2,346.51,-95.5,20,79.62,2,75,3.1,0
+CUST-10935,2025-11-15,North,Furniture,Consumer,Paid Search,UPI / Digital Wallet,0.2,Yes,6,3447.32,-28.21,34,1265.04,3,63,2.7,0
+CUST-10936,2026-11-09,South,Electronics,Consumer,Organic,Debit Card,0.0,No,4,1995.45,608.08,13,955.48,1,19,3.5,0
+CUST-10937,2025-04-24,West,Clothing,Consumer,Paid Search,Credit Card,0.0,No,5,553.29,223.42,36,184.63,1,3,4.8,0
+CUST-10938,2025-04-17,East,Clothing,Corporate,Email,Credit Card,0.0,No,3,552.64,102.3,20,143.47,2,14,3.5,1
+CUST-10939,2025-11-29,West,Electronics,Corporate,Paid Search,Credit Card,0.25,Yes,4,4069.27,-274.66,31,1732.41,4,39,4.2,0
+CUST-10940,2026-01-02,South,Home & Kitchen,Corporate,Organic,UPI / Digital Wallet,0.2,Yes,2,806.54,-16.21,14,373.01,1,48,3.9,1
+CUST-10941,2026-05-13,West,Furniture,Consumer,Organic,Debit Card,0.0,No,3,1814.33,450.37,20,401.42,4,18,2.8,1
+CUST-10942,2025-10-18,North,Beauty,Home Office,Organic,Debit Card,0.2,Yes,5,594.86,16.57,56,187.71,2,38,3.7,0
+CUST-10943,2026-10-20,South,Furniture,Consumer,Organic,Credit Card,0.0,No,5,2556.58,787.31,20,1181.78,0,90,3.6,0
+CUST-10944,2025-12-08,North,Clothing,Corporate,Email,Net Banking,0.0,No,1,161.1,45.41,32,20.0,1,10,4.6,0
+CUST-10945,2025-04-04,South,Electronics,Consumer,Organic,Credit Card,0.0,No,1,621.47,227.45,35,205.14,1,4,3.3,0
+CUST-10946,2025-03-27,South,Home & Kitchen,Corporate,Referral,UPI / Digital Wallet,0.1,Yes,1,389.79,-35.8,27,113.23,1,35,2.7,0
+CUST-10947,2026-12-02,North,Beauty,Consumer,Organic,Net Banking,0.0,No,4,405.33,157.92,30,122.14,2,7,3.8,0
+CUST-10948,2025-04-07,West,Furniture,Consumer,Organic,Debit Card,0.25,Yes,2,1129.57,-150.2,14,266.6,5,9,3.2,0
+CUST-10949,2026-11-14,South,Clothing,Consumer,Referral,Net Banking,0.2,Yes,5,1177.76,12.7,11,511.79,1,11,4.0,0
+CUST-10950,2025-07-20,South,Home & Kitchen,Consumer,Paid Search,Credit Card,0.15,Yes,3,765.02,28.56,9,192.96,0,39,4.3,0
+CUST-10951,2025-03-09,North,Furniture,Consumer,Paid Search,Debit Card,0.0,No,2,885.57,295.72,24,465.12,0,19,4.4,0
+CUST-10952,2025-08-08,South,Beauty,Corporate,Referral,Credit Card,0.0,No,5,571.31,310.78,19,189.11,1,112,,1
+CUST-10953,2026-03-19,South,Home & Kitchen,Home Office,Referral,Debit Card,0.25,Yes,4,1396.3,-84.0,23,438.79,1,5,4.1,0
+CUST-10954,2025-11-05,South,Clothing,Consumer,Social,Credit Card,0.25,Yes,4,563.39,-175.1,8,151.02,3,28,3.9,0
+CUST-10955,2026-07-20,North,Clothing,Home Office,Organic,Credit Card,0.0,No,5,901.0,281.5,12,223.65,1,25,3.9,0
+CUST-10956,2026-03-16,West,Clothing,Corporate,Email,Credit Card,0.0,No,4,808.07,257.03,32,201.36,1,42,2.9,0
+CUST-10957,2025-10-16,West,Clothing,Home Office,Referral,Credit Card,0.1,Yes,5,1075.8,155.05,21,303.85,2,14,3.4,0
+CUST-10958,2026-04-02,South,Beauty,Corporate,Referral,Debit Card,0.05,Yes,3,553.5,99.04,20,234.35,1,46,3.9,0
+CUST-10959,2026-12-01,East,Clothing,Corporate,Organic,Debit Card,0.0,No,5,942.8,339.85,16,221.01,0,3,5.0,0
+CUST-10960,2025-10-24,West,Clothing,Corporate,Paid Search,Credit Card,0.0,No,4,715.37,325.93,11,252.56,0,7,3.1,0
+CUST-10961,2025-04-21,West,Clothing,Corporate,Paid Search,Net Banking,0.0,No,5,916.33,411.07,37,333.22,2,43,3.5,0
+CUST-10962,2025-10-22,East,Home & Kitchen,Home Office,Organic,Net Banking,0.05,Yes,6,1921.51,528.3,41,618.46,0,17,3.6,0
+CUST-10963,2026-08-28,West,Home & Kitchen,Consumer,Email,Credit Card,0.1,Yes,3,814.19,75.8,20,320.39,3,17,3.6,0
+CUST-10964,2025-06-06,West,Electronics,Consumer,Organic,Credit Card,0.2,Yes,3,2131.75,-81.68,5,656.91,1,4,4.3,0
+CUST-10965,2026-11-15,West,Furniture,Consumer,Paid Search,Debit Card,0.1,Yes,5,3099.97,332.66,18,1208.14,3,29,3.0,0
+CUST-10966,2026-02-28,South,Electronics,Home Office,Organic,UPI / Digital Wallet,0.0,No,5,3481.67,925.75,42,1473.84,3,7,3.7,0
+CUST-10967,2026-03-10,North,Clothing,Consumer,Paid Search,Credit Card,0.25,Yes,2,341.04,-166.23,12,124.1,1,34,4.3,0
+CUST-10968,2025-08-17,North,Electronics,Corporate,Organic,UPI / Digital Wallet,0.0,No,4,2962.59,829.04,14,759.23,3,25,3.1,0
+CUST-10969,2026-10-25,South,Clothing,Home Office,Paid Search,Credit Card,0.0,No,4,699.71,265.18,31,238.48,1,6,3.2,0
+CUST-10970,2025-01-26,South,Home & Kitchen,Home Office,Organic,Credit Card,0.0,No,4,988.58,390.78,14,226.12,1,50,4.4,0
+CUST-10971,2025-08-04,South,Furniture,Consumer,Referral,UPI / Digital Wallet,0.0,No,5,2095.04,769.94,19,734.81,0,8,4.6,0
+CUST-10972,2025-10-29,East,Electronics,Corporate,Organic,Debit Card,0.0,No,2,1262.63,474.55,3,473.21,1,14,4.2,0
+CUST-10973,2025-12-10,East,Beauty,Home Office,Email,UPI / Digital Wallet,0.2,Yes,6,817.18,0.29,41,207.13,1,74,3.0,0
+CUST-10974,2025-12-08,West,Home & Kitchen,Consumer,Organic,Credit Card,0.2,Yes,5,1181.25,8.45,30,344.12,0,34,4.5,0
+CUST-10975,2025-04-17,North,Clothing,Corporate,Organic,Credit Card,0.2,Yes,1,257.22,-98.88,36,87.52,5,43,3.6,0
+CUST-10976,2025-06-12,North,Electronics,Consumer,Organic,Credit Card,0.0,No,3,1908.24,447.19,10,684.59,2,19,3.5,0
+CUST-10977,2025-03-10,West,Clothing,Corporate,Organic,Credit Card,0.0,No,1,202.55,83.96,46,89.72,1,105,3.2,0
+CUST-10978,2026-02-17,West,Furniture,Consumer,Organic,Credit Card,0.25,Yes,6,4054.57,-150.55,18,2007.85,2,94,2.4,0
+CUST-10979,2025-09-10,West,Clothing,Consumer,Paid Search,Debit Card,0.25,Yes,5,719.94,-101.99,37,194.72,2,20,3.1,0
+CUST-10980,2026-02-12,West,Clothing,Consumer,Email,Debit Card,0.1,Yes,6,1109.75,132.49,24,482.84,0,9,3.6,0
+CUST-10981,2026-03-01,West,Home & Kitchen,Consumer,Organic,Debit Card,0.15,Yes,4,1306.57,80.95,30,461.48,3,12,3.4,0
+CUST-10982,2026-05-21,South,Furniture,Consumer,Paid Search,Credit Card,0.0,No,2,982.1,311.22,25,492.84,6,26,2.2,0
+CUST-10983,2026-01-29,South,Home & Kitchen,Corporate,Email,Credit Card,0.3,Yes,4,1840.49,-113.8,14,547.26,0,18,4.3,0
+CUST-10984,2026-04-12,South,Home & Kitchen,Consumer,Organic,UPI / Digital Wallet,0.0,No,5,1377.52,477.49,6,499.79,0,5,3.7,0
+CUST-10985,2026-02-27,East,Electronics,Consumer,Paid Search,Credit Card,0.0,No,1,533.84,113.23,39,182.22,6,34,2.2,0
+CUST-10986,2026-04-15,West,Furniture,Corporate,Organic,UPI / Digital Wallet,0.1,Yes,5,5573.38,866.54,2,1810.74,1,20,3.3,0
+CUST-10987,2026-03-20,South,Electronics,Corporate,Organic,Credit Card,0.15,Yes,3,3221.49,32.48,32,1541.2,1,83,3.4,0
+CUST-10988,2025-08-16,East,Electronics,Corporate,Paid Search,Debit Card,0.0,No,3,1709.6,596.49,39,928.74,1,16,2.9,0
+CUST-10989,2025-06-27,South,Beauty,Home Office,Referral,Net Banking,0.0,No,4,335.34,191.49,7,107.94,1,35,3.8,0
+CUST-10990,2026-07-21,North,Electronics,Consumer,Referral,Debit Card,0.25,Yes,1,992.92,-169.88,14,256.06,3,44,2.9,1
+CUST-10991,2025-09-04,North,Electronics,Home Office,Referral,Debit Card,0.25,Yes,2,1849.73,-99.96,6,496.38,5,65,2.4,1
+CUST-10992,2026-01-31,North,Home & Kitchen,Consumer,Paid Search,UPI / Digital Wallet,0.0,No,1,259.02,104.11,13,112.92,2,77,2.2,0
+CUST-10993,2025-05-22,West,Clothing,Corporate,Organic,Credit Card,0.0,No,4,842.72,266.84,35,281.24,0,7,4.6,0
+CUST-10994,2025-11-07,South,Electronics,Home Office,Paid Search,UPI / Digital Wallet,0.0,No,1,695.08,183.57,30,315.46,1,91,3.1,0
+CUST-10995,2026-01-17,West,Home & Kitchen,Home Office,Organic,UPI / Digital Wallet,0.0,No,4,1092.01,322.67,28,286.89,1,39,3.8,0
+CUST-10996,2026-03-27,East,Furniture,Corporate,Organic,Net Banking,0.0,No,1,723.12,201.19,15,160.16,1,25,2.7,0
+CUST-10997,2026-01-14,North,Furniture,Corporate,Organic,Debit Card,0.15,Yes,5,4222.11,312.14,2,1182.4,3,38,2.4,0
+CUST-10998,2025-09-17,North,Electronics,Consumer,Paid Search,Credit Card,0.0,No,5,2817.93,792.77,8,1403.03,2,5,3.4,0
+CUST-10999,2026-11-24,West,Home & Kitchen,Corporate,Paid Search,UPI / Digital Wallet,0.05,Yes,4,1382.79,270.54,16,473.83,0,22,4.8,0
+CUST-11000,2026-01-05,South,Furniture,Corporate,Organic,Debit Card,0.0,No,2,1389.45,464.12,9,342.08,2,24,3.8,0
+CUST-11001,2026-08-05,West,Electronics,Home Office,Social,Credit Card,0.0,No,3,2539.64,709.21,33,1082.04,0,3,4.3,0
+CUST-11002,2026-06-15,North,Electronics,Consumer,Paid Search,Credit Card,0.0,No,4,2522.93,621.33,47,727.95,7,26,1.6,0
+CUST-11003,2026-02-06,East,Electronics,Consumer,Social,Credit Card,0.0,No,4,2349.44,614.5,24,576.19,2,15,3.0,0
+CUST-11004,2026-10-01,West,Home & Kitchen,Corporate,Organic,Debit Card,0.0,No,4,1337.58,404.55,7,394.16,2,4,3.8,0
+CUST-11005,2025-04-03,North,Electronics,Consumer,Email,Credit Card,0.0,No,3,1499.82,479.66,40,487.51,2,3,4.1,0
+CUST-11006,2026-10-26,South,Home & Kitchen,Consumer,Organic,Credit Card,0.0,No,4,758.92,248.73,20,255.39,5,8,2.9,0
+CUST-11007,2026-09-05,West,Beauty,Consumer,Paid Search,Credit Card,0.0,No,2,223.89,77.08,19,56.71,2,1,4.6,0
+CUST-11008,2025-12-29,South,Electronics,Corporate,Organic,Net Banking,0.25,Yes,2,1732.47,-167.55,26,601.93,2,25,3.1,0
+CUST-11009,2026-06-13,South,Home & Kitchen,Consumer,Organic,Credit Card,0.3,Yes,5,1624.15,-235.94,8,444.21,1,3,4.0,0
+CUST-11010,2026-01-10,South,Electronics,Consumer,Email,Credit Card,0.0,No,3,1590.79,410.31,15,581.95,1,5,3.0,1
+CUST-11011,2025-07-13,North,Electronics,Consumer,Organic,Debit Card,0.0,No,5,3168.47,919.42,18,891.35,0,7,4.3,0
+CUST-11012,2026-07-30,West,Furniture,Home Office,Organic,Credit Card,0.0,No,4,2609.34,754.57,22,607.21,1,69,4.2,0
+CUST-11013,2025-06-27,West,Clothing,Corporate,Referral,Net Banking,0.0,No,3,500.41,269.98,24,161.13,3,80,2.2,0
+CUST-11014,2025-08-15,South,Beauty,Consumer,Organic,Net Banking,0.35,Yes,4,346.64,-192.14,26,133.73,3,20,3.7,0
+CUST-11015,2026-01-09,West,Home & Kitchen,Consumer,Email,Credit Card,0.3,Yes,4,1101.49,-172.7,13,586.64,3,30,4.0,0
+CUST-11016,2026-08-26,North,Electronics,Corporate,Email,Debit Card,0.0,No,1,888.62,201.62,5,228.44,2,52,2.9,0
+CUST-11017,2025-10-04,North,Clothing,Consumer,Organic,Credit Card,0.25,Yes,4,641.65,-146.71,16,190.23,4,91,2.7,1
+CUST-11018,2025-12-22,East,Electronics,Corporate,Paid Search,Credit Card,0.0,No,4,2957.1,614.05,18,1228.65,3,23,4.1,0
+CUST-11019,2025-01-30,West,Furniture,Consumer,Organic,Credit Card,0.0,No,1,402.38,112.7,5,87.55,0,14,4.3,0
+CUST-11020,2025-03-25,North,Home & Kitchen,Home Office,Social,Credit Card,0.0,No,1,259.08,15.92,12,53.15,2,15,4.0,0
+CUST-11021,2025-02-10,North,Clothing,Consumer,Organic,Credit Card,0.1,Yes,2,300.83,-33.2,21,80.43,0,39,3.0,0
+CUST-11022,2025-02-21,East,Home & Kitchen,Corporate,Organic,Debit Card,0.0,No,3,835.23,373.68,14,284.27,1,63,3.8,0
+CUST-11023,2026-09-18,West,Home & Kitchen,Consumer,Paid Search,Credit Card,0.2,Yes,2,506.91,-95.15,21,138.5,2,104,3.1,0
+CUST-11024,2026-08-30,North,Furniture,Home Office,Referral,Credit Card,0.2,Yes,3,2957.07,-84.83,13,779.82,3,53,2.3,0
+CUST-11025,2026-08-15,South,Electronics,Home Office,Social,Debit Card,0.25,Yes,2,1698.84,-148.88,28,829.88,1,26,3.2,0
+CUST-11026,2025-02-10,East,Electronics,Corporate,Referral,Debit Card,0.25,Yes,2,1781.47,-285.78,10,458.69,2,52,3.6,0
+CUST-11027,2025-02-25,South,Electronics,Consumer,Email,Credit Card,0.0,No,1,556.2,187.04,19,143.61,2,36,3.2,0
+CUST-11028,2025-07-22,North,Clothing,Consumer,Email,Credit Card,0.0,No,5,597.84,292.87,20,189.6,3,4,4.0,0
+CUST-11029,2026-02-12,North,Clothing,Corporate,Paid Search,Credit Card,0.05,Yes,3,712.14,133.89,32,239.5,1,149,2.9,0
+CUST-11030,2025-08-29,South,Electronics,Corporate,Referral,Credit Card,0.0,No,1,681.31,116.64,15,212.26,1,11,3.9,0
+CUST-11031,2025-12-18,South,Clothing,Consumer,Paid Search,UPI / Digital Wallet,0.0,No,3,341.76,115.26,47,148.9,2,18,3.5,0
+CUST-11032,2025-05-05,West,Clothing,Consumer,Paid Search,Net Banking,0.0,No,5,710.02,325.43,46,379.97,3,25,3.4,0
+CUST-11033,2026-06-11,East,Electronics,Consumer,Email,Credit Card,0.0,No,5,2449.32,439.67,10,989.78,4,48,3.2,0
+CUST-11034,2025-08-15,East,Beauty,Home Office,Email,Credit Card,0.0,No,5,570.73,230.82,19,153.41,3,7,3.6,0
+CUST-11035,2025-02-17,West,Home & Kitchen,Corporate,Organic,UPI / Digital Wallet,0.1,Yes,3,1078.95,274.62,8,277.71,3,6,3.1,0
+CUST-11036,2026-06-19,South,Electronics,Corporate,Paid Search,Debit Card,0.05,Yes,3,3435.97,549.77,25,1914.04,1,17,4.5,0
+CUST-11037,2026-10-13,South,Clothing,Corporate,Paid Search,Credit Card,0.0,No,2,286.93,85.84,14,133.2,0,71,4.0,0
+CUST-11038,2025-01-11,West,Clothing,Consumer,Social,Credit Card,0.0,No,2,202.66,57.33,20,99.07,2,5,3.9,0
+CUST-11039,2025-11-11,North,Furniture,Consumer,Paid Search,Debit Card,0.0,No,5,2576.46,776.29,16,1040.6,5,17,2.8,0
+CUST-11040,2026-08-19,East,Home & Kitchen,Consumer,Social,Debit Card,0.2,Yes,2,935.72,-61.94,72,407.46,5,8,3.1,0
+CUST-11041,2026-05-24,West,Clothing,Corporate,Paid Search,Credit Card,0.05,Yes,5,1496.59,352.0,17,782.44,1,31,2.7,0
+CUST-11042,2026-09-09,North,Beauty,Consumer,Social,Credit Card,0.0,No,5,551.8,278.68,16,141.24,0,94,3.6,0
+CUST-11043,2025-10-26,South,Furniture,Consumer,Organic,Credit Card,0.05,Yes,5,2717.52,516.03,33,830.76,0,18,5.0,0
+CUST-11044,2025-09-26,North,Furniture,Consumer,Referral,Credit Card,0.0,No,4,1439.84,445.54,36,378.39,1,20,3.9,0
+CUST-11045,2026-05-26,North,Electronics,Consumer,Paid Search,Debit Card,0.0,No,5,3791.51,858.6,22,1491.95,4,18,3.0,0
+CUST-11046,2025-04-21,South,Electronics,Corporate,Organic,Debit Card,0.15,Yes,2,1523.4,32.37,36,686.93,2,13,3.3,0
+CUST-11047,2025-06-22,South,Home & Kitchen,Consumer,Organic,Debit Card,0.25,Yes,6,1322.81,-85.7,68,340.86,2,39,3.6,0
+CUST-11048,2026-03-09,West,Clothing,Consumer,Organic,Credit Card,0.15,Yes,3,466.2,-4.99,16,82.14,0,19,4.0,0
+CUST-11049,2026-04-27,West,Home & Kitchen,Corporate,Paid Search,Credit Card,0.25,Yes,6,2939.24,16.43,8,1115.37,1,20,4.5,0
+CUST-11050,2025-03-28,West,Furniture,Consumer,Social,UPI / Digital Wallet,0.0,No,1,434.04,108.6,24,135.62,1,81,2.8,0
+CUST-11051,2026-01-01,South,Electronics,Consumer,Referral,Debit Card,0.0,No,5,2962.55,650.82,34,791.67,1,180,2.3,0
+CUST-11052,2025-09-20,South,Electronics,Consumer,Email,Credit Card,0.05,Yes,4,2463.94,401.35,45,637.78,5,109,1.6,0
+CUST-11053,2025-12-28,North,Clothing,Corporate,Email,Credit Card,0.0,No,1,144.84,138.33,27,70.0,2,7,4.6,0
+CUST-11054,2026-11-22,North,Clothing,Consumer,Paid Search,UPI / Digital Wallet,0.15,Yes,4,676.0,15.21,19,317.68,0,27,3.9,0
+CUST-11055,2025-02-25,West,Home & Kitchen,Corporate,Social,UPI / Digital Wallet,0.15,Yes,2,590.33,0.59,11,243.61,1,9,3.6,0
+CUST-11056,2026-12-18,South,Home & Kitchen,Home Office,Social,UPI / Digital Wallet,0.0,No,1,223.05,80.8,39,39.99,1,13,2.7,0
+CUST-11057,2025-11-20,North,Clothing,Corporate,Paid Search,Debit Card,0.0,No,3,460.27,177.31,23,106.97,1,78,2.8,0
+CUST-11058,2026-07-10,West,Furniture,Consumer,Referral,Debit Card,0.0,No,5,2163.04,528.16,5,777.52,3,65,3.2,1
+CUST-11059,2025-11-02,South,Clothing,Corporate,Paid Search,Debit Card,0.1,Yes,2,444.55,50.17,56,226.43,3,19,3.5,0
+CUST-11060,2025-08-12,North,Home & Kitchen,Consumer,Social,Credit Card,0.0,No,2,437.59,159.79,9,203.11,2,16,3.2,0
+CUST-11061,2026-07-09,North,Electronics,Consumer,Referral,Debit Card,0.1,Yes,3,1893.72,193.7,35,588.05,0,18,3.8,0
+CUST-11062,2026-05-11,East,Home & Kitchen,Corporate,Social,Debit Card,0.0,No,3,962.23,264.93,22,214.37,4,34,3.9,0
+CUST-11063,2025-04-14,West,Home & Kitchen,Consumer,Organic,Credit Card,0.0,No,1,272.93,64.7,5,109.21,5,20,4.2,0
+CUST-11064,2026-05-23,North,Electronics,Consumer,Email,UPI / Digital Wallet,0.0,No,4,2250.97,531.89,18,650.08,2,4,4.3,0
+CUST-11065,2026-06-27,West,Home & Kitchen,Consumer,Organic,Credit Card,0.05,Yes,4,1298.75,228.1,16,402.19,1,35,4.5,0
+CUST-11066,2025-10-07,West,Furniture,Consumer,Social,Credit Card,0.15,Yes,5,2625.12,203.12,6,674.56,3,7,4.3,0
+CUST-11067,2026-10-29,West,Electronics,Consumer,Paid Search,Credit Card,0.0,No,2,1428.01,377.01,25,411.02,5,40,3.7,0
+CUST-11068,2026-04-07,North,Home & Kitchen,Corporate,Email,UPI / Digital Wallet,0.1,Yes,4,1722.32,221.51,32,799.88,2,16,3.4,0
+CUST-11069,2025-08-29,North,Beauty,Home Office,Referral,Net Banking,0.0,No,1,84.54,25.37,19,20.0,2,94,2.5,0
+CUST-11070,2025-01-08,West,Furniture,Consumer,Organic,Debit Card,0.0,No,5,1969.53,761.96,15,501.77,1,33,4.7,0
+CUST-11071,2026-05-01,South,Clothing,Corporate,Paid Search,Net Banking,0.0,No,5,1056.06,398.5,26,272.19,2,82,2.5,0
+CUST-11072,2025-05-31,East,Home & Kitchen,Consumer,Email,UPI / Digital Wallet,0.25,Yes,2,540.03,-121.51,2,191.3,4,4,2.5,0
+CUST-11073,2026-06-29,West,Beauty,Consumer,Paid Search,UPI / Digital Wallet,0.0,No,3,244.73,100.86,14,66.85,2,9,3.1,0
+CUST-11074,2026-01-14,North,Home & Kitchen,Consumer,Organic,UPI / Digital Wallet,0.2,Yes,5,1685.3,54.94,15,538.51,1,22,3.7,0
+CUST-11075,2025-12-03,West,Electronics,Consumer,Organic,Credit Card,0.05,Yes,2,1555.08,273.23,19,447.91,3,52,1.9,1
+CUST-11076,2025-04-28,West,Electronics,Consumer,Paid Search,UPI / Digital Wallet,0.0,No,2,934.32,213.88,6,342.26,4,30,2.1,0
+CUST-11077,2026-05-28,East,Furniture,Consumer,Email,Debit Card,0.25,Yes,3,1961.62,4.94,4,447.63,1,30,3.4,0
+CUST-11078,2025-04-30,South,Clothing,Consumer,Email,UPI / Digital Wallet,0.0,No,4,512.92,234.41,9,206.87,2,32,2.8,1
+CUST-11079,2025-10-28,West,Electronics,Corporate,Organic,Credit Card,0.0,No,2,1112.31,237.07,25,280.14,4,48,3.3,0
+CUST-11080,2026-08-26,East,Clothing,Consumer,Paid Search,UPI / Digital Wallet,0.0,No,1,106.97,43.34,15,58.09,1,5,3.9,0
+CUST-11081,2026-10-25,East,Furniture,Consumer,Paid Search,Net Banking,0.0,No,1,448.28,171.14,9,255.95,3,3,3.7,0
+CUST-11082,2026-12-14,West,Clothing,Consumer,Organic,Credit Card,0.0,No,5,742.37,228.46,51,258.12,4,45,3.0,0
+CUST-11083,2026-11-21,East,Furniture,Corporate,Social,Net Banking,0.2,Yes,5,3336.12,28.1,15,1009.07,1,6,3.8,0
+CUST-11084,2026-02-05,South,Home & Kitchen,Consumer,Paid Search,Credit Card,0.0,No,5,1219.23,323.76,19,299.61,1,7,4.5,0
+CUST-11085,2025-05-25,North,Beauty,Corporate,Email,Credit Card,0.15,Yes,2,336.2,-0.85,39,104.87,3,55,3.2,0
+CUST-11086,2026-08-28,North,Beauty,Consumer,Referral,Credit Card,0.0,No,3,327.42,70.69,21,175.53,0,23,3.9,0
+CUST-11087,2026-08-01,South,Electronics,Consumer,Email,UPI / Digital Wallet,0.0,No,3,1825.13,427.13,26,474.17,3,62,2.0,0
+CUST-11088,2026-12-15,South,Home & Kitchen,Home Office,Email,Debit Card,0.0,No,3,613.8,198.75,11,191.48,1,25,4.1,0
+CUST-11089,2026-04-14,East,Electronics,Consumer,Organic,Credit Card,0.2,Yes,2,1839.19,-64.13,20,731.59,1,21,3.1,0
+CUST-11090,2025-04-12,South,Beauty,Consumer,Organic,Debit Card,0.05,Yes,3,322.79,48.43,47,88.28,3,4,3.6,0
+CUST-11091,2025-12-29,West,Electronics,Consumer,Organic,Credit Card,0.25,Yes,1,748.65,-168.34,24,367.73,3,3,3.4,0
+CUST-11092,2025-11-19,West,Home & Kitchen,Home Office,Social,Debit Card,0.2,Yes,3,1107.56,-89.01,22,569.19,1,54,2.8,1
+CUST-11093,2026-08-30,North,Furniture,Corporate,Social,UPI / Digital Wallet,0.2,Yes,3,2208.07,-12.49,16,702.4,1,6,4.1,0
+CUST-11094,2025-10-10,East,Electronics,Corporate,Organic,UPI / Digital Wallet,0.1,Yes,5,2695.12,400.9,7,803.42,2,15,3.7,0
+CUST-11095,2025-08-25,East,Furniture,Home Office,Organic,UPI / Digital Wallet,0.1,Yes,5,2438.5,252.27,36,820.89,0,27,4.1,0
+CUST-11096,2025-02-27,East,Electronics,Consumer,Paid Search,Debit Card,0.0,No,4,2200.06,683.68,18,537.83,5,39,2.6,0
+CUST-11097,2026-08-25,North,Clothing,Home Office,Email,Net Banking,0.1,Yes,4,823.65,91.88,12,329.85,2,54,2.9,0
+CUST-11098,2026-06-28,West,Clothing,Consumer,Email,Credit Card,0.0,No,3,382.52,99.28,7,116.67,2,7,4.0,0
+CUST-11099,2025-01-30,West,Clothing,Corporate,Email,Credit Card,0.1,Yes,3,441.72,-21.32,23,211.81,2,71,2.7,0
+CUST-11100,2025-11-09,East,Home & Kitchen,Consumer,Referral,Credit Card,0.0,No,1,191.52,76.8,8,133.0,4,11,2.5,0
+CUST-11101,2025-12-12,West,Beauty,Consumer,Paid Search,Debit Card,0.1,Yes,5,431.38,57.3,37,179.85,1,129,3.3,1
+CUST-11102,2025-12-04,West,Clothing,Home Office,Email,Debit Card,0.0,No,5,797.05,281.87,12,417.66,2,3,4.2,0
+CUST-11103,2026-10-24,South,Clothing,Consumer,Email,UPI / Digital Wallet,0.0,No,2,275.8,62.25,20,94.54,0,5,4.5,0
+CUST-11104,2025-04-19,East,Furniture,Home Office,Paid Search,Credit Card,0.0,No,1,456.65,132.42,24,123.21,0,9,4.1,0
+CUST-11105,2025-08-09,South,Home & Kitchen,Consumer,Referral,Credit Card,0.3,Yes,2,455.62,-183.79,22,115.6,1,6,2.9,0
+CUST-11106,2025-05-11,West,Electronics,Corporate,Organic,Debit Card,0.0,No,4,3052.26,735.31,32,867.96,2,3,4.5,0
+CUST-11107,2025-06-25,North,Beauty,Home Office,Social,Net Banking,0.1,Yes,1,118.77,23.42,13,58.39,1,173,1.5,1
+CUST-11108,2026-10-16,South,Electronics,Consumer,Social,Credit Card,0.25,Yes,1,807.29,-139.04,19,196.73,2,9,3.9,0
+CUST-11109,2026-11-09,West,Home & Kitchen,Home Office,Referral,Credit Card,0.15,Yes,4,1390.82,83.23,27,541.73,1,2,5.0,0
+CUST-11110,2025-02-02,South,Clothing,Corporate,Paid Search,Credit Card,0.0,No,1,160.37,95.11,45,45.69,2,5,3.7,0
+CUST-11111,2026-04-01,West,Furniture,Corporate,Paid Search,Debit Card,0.1,Yes,1,734.49,40.98,31,193.7,3,71,3.0,0
+CUST-11112,2025-06-17,South,Electronics,Consumer,Social,Credit Card,0.0,No,1,487.25,153.64,34,189.08,4,1,3.3,0
+CUST-11113,2025-05-19,West,Electronics,Corporate,Social,Credit Card,0.2,Yes,5,4360.79,280.04,16,1473.22,1,86,3.4,0
+CUST-11114,2025-07-30,West,Furniture,Corporate,Paid Search,Debit Card,0.1,Yes,3,2762.19,440.33,24,675.59,3,8,4.6,0
+CUST-11115,2025-05-20,South,Electronics,Consumer,Social,Credit Card,0.15,Yes,2,1107.14,-58.4,41,496.6,2,14,3.1,0
+CUST-11116,2025-12-19,West,Clothing,Consumer,Organic,Credit Card,0.1,Yes,5,762.39,161.32,19,224.81,2,138,2.1,1
+CUST-11117,2026-12-18,South,Home & Kitchen,Consumer,Email,Credit Card,0.0,No,1,256.06,75.19,24,65.32,3,40,2.9,0
+CUST-11118,2026-02-27,East,Home & Kitchen,Home Office,Referral,Net Banking,0.0,No,3,761.82,217.23,6,289.2,0,73,4.6,0
+CUST-11119,2026-06-05,East,Electronics,Consumer,Paid Search,Credit Card,0.0,No,3,2267.2,478.15,29,874.7,3,21,2.9,0
+CUST-11120,2025-12-22,West,Clothing,Corporate,Paid Search,Credit Card,0.2,Yes,4,839.55,-75.97,22,247.04,2,1,3.9,0
+CUST-11121,2025-01-11,North,Beauty,Home Office,Referral,Credit Card,0.1,Yes,5,499.4,163.63,27,137.76,0,14,4.7,0
+CUST-11122,2025-03-02,North,Clothing,Consumer,Social,Debit Card,0.0,No,4,579.5,221.88,16,197.72,2,12,,0
+CUST-11123,2025-07-13,East,Electronics,Consumer,Referral,UPI / Digital Wallet,0.05,Yes,3,2468.03,312.44,5,827.57,2,28,4.0,0
+CUST-11124,2025-06-25,East,Electronics,Corporate,Paid Search,Credit Card,0.1,Yes,2,2156.23,216.85,29,926.99,3,20,4.0,1
+CUST-11125,2026-08-29,South,Electronics,Consumer,Referral,Credit Card,0.0,No,3,1822.34,473.27,12,431.47,0,40,4.1,0
+CUST-11126,2026-08-31,North,Beauty,Corporate,Organic,Credit Card,0.15,Yes,1,158.43,-75.64,6,43.96,4,11,2.8,0
+CUST-11127,2026-09-07,South,Electronics,Corporate,Paid Search,Debit Card,0.2,Yes,3,3078.09,-11.74,21,949.38,4,23,3.0,0
+CUST-11128,2026-04-05,West,Electronics,Corporate,Paid Search,Net Banking,0.35,Yes,4,4630.23,-784.55,48,1101.58,3,40,2.9,0
+CUST-11129,2026-02-05,North,Clothing,Consumer,Social,Debit Card,0.0,No,5,644.46,135.09,11,194.49,2,20,4.9,0
+CUST-11130,2026-04-13,South,Electronics,Corporate,Referral,Credit Card,0.1,Yes,4,4880.25,394.56,12,1204.09,1,16,3.5,0
+CUST-11131,2025-10-20,West,Electronics,Corporate,Social,UPI / Digital Wallet,0.0,No,5,3468.68,1114.58,30,1574.71,4,56,2.9,0
+CUST-11132,2026-04-28,North,Beauty,Consumer,Email,UPI / Digital Wallet,0.1,Yes,4,503.11,4.11,17,252.26,0,37,3.1,0
+CUST-11133,2026-07-26,East,Home & Kitchen,Corporate,Paid Search,Credit Card,0.05,Yes,3,954.94,200.77,29,270.04,3,50,3.1,0
+CUST-11134,2026-07-04,North,Electronics,Home Office,Paid Search,Credit Card,0.35,Yes,2,1874.78,-361.43,16,684.61,2,40,3.2,0
+CUST-11135,2026-03-18,West,Clothing,Corporate,Paid Search,Credit Card,0.0,No,4,581.98,195.14,15,232.92,2,3,4.0,0
+CUST-11136,2025-02-11,East,Electronics,Consumer,Organic,UPI / Digital Wallet,0.3,Yes,6,3625.27,-351.78,11,1004.72,2,19,3.9,0
+CUST-11137,2026-06-06,West,Electronics,Consumer,Paid Search,UPI / Digital Wallet,0.0,No,2,1191.81,304.91,23,382.59,1,21,4.6,0
+CUST-11138,2025-09-21,North,Home & Kitchen,Consumer,Social,UPI / Digital Wallet,0.05,Yes,2,496.41,89.5,11,220.47,2,28,4.2,0
+CUST-11139,2026-06-20,East,Clothing,Consumer,Social,UPI / Digital Wallet,0.15,Yes,1,249.46,-23.04,14,106.71,3,85,2.7,0
+CUST-11140,2026-01-24,West,Furniture,Consumer,Social,Credit Card,0.3,Yes,5,3324.58,-377.5,36,1184.43,2,18,3.0,0
+CUST-11141,2026-09-27,North,Beauty,Home Office,Paid Search,Credit Card,0.0,No,4,520.82,262.3,60,246.84,2,20,3.1,0
+CUST-11142,2025-09-01,North,Electronics,Consumer,Email,Credit Card,0.05,Yes,1,677.17,29.93,25,299.52,0,11,4.3,0
+CUST-11143,2026-11-02,North,Beauty,Corporate,Organic,UPI / Digital Wallet,0.0,No,1,151.51,46.54,37,65.79,0,76,3.7,0
+CUST-11144,2026-09-01,West,Clothing,Consumer,Paid Search,Debit Card,0.0,No,4,748.94,270.66,15,202.17,1,92,3.4,0
+CUST-11145,2025-08-27,East,Clothing,Consumer,Paid Search,Credit Card,0.0,No,2,220.31,113.43,16,67.19,5,57,2.1,0
+CUST-11146,2025-12-14,East,Furniture,Consumer,Organic,Credit Card,0.0,No,3,1182.56,303.33,22,466.44,2,20,4.3,0
+CUST-11147,2026-01-18,East,Electronics,Consumer,Organic,UPI / Digital Wallet,0.0,No,2,1284.47,262.16,12,360.7,3,53,2.2,0
+CUST-11148,2026-07-08,East,Home & Kitchen,Corporate,Email,UPI / Digital Wallet,0.0,No,4,1292.57,448.11,14,574.8,1,16,3.5,0
+CUST-11149,2026-05-12,South,Home & Kitchen,Home Office,Paid Search,UPI / Digital Wallet,0.15,Yes,5,1835.82,100.39,29,649.93,3,64,2.3,0
+CUST-11150,2026-09-06,South,Electronics,Home Office,Paid Search,Credit Card,0.0,No,1,659.04,116.82,19,267.73,4,52,2.6,0
+CUST-11151,2025-09-24,East,Furniture,Consumer,Organic,Net Banking,0.0,No,1,375.5,89.33,18,136.57,5,69,3.0,1
+CUST-11152,2025-12-30,North,Electronics,Corporate,Email,UPI / Digital Wallet,0.15,Yes,4,4513.34,333.64,17,2206.32,0,7,4.0,0
+CUST-11153,2025-11-07,West,Furniture,Consumer,Paid Search,Debit Card,0.0,No,4,1424.3,394.86,9,493.97,1,16,3.9,0
+CUST-11154,2026-10-17,West,Electronics,Home Office,Paid Search,Debit Card,0.0,No,1,757.79,233.9,21,244.48,2,47,3.7,0
+CUST-11155,2025-08-08,South,Electronics,Consumer,Email,Net Banking,0.15,Yes,1,695.18,-98.63,12,182.69,1,78,3.2,0
+CUST-11156,2026-02-27,East,Clothing,Consumer,Organic,Net Banking,0.0,No,4,450.75,99.15,6,103.53,1,94,3.4,1
+CUST-11157,2025-03-28,North,Furniture,Consumer,Referral,Debit Card,0.2,Yes,3,1451.97,-18.52,8,401.74,0,28,4.2,0
+CUST-11158,2026-09-05,West,Electronics,Consumer,Organic,Credit Card,0.2,Yes,2,1390.32,-94.15,17,432.63,1,16,3.2,0
+CUST-11159,2025-10-04,West,Furniture,Consumer,Paid Search,Credit Card,0.05,Yes,4,2185.99,472.78,27,835.73,2,17,3.3,0
+CUST-11160,2025-09-03,West,Electronics,Home Office,Organic,UPI / Digital Wallet,0.0,No,1,537.16,160.11,32,210.87,3,60,3.1,0
+CUST-11161,2026-02-24,South,Clothing,Corporate,Email,Debit Card,0.1,Yes,3,711.38,144.91,7,362.99,1,1,4.7,0
+CUST-11162,2025-12-26,North,Clothing,Home Office,Paid Search,Credit Card,0.0,No,4,462.13,208.56,26,173.54,1,4,4.6,0
+CUST-11163,2026-09-03,North,Electronics,Consumer,Referral,Credit Card,0.2,Yes,3,3123.56,-38.92,50,1469.49,0,1,5.0,0
+CUST-11164,2026-01-18,North,Beauty,Corporate,Paid Search,Net Banking,0.15,Yes,1,151.83,-84.76,33,62.72,3,47,3.3,0
+CUST-11165,2026-01-08,North,Clothing,Consumer,Email,UPI / Digital Wallet,0.0,No,5,751.54,275.93,21,208.75,2,2,3.4,0
+CUST-11166,2025-03-17,North,Home & Kitchen,Corporate,Organic,Net Banking,0.05,Yes,3,919.3,253.23,22,236.54,2,5,3.6,0
+CUST-11167,2025-01-16,West,Home & Kitchen,Consumer,Organic,Debit Card,0.0,No,3,500.67,186.81,20,237.94,3,52,2.9,0
+CUST-11168,2025-10-14,North,Clothing,Consumer,Paid Search,UPI / Digital Wallet,0.1,Yes,6,1162.18,192.26,14,389.51,5,1,2.6,0
+CUST-11169,2026-12-20,North,Home & Kitchen,Corporate,Email,UPI / Digital Wallet,0.0,No,5,1186.62,332.02,34,520.55,1,10,4.1,0
+CUST-11170,2026-10-23,West,Beauty,Consumer,Paid Search,Credit Card,0.0,No,5,499.28,224.89,10,157.58,2,10,3.8,0
+CUST-11171,2026-03-29,East,Home & Kitchen,Consumer,Referral,Credit Card,0.25,Yes,3,776.5,-171.42,21,225.52,3,147,1.6,1
+CUST-11172,2026-03-31,West,Home & Kitchen,Corporate,Social,Net Banking,0.1,Yes,6,2270.31,418.79,6,898.14,2,9,4.2,0
+CUST-11173,2025-10-09,East,Home & Kitchen,Consumer,Referral,Credit Card,0.25,Yes,2,453.87,-120.56,35,180.87,1,10,2.9,0
+CUST-11174,2025-05-08,West,Home & Kitchen,Home Office,Paid Search,Debit Card,0.0,No,2,409.12,122.93,21,112.75,2,1,3.6,1
+CUST-11175,2025-01-07,East,Clothing,Consumer,Social,Debit Card,0.0,No,1,115.61,70.73,7,55.55,2,45,4.0,0
+CUST-11176,2025-09-01,East,Home & Kitchen,Corporate,Email,UPI / Digital Wallet,0.05,Yes,4,816.68,174.69,42,274.65,1,65,3.8,0
+CUST-11177,2025-08-16,East,Clothing,Corporate,Email,Credit Card,0.05,Yes,5,946.44,273.38,18,540.16,0,23,3.9,0
+CUST-11178,2025-05-18,South,Home & Kitchen,Corporate,Referral,UPI / Digital Wallet,0.0,No,4,1116.4,451.6,8,535.26,1,14,4.9,0
+CUST-11179,2025-07-06,South,Beauty,Corporate,Email,Credit Card,0.2,Yes,5,551.4,-22.19,52,215.41,5,5,,0
+CUST-11180,2025-01-18,South,Beauty,Home Office,Referral,UPI / Digital Wallet,0.0,No,1,103.07,34.31,16,47.01,3,4,2.3,0
+CUST-11181,2026-03-14,North,Furniture,Corporate,Social,Credit Card,0.0,No,4,2510.66,714.78,11,1140.51,2,13,3.8,0
+CUST-11182,2026-10-30,West,Home & Kitchen,Consumer,Organic,UPI / Digital Wallet,0.15,Yes,4,1138.1,50.54,22,412.22,2,90,2.0,1
+CUST-11183,2026-05-13,South,Home & Kitchen,Consumer,Email,UPI / Digital Wallet,0.0,No,3,695.13,183.4,8,163.35,6,1,2.1,1
+CUST-11184,2025-11-19,North,Electronics,Corporate,Paid Search,Credit Card,0.25,Yes,2,1748.13,-80.12,14,574.3,2,120,3.1,1
+CUST-11185,2025-10-30,North,Clothing,Consumer,Referral,Credit Card,0.15,Yes,1,182.31,-43.56,39,75.73,6,2,2.3,0
+CUST-11186,2025-08-10,West,Electronics,Consumer,Social,UPI / Digital Wallet,0.0,No,5,3540.35,1071.21,54,1049.76,2,178,2.6,0
+CUST-11187,2025-04-13,South,Electronics,Consumer,Organic,Credit Card,0.0,No,2,1231.75,288.13,16,423.92,2,2,3.0,0
+CUST-11188,2026-03-07,East,Beauty,Corporate,Organic,Credit Card,0.0,No,4,616.6,258.85,25,170.09,3,11,3.8,0
+CUST-11189,2026-02-12,West,Furniture,Consumer,Organic,Debit Card,0.0,No,5,3148.44,767.06,40,1598.55,0,43,3.0,0
+CUST-11190,2025-01-06,North,Clothing,Corporate,Paid Search,Net Banking,0.1,Yes,4,776.25,143.28,16,242.33,1,23,4.5,0
+CUST-11191,2025-10-27,West,Electronics,Corporate,Organic,Debit Card,0.0,No,2,1662.75,524.97,11,639.71,0,16,3.9,0
+CUST-11192,2025-07-20,South,Home & Kitchen,Home Office,Social,Credit Card,0.0,No,3,770.6,297.35,28,182.28,3,180,2.8,1
+CUST-11193,2025-05-03,North,Clothing,Consumer,Email,Net Banking,0.05,Yes,3,496.74,19.05,7,188.1,2,123,2.2,1
+CUST-11194,2026-05-22,East,Furniture,Corporate,Social,Debit Card,0.1,Yes,1,917.94,49.71,10,259.35,1,32,4.8,0
+CUST-11195,2026-01-14,West,Beauty,Corporate,Organic,Debit Card,0.0,No,5,437.47,197.17,6,117.24,0,11,3.6,0
+CUST-11196,2026-04-02,South,Electronics,Consumer,Paid Search,Credit Card,0.0,No,2,1372.83,390.54,39,390.26,0,37,3.0,0
+CUST-11197,2026-05-29,East,Clothing,Corporate,Organic,Credit Card,0.25,Yes,5,1024.06,-103.74,20,477.0,1,8,3.9,0
+CUST-11198,2026-12-08,South,Electronics,Consumer,Referral,Credit Card,0.0,No,4,1980.42,384.99,28,990.35,1,15,4.5,0
+CUST-11199,2026-08-01,East,Electronics,Home Office,Organic,UPI / Digital Wallet,0.35,Yes,3,2797.46,-495.91,10,1053.17,3,30,3.6,0
+CUST-11200,2026-03-23,East,Clothing,Consumer,Organic,Credit Card,0.2,Yes,3,485.74,-113.22,24,160.32,1,30,4.4,0
